@@ -43,16 +43,29 @@
 
 <!-- SP gnavi -->
 <?php require_once(dirname(__FILE__)."/../inc/sp_gnavi.html");  ?>
+<!--  -->
 
 <!-- 共通ヘッダ -->
 <?php require_once(dirname(__FILE__)."/../inc/header.html");  ?>
+<!--  -->
 
 <div id="container" class="subpage">
 	
 	<!-- PC gnavi -->
 	<?php require_once(dirname(__FILE__)."/../inc/pc_gnavi.html");  ?>
+	<!--  -->
 
 	<div id="menu" class="contents">
+
+		<div class="menu_navi">
+			<ul>
+				<li><a href="face.html">小顔矯正・美容鍼</a></li>
+				<li><a href="bone.html">骨盤矯正</a></li>
+				<li><a href="body.html">ボディケア</a></li>
+				<li><a href="anatomy.html">解剖学トレーニング</a></li>
+			</ul>
+		</div>
+
 		<div class="title_wrap">
 			<h1>メニュー</h1>
 			<p class="lead">
@@ -65,7 +78,9 @@
 			<div class="inner">
 				<ul class="menu_list">
 					<li>
-						<img src="../assets/images/top/menu_001.png" width="480" height="490" alt="小顔矯正" class="photo">
+						<a href="face.html" class="photo_wrap">
+							<img src="../assets/images/top/menu_001.png" width="480" height="490" alt="小顔矯正" class="photo">
+						</a>
 						<p class="matchHeight">痛みが少なく、効果が圧倒的に強いのが当院の強みです。</p>
 						<div class="btn_wrap clearfix">
 							<a href="face.html" class="btn green">詳しくはこちら</a>
@@ -73,7 +88,9 @@
 						</div>
 					</li>
 					<li>
-						<img src="../assets/images/top/menu_002.png" width="480" height="490" alt="骨盤矯正" class="photo">
+						<a href="bone.html" class="photo_wrap">
+							<img src="../assets/images/top/menu_002.png" width="480" height="490" alt="骨盤矯正" class="photo">
+						</a>
 						<p class="matchHeight">ストレッチをベースに行い、安全性・効果が高く、美容や健康に重要です。</p>
 						<div class="btn_wrap clearfix">
 							<a href="bone.html" class="btn green">詳しくはこちら</a>
@@ -81,7 +98,9 @@
 						</div>
 					</li>
 					<li>
-						<img src="../assets/images/top/menu_003.png" width="480" height="490" alt="ボディケア" class="photo">
+						<a href="body.html" class="photo_wrap">
+							<img src="../assets/images/top/menu_003.png" width="480" height="490" alt="ボディケア" class="photo">
+						</a>
 						<p class="matchHeight">症状に合わせて、様々なジャンルの手技を組み合わせて施術します。</p>
 						<div class="btn_wrap clearfix">
 							<a href="body.html" class="btn green">詳しくはこちら</a>
@@ -89,7 +108,9 @@
 						</div>
 					</li>
 					<li>
-						<img src="../assets/images/top/menu_004.png" width="480" height="490" alt="解剖学トレーニング" class="photo">
+						<a href="anatomy.html" class="photo_wrap">
+							<img src="../assets/images/top/menu_004.png" width="480" height="490" alt="解剖学トレーニング" class="photo">
+						</a>
 						<p class="matchHeight">パーソナルトレーナー資格取得のスタッフが、ライフスタイルにあった無理のないエクササイズ指導を施術に取り入れるプランもご好評をいただいております。</p>
 						<div class="btn_wrap clearfix">
 							<a href="anatomy.html" class="btn green">詳しくはこちら</a>
@@ -97,16 +118,25 @@
 						</div>
 					</li>
 				</ul>
+
+				<p class="notice">
+					※ご注意：2020年6月より、寺田院長施術、スタッフ施術の価格改定を行いました。<br>
+					それに伴い、お電話でのご予約の場合、ご希望の施術ページから、内容をご確認いただき、<br class="disp_pc">
+					寺田院長をご希望の方は<a href="tel:+81-70-5459-4669">070-5459-4669</a>へ、<br class="disp_pc">
+					スタッフ施術をご希望の方は<a href="tel:+81-70-1555-6579">070-1555-6579</a>へ、<br class="disp_pc">
+					お間違えないようお願いいたします。
+				</p>
 			</div>
 		</div>
 	</div>
 
-		
+
 
 	<!-- 共通パーツ -->
 	<?php require_once(dirname(__FILE__)."/../inc/shopinfo.html");  ?>
 	<?php require_once(dirname(__FILE__)."/../inc/gmap.html");  ?>
 	<?php require_once(dirname(__FILE__)."/../inc/footer.html");  ?>
+
 
 </div>
 

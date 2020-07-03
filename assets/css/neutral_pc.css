@@ -5,7 +5,7 @@ html, body {
 
 body {
   background-color: #a0d278;
-  font-family: "游ゴシック Medium",YuGothic,YuGothicM,"Hiragino Kaku Gothic ProN","Hiragino Kaku Gothic Pro",メイリオ,Meiryo,sans-serif;
+  font-family: "游ゴシック Medium", YuGothic, YuGothicM, "Hiragino Kaku Gothic ProN", "Hiragino Kaku Gothic Pro", メイリオ, Meiryo, sans-serif;
   font-size: 1.7rem;
   font-feature-settings: "palt";
   /* 文字要素 */
@@ -63,8 +63,10 @@ body header .logo img {
 }
 body header .tel {
   position: absolute;
-  top: 30px;
+  top: 34px;
   right: 210px;
+  color: #fff;
+  font-size: 14px;
 }
 body header .salestime {
   color: #fff;
@@ -91,7 +93,6 @@ body #container {
 }
 body #container #top .mainvisual {
   background-image: url(../images/top/mainvisual_001.jpg);
-  -webkit-background-size: cover;
   background-size: cover;
   position: relative;
   width: 100%;
@@ -249,7 +250,7 @@ body #container #top .contents_wrap section.intro .inner .title .tag {
 }
 body #container #top .contents_wrap section.intro .inner .title h2 {
   margin-bottom: 40px;
-  line-height: 2.0em;
+  line-height: 2em;
 }
 body #container #top .contents_wrap section.intro .inner .title h2 span {
   margin-bottom: 20px;
@@ -438,7 +439,6 @@ body #container #top .contents_wrap section.beforafter .inner ul.difference_list
   background-image: url(../images/top/ba_arrow.png);
   background-repeat: no-repeat;
   background-position: center;
-  -webkit-background-size: 18px auto;
   background-size: 18px auto;
   position: relative;
 }
@@ -459,7 +459,7 @@ body #container #top .contents_wrap section.beforafter .inner ul.difference_list
   z-index: 10;
   bottom: 0;
   right: -5px;
-  content: '';
+  content: "";
 }
 body #container #top .contents_wrap section.beforafter .inner ul.difference_list li .photo_wrap p.after {
   float: right;
@@ -474,7 +474,7 @@ body #container #top .contents_wrap section.beforafter .inner ul.difference_list
   z-index: 10;
   bottom: 0;
   right: -5px;
-  content: '';
+  content: "";
 }
 body #container #top .contents_wrap section.beforafter .inner ul.difference_list li .photo_wrap p img {
   width: 190px;
@@ -536,7 +536,7 @@ body #container #top .contents_wrap section.voice .inner .voices_wrap .voice_box
 }
 body #container #top .contents_wrap section.voice .inner .voices_wrap .voice_box p.user {
   font-weight: bold;
-  margin-bottom: 1.0em;
+  margin-bottom: 1em;
   height: auto;
   top: 30px;
   left: 30px;
@@ -551,7 +551,7 @@ body #container #top .contents_wrap section.voice .inner .voices_wrap .voice_box
   z-index: 10;
   bottom: -32px;
   right: 30px;
-  content: '';
+  content: "";
 }
 body #container #top .contents_wrap section.voice .inner .link_box {
   text-align: right;
@@ -569,9 +569,9 @@ body #container #top .contents_wrap section.firsttime {
   background-color: #ebfadc;
   border-radius: 100px;
   margin: 85px 90px;
+  padding: 50px 0;
 }
 body #container #top .contents_wrap section.firsttime .inner {
-  padding: 50px 0;
   width: 970px;
 }
 body #container #top .contents_wrap section.firsttime .inner .title {
@@ -593,6 +593,14 @@ body #container #top .contents_wrap section.firsttime .inner .text_wrap p.lead {
 }
 body #container #top .contents_wrap section.firsttime .inner .photo {
   float: left;
+}
+body #container #top .contents_wrap section.firsttime p.notice {
+  text-align: center;
+  margin-top: 40px;
+  line-height: 2;
+}
+body #container #top .contents_wrap section.firsttime p.notice a {
+  color: #000;
 }
 body #container #top .contents_wrap section.others {
   margin-bottom: 150px;
@@ -731,7 +739,7 @@ body #container.subpage .contents .title_wrap h1 {
   font-size: 50px;
   font-weight: bold;
   letter-spacing: 0.08em;
-  line-height: 1.0em;
+  line-height: 1em;
   text-align: center;
   margin-bottom: 45px;
 }
@@ -800,6 +808,15 @@ body #container.subpage #menu .maincolumn .inner ul.menu_list li p {
   line-height: 1.5em;
   margin-bottom: 1.5em;
 }
+body #container.subpage #menu .maincolumn .inner p.notice {
+  text-align: center;
+}
+body #container.subpage #menu .maincolumn .inner p.notice a {
+  color: #000;
+}
+body #container.subpage #menu .maincolumn .inner p.notice a:hover {
+  text-decoration: underline;
+}
 body #container.subpage #menu .maincolumn .inner .intro {
   margin-bottom: 85px;
 }
@@ -807,7 +824,6 @@ body #container.subpage #menu .maincolumn .inner .intro h2 {
   text-align: center;
 }
 body #container.subpage #menu .maincolumn .inner .intro ul.baloon {
-  display: -webkit-flex;
   display: flex;
   justify-content: space-between;
   margin-bottom: 50px;
@@ -827,8 +843,6 @@ body #container.subpage #menu .maincolumn .inner .intro ul.baloon li p {
   line-height: 1.5em;
   position: relative;
   top: 50%;
-  -webkit-transform: translateY(-50%);
-  -ms-transform: translateY(-50%);
   transform: translateY(-50%);
 }
 body #container.subpage #menu .maincolumn .inner .intro ul.baloon li:last-child {
@@ -844,7 +858,7 @@ body #container.subpage #menu .maincolumn .inner .intro ul.baloon li::after {
   z-index: 10;
   bottom: -32px;
   left: 50px;
-  content: '';
+  content: "";
 }
 body #container.subpage #menu .maincolumn .inner .intro p.bottom {
   line-height: 1.5em;
@@ -864,26 +878,76 @@ body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap {
 }
 body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap h2 {
   color: #00a85e;
-  font-size: 4.0rem;
+  font-size: 4rem;
   text-align: center;
   font-weight: bold;
-  margin-bottom: 30px;
+  margin-bottom: 5px;
 }
 body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap h2 span {
   font-size: 1.8rem;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap .course_time {
+  font-size: 2.8rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap .course_time span {
+  font-size: 1.8rem;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl {
+  width: 830px;
+  margin: 0 auto;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl.border-bottom {
+  border-bottom: 1px dashed #00a85e;
+  margin: 20px auto 30px auto;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl.border-bottom dd.noborder {
+  padding: 0 0 20px 0;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl dt {
+  border-top: 1px dashed #00a85e;
+  float: left;
+  font-size: 2.5rem;
+  width: 230px;
+  padding: 44px 0 0 0;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl dt.noborder {
+  padding: 9px 0 0 0;
+  border-top: none;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl dd {
+  border-top: 1px dashed #00a85e;
+  float: left;
+  width: 600px;
+  padding: 35px 0;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl dd.noborder {
+  padding: 0 0 35px 0;
+  border-top: none;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl dd p {
+  font-size: 2.5rem;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl dd p span {
+  font-size: 1.8rem;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl dd p a {
+  color: #00a85e;
+  font-size: 3rem;
 }
 body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap ul li {
   text-align: center;
   margin-bottom: 20px;
 }
 body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap ul li .menu {
-  font-size: 3.0rem;
+  font-size: 3rem;
   letter-spacing: 0.05em;
   text-align: center;
 }
 body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap ul li .menu span {
   font-size: 1.6rem;
-  letter-spacing: 0.0em;
+  letter-spacing: 0em;
 }
 body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap ul li .limited {
   background-color: #fff07e;
@@ -896,11 +960,11 @@ body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap p.
   font-size: 1.8rem;
   text-align: left;
   line-height: 1.8em;
-  width: 870px;
+  width: 830px;
   margin: 0 auto;
 }
 body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap hr {
-  width: 870px;
+  width: 830px;
   margin: 0 auto 30px auto;
   height: 1px;
   background-color: #00a85e;
@@ -943,7 +1007,7 @@ body #container.subpage #menu .maincolumn .inner .voice .voices_box::after {
   z-index: 10;
   bottom: -32px;
   left: 50px;
-  content: '';
+  content: "";
 }
 body #container.subpage #menu .maincolumn .inner .voice .link_box {
   text-align: right;
@@ -976,7 +1040,7 @@ body #container.subpage #menu .maincolumn .inner .option .text_wrap {
   width: 420px;
 }
 body #container.subpage #menu .maincolumn .inner .option .text_wrap p {
-  font-size: 3.0rem;
+  font-size: 3rem;
   text-align: center;
   border-bottom: 1px solid #00a85e;
   margin-bottom: 35px;
@@ -989,6 +1053,19 @@ body #container.subpage #menu .maincolumn .inner .option .text_wrap p span {
 body #container.subpage #menu .maincolumn .inner .option .text_wrap a.green {
   background-color: #00984b;
   width: 420px;
+}
+body #container.subpage #menu .maincolumn a.link_acupuncture {
+  display: block;
+  width: 487px;
+  height: auto;
+  margin: 80px auto 110px auto;
+}
+body #container.subpage #menu .maincolumn a.link_acupuncture img {
+  width: 100%;
+  height: auto;
+}
+body #container.subpage #menu .maincolumn a.link_acupuncture:hover img {
+  opacity: 0.7;
 }
 body #container.subpage #menu .maincolumn .bg_001 {
   background-color: #ebfadc;
@@ -1052,10 +1129,156 @@ body #container.subpage #menu .maincolumn .bg_003 .inner dl dt {
 body #container.subpage #menu .maincolumn .bg_003 .inner dl dd {
   margin: 0 0 10px 150px;
 }
+body #container.subpage #menu .maincolumn.acupuncture .inner .intro ul {
+  width: 910px;
+  margin: 0 auto;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .intro ul li {
+  background-color: #fff07e;
+  border-radius: 10px;
+  font-size: 2rem;
+  line-height: 1.5em;
+  margin: 0 0 30px 0;
+  padding: 35px 50px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .intro ul li h3 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .intro ul li h3 span {
+  background: linear-gradient(transparent 40%, #bee619 0%);
+  padding: 0 5px 5px 5px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .intro ul li p {
+  font-size: 1.8rem;
+  line-height: 1.6;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter .title h2 {
+  font-size: 3rem;
+  text-align: center;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter .title p {
+  font-size: 1.8rem;
+  margin-bottom: 45px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list {
+  font-size: 0;
+  width: 930px;
+  margin: 0 auto;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li {
+  display: inline-block;
+  width: 430px;
+  margin-bottom: 60px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li.disp_sp {
+  display: none;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li:nth-child(odd) {
+  margin-right: 70px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li h3 {
+  border-bottom: 1px solid #00984b;
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 20px;
+  padding-bottom: 5px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li .photo_wrap {
+  background-image: url(../images/top/ba_arrow.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 18px auto;
+  position: relative;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li .photo_wrap p {
+  position: relative;
+  width: 190px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li .photo_wrap p.before {
+  float: left;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li .photo_wrap p.before::after {
+  background-image: url(../images/top/ba_tag_before.png);
+  background-size: cover;
+  width: 110px;
+  height: 33px;
+  display: block;
+  position: absolute;
+  z-index: 10;
+  bottom: 0;
+  right: -5px;
+  content: "";
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li .photo_wrap p.before.times::after {
+  background-image: url(../images/top/ba_tag_1st.png);
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li .photo_wrap p.after {
+  float: right;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li .photo_wrap p.after::after {
+  background-image: url(../images/top/ba_tag_after.png);
+  background-size: cover;
+  width: 110px;
+  height: 33px;
+  display: block;
+  position: absolute;
+  z-index: 10;
+  bottom: 0;
+  right: -5px;
+  content: "";
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li .photo_wrap p.after.times::after {
+  background-image: url(../images/top/ba_tag_3rd.png);
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .beforafter ul.difference_list li .photo_wrap p img {
+  width: 190px;
+  height: auto;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .explain {
+  margin-bottom: 100px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .explain h2 {
+  background-image: url(../images/menu/himg_dot_green.jpg);
+  background-repeat: no-repeat;
+  background-position: center left;
+  font-size: 3.6rem;
+  padding: 0 0 0 35px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .explain p {
+  line-height: 2;
+  padding: 0 0 0 35px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .inner .explain p span {
+  background: linear-gradient(transparent 50%, #fff07e 0%);
+  padding: 0 2px 2px 2px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .bg_002 {
+  margin-bottom: 95px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .bg_002 h3 {
+  color: #00a85e;
+  font-size: 3.2rem;
+  font-weight: bold;
+  letter-spacing: 0.3em;
+  margin-bottom: 25px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .bg_002 h3 span {
+  background: linear-gradient(transparent 50%, #fff07e 0%);
+  padding: 0 5px 5px 5px;
+}
+body #container.subpage #menu .maincolumn.acupuncture .bg_002 p {
+  line-height: 1.6;
+}
+body #container.subpage #menu .maincolumn.acupuncture .bg_002 p span {
+  background: linear-gradient(transparent 50%, #fff07e 0%);
+  padding: 0 2px 2px 2px;
+}
 body #container.subpage #menu .maincolumn.anatomy .inner .intro ul li {
   background-color: #fff07e;
   border-radius: 10px;
-  font-size: 2.0rem;
+  font-size: 2rem;
   line-height: 1.5em;
   margin: 0 0 30px 0;
   padding: 10px 0;
@@ -1072,7 +1295,7 @@ body #container.subpage #menu .maincolumn.anatomy .inner .intro .nsca p {
   border-bottom: 1px solid #000;
   margin: 0 0 0 150px;
   padding: 15px 10px;
-  font-size: 2.0rem;
+  font-size: 2rem;
   line-height: 1.6em;
 }
 body #container.subpage #menu .maincolumn.anatomy .bg_001 {
@@ -1105,7 +1328,7 @@ body #container.subpage #menu .maincolumn.face .inner .intro ul.baloon li {
   box-sizing: border-box;
 }
 body #container.subpage #menu .maincolumn.face .inner .beforafter .title h2 {
-  font-size: 3.0rem;
+  font-size: 3rem;
   text-align: center;
 }
 body #container.subpage #menu .maincolumn.face .inner .beforafter .title p {
@@ -1139,7 +1362,6 @@ body #container.subpage #menu .maincolumn.face .inner .beforafter ul.difference_
   background-image: url(../images/top/ba_arrow.png);
   background-repeat: no-repeat;
   background-position: center;
-  -webkit-background-size: 18px auto;
   background-size: 18px auto;
   position: relative;
 }
@@ -1160,7 +1382,7 @@ body #container.subpage #menu .maincolumn.face .inner .beforafter ul.difference_
   z-index: 10;
   bottom: 0;
   right: -5px;
-  content: '';
+  content: "";
 }
 body #container.subpage #menu .maincolumn.face .inner .beforafter ul.difference_list li .photo_wrap p.after {
   float: right;
@@ -1175,7 +1397,7 @@ body #container.subpage #menu .maincolumn.face .inner .beforafter ul.difference_
   z-index: 10;
   bottom: 0;
   right: -5px;
-  content: '';
+  content: "";
 }
 body #container.subpage #menu .maincolumn.face .inner .beforafter ul.difference_list li .photo_wrap p img {
   width: 190px;
@@ -1225,7 +1447,6 @@ body #container.subpage #menu .maincolumn.bone .inner .beforafter ul.difference_
   background-image: url(../images/top/ba_arrow.png);
   background-repeat: no-repeat;
   background-position: center;
-  -webkit-background-size: 18px auto;
   background-size: 18px auto;
   position: relative;
 }
@@ -1246,7 +1467,7 @@ body #container.subpage #menu .maincolumn.bone .inner .beforafter ul.difference_
   z-index: 10;
   bottom: 0;
   right: -5px;
-  content: '';
+  content: "";
 }
 body #container.subpage #menu .maincolumn.bone .inner .beforafter ul.difference_list li .photo_wrap p.after {
   float: right;
@@ -1261,7 +1482,7 @@ body #container.subpage #menu .maincolumn.bone .inner .beforafter ul.difference_
   z-index: 10;
   bottom: 0;
   right: -5px;
-  content: '';
+  content: "";
 }
 body #container.subpage #menu .maincolumn.bone .inner .beforafter ul.difference_list li .photo_wrap p img {
   width: 190px;
@@ -1374,7 +1595,35 @@ body #container.subpage #voice .maincolumn section .inner .voice_box::after {
   z-index: 10;
   bottom: -32px;
   left: 100px;
-  content: '';
+  content: "";
+}
+body #container.subpage #staff .staff_wrap .inner {
+  padding: 100px 0 30px 0;
+  width: 970px;
+}
+body #container.subpage #staff .staff_wrap .inner .text_wrap {
+  width: 100%;
+  margin-bottom: 50px;
+}
+body #container.subpage #staff .staff_wrap .inner .text_wrap .left {
+  width: 456px;
+}
+body #container.subpage #staff .staff_wrap .inner .text_wrap .right {
+  width: 456px;
+}
+body #container.subpage #staff .staff_wrap .inner .text_wrap .text_box {
+  margin-bottom: 20px;
+}
+body #container.subpage #staff .staff_wrap .inner h3 {
+  font-size: 2rem;
+  font-weight: bold;
+  border-bottom: 1px solid #00a85e;
+  margin: 0 0 20px 0;
+  padding: 0 0 5px 0;
+}
+body #container.subpage #staff .staff_wrap .inner p {
+  font-size: 1.8rem;
+  line-height: 2em;
 }
 body #container.subpage #staff .maincolumn {
   -webkit-border-top-left-radius: 100px;
@@ -1384,12 +1633,10 @@ body #container.subpage #staff .maincolumn {
   border-top-left-radius: 100px;
   border-bottom-left-radius: 100px;
   background-color: rgba(225, 244, 195, 0.5);
-  margin: 0 0 0 90px;
+  margin: 0 0 80px 90px;
 }
 body #container.subpage #staff .maincolumn .inner {
-  padding: 100px 0 30px 0;
-  width: 970px;
-  margin: 0 auto;
+  margin: 0 auto 0 90px;
 }
 body #container.subpage #staff .maincolumn .inner .staff_photo {
   position: absolute;
@@ -1421,29 +1668,51 @@ body #container.subpage #staff .maincolumn .inner .profile a {
   text-decoration: underline;
   margin-bottom: 10px;
 }
-body #container.subpage #staff .maincolumn .inner .text_wrap {
-  width: 100%;
-  margin-bottom: 50px;
+body #container.subpage #staff .member {
+  -webkit-border-top-right-radius: 100px;
+  -webkit-border-bottom-right-radius: 100px;
+  -moz-border-radius-topright: 100px;
+  -moz-border-radius-bottomright: 100px;
+  border-top-right-radius: 100px;
+  border-bottom-right-radius: 100px;
+  background-color: rgba(225, 244, 195, 0.5);
+  margin: 0 90px 0 0;
 }
-body #container.subpage #staff .maincolumn .inner .text_wrap .left {
+body #container.subpage #staff .member .inner {
+  margin: 0 90px 0 auto;
+}
+body #container.subpage #staff .member .inner .staff_photo {
+  position: absolute;
+  top: 0px;
+  left: 488px;
+}
+body #container.subpage #staff .member .inner .profile {
+  position: relative;
+  left: 0;
+  margin-bottom: 70px;
+  padding: 35px 0;
   width: 456px;
+  height: 464px;
 }
-body #container.subpage #staff .maincolumn .inner .text_wrap .right {
-  width: 456px;
-}
-body #container.subpage #staff .maincolumn .inner .text_wrap .text_box {
-  margin-bottom: 20px;
-}
-body #container.subpage #staff .maincolumn .inner .text_wrap .text_box h3 {
-  font-size: 2.0rem;
+body #container.subpage #staff .member .inner .profile .name {
+  font-size: 3.5rem;
   font-weight: bold;
-  border-bottom: 1px solid #00a85e;
-  margin: 0 0 20px 0;
-  padding: 0 0 5px 0;
+  margin-bottom: 40px;
 }
-body #container.subpage #staff .maincolumn .inner .text_wrap .text_box p {
+body #container.subpage #staff .member .inner .profile p {
   font-size: 1.8rem;
-  line-height: 2.0em;
+  line-height: 1.8em;
+  margin-bottom: 15px;
+}
+body #container.subpage #staff .member .inner .profile p.position-name {
+  margin-bottom: 60px;
+}
+body #container.subpage #staff .member .inner .profile a {
+  color: #00a85e;
+  display: inline-block;
+  font-size: 1.6rem;
+  text-decoration: underline;
+  margin-bottom: 10px;
 }
 body #container.subpage #staff .insta {
   width: 950px;
