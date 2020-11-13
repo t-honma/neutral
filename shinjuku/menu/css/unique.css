@@ -1,0 +1,2311 @@
+section#menuCont {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	padding: 0 60px 60px;
+	overflow: hidden;
+	width: 100%;
+}
+body.radon section#menuCont, body.ems section#menuCont, body.scarp section#menuCont,
+body.white section#menuCont, body.face section#menuCont {
+	overflow: visible;
+}
+p.normal{
+text-align:left;
+width:90%;
+max-width:866px;
+margin:0 auto 24px;
+}
+section#menuCont > ul {
+	font-size: 0;
+	max-width: 1000px;
+	margin: 0 auto;
+	text-align: center;
+}
+section#menuCont > ul li {
+	display: inline-block;
+	width: 27%;
+	margin: 0 3% 5%;
+	vertical-align: top;
+	font-size: 14px;
+	border-radius: 4px;
+}
+section#menuCont ul li a {
+	width: 100%;
+	display: block;
+	border-radius: 4px;
+}
+section#menuCont ul li a img {
+	display: block;
+	width: 100%;
+	border-radius: 4px;
+}
+section#menuCont > ul li p {
+	font-size: 13px;
+	text-align: left;
+	margin: 24px auto 0
+}
+section#menuCont > ul li p b {
+	display: block;
+	margin: 0 auto 12px;
+	line-height: 1;
+	font-size: 15px;
+	text-align: center;
+}
+
+@media all and (max-width: 640px) {
+section#menuCont ul li {
+	width: auto;
+	margin: 0 auto 24px;
+	display: block;
+	font-size: 14px;
+}
+}
+body.menu section#menuCont {
+	text-align: center;
+	padding: 0;
+	font-size: 0;
+}
+body.menu section#what {
+	font-size: 0;
+	max-width: 866px;
+	margin: 0 auto;
+	padding: 48px 0 32px;
+}
+body.menu section#what div {
+	width: 65%;
+	margin: 0 5% 0 0;
+	display: inline-block;
+	vertical-align: top;
+}
+body.menu section#what dl.bodyOrder {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	display: inline-block;
+	vertical-align: top;
+	width: 25%;
+	margin: 0 0 0 5%;
+	border-radius: 4px;
+	border: 1px solid #cc6666;
+	border-top: none;
+}
+body.menu section#what dl.bodyOrder dt {
+	margin: 0 0 12px 0;
+	padding: 12px 0 12px 0;
+	border-bottom: 1px solid #fff;
+	background: #dd6666;
+	border-radius: 4px 4px 0 0;
+}
+body.menu section#what dl.bodyOrder dt p {
+	line-height: 1;
+	color: #fff;
+	text-align: center;
+}
+body.menu section#what dl.bodyOrder dd {
+	width: auto;
+	display: block;
+	margin: 0 12px 12px;
+	padding: 0 0 12px 0;
+	border-bottom: 1px dotted #cc6666;
+}
+body.menu section#what dl.bodyOrder dd:last-child {
+	margin: 0 12px 12px;
+	padding: 0 0 0 0;
+	border-bottom: none;
+}
+body.menu section#what dl.bodyOrder dd p {
+	line-height: 1;
+	color: #cc6666;
+	text-align: center;
+}
+body.menu section#what i {
+	display: inline-block;
+	font-size: 11px;
+	color: #cc9999;
+	margin: 24px auto 0;
+	padding: 12px 0;
+	border-top: 1px dotted #cc9999;
+	border-bottom: 1px dotted #cc9999;
+}
+
+@media all and (max-width: 640px) {
+body.menu section#what div {
+	width: 90%;
+	margin: 0 auto 24px;
+	display: block;
+}
+body.menu section#what dl.bodyOrder {
+	display: block;
+	width:auto;
+	width: 90%;
+	margin: 0 auto;
+}
+body.menu section#what dl.bodyOrder dt {
+	display: block;
+}
+body.menu section#what dl.bodyOrder dt span {
+	padding: 3px 16px;
+}
+body.menu section#what dl.bodyOrder dd {
+	display: block;
+}
+body.menu section#what dl.bodyOrder dd p {
+	margin: 0 auto;
+	text-align: center;
+	display: block;
+}
+body.menu section#what dl.bodyOrder dd p:after {
+	content: none;
+}
+body.menu section#what i {
+	display: block;
+	text-align: left;
+	line-height: 1.8;
+}
+body.menu section#what i br {
+	display: none;
+}
+}
+body.menu section#menuCont div.menuUnit {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	display: inline-block;
+	vertical-align: top;
+	width: 80%;
+	margin: 0 5% 5%;
+	font-size: 14px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	position: relative;
+}
+body.menu section#menuCont div.menuUnit h2 {
+	background: #58bd91;
+	color: #fff;
+	padding: 12px;
+	margin: 4px;
+	font-size: 21px;
+	border-radius: 4px 4px 0 0;
+}
+body.menu section#menuCont div.menuUnit h3 {
+	margin: 16px 0 0;
+	padding: 0 0 16px;
+	line-height: 1;
+}
+body.menu section#menuCont div.menuUnit h3 p {
+	line-height: 1;
+}
+body.menu section#menuCont div.menuUnit dl {
+	border-top: 1px dotted #ccc;
+	margin: 0 16px;
+}
+body.menu section#menuCont div.menuUnit dl dt {
+	position: absolute;
+	left: -24px;
+	top: -24px;
+	padding: 20px 24px 24px 24px;
+	width: 70px;
+	height: 74px;
+	border-radius: 59px;
+	background: #b3953e;
+	color: #fff;
+	font-family: 'Playfair Display', serif;
+}
+body.menu section#menuCont div.menuUnit dl dt span {
+	display: block;
+	font-size: 24px;
+}
+body.menu section#menuCont div.menuUnit dl dt span small {
+	display: inline-block;
+	margin: 0 0 0 3px;
+	font-size: 14px;
+}
+body.menu section#menuCont div.menuUnit dl dd {
+}
+body.menu section#menuCont div.menuUnit dl dd p {
+	padding: 24px;
+	text-align: left;
+}
+body.menu section#menuCont div.hk_1 dl {
+	width: 90%;
+	max-width: 1000px;
+	margin: 0 auto 60px;
+	font-size: 0;
+}
+body.menu.ems section#menuCont div.hk_1 dl {
+	max-width: 866px;
+}
+body.menu section#menuCont div.hk_1 dl dt {
+	display: inline-block;
+	vertical-align: top;
+	width: 50%;
+}
+body.menu section#menuCont div.hk_1 dl dt img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.hk_1 dl dd {
+	display: inline-block;
+	vertical-align: top;
+	width: 50%;
+	padding: 0 0 0 48px;
+	box-sizing: border-box;
+}
+body.menu section#menuCont div.hk_1 dl dd p {
+	text-align: left;
+}
+body.menu section#menuCont div.hk_1 dl dd ul {
+	margin: 24px 0;
+}
+body.menu section#menuCont div.hk_1 dl dd ul li {
+	padding: 0 0 0 16px;
+	margin: 0 0 6px;
+	text-align: left;
+}
+body.menu section#menuCont div.hk_1 dl dd ul li:before {
+	content: '・';
+	display: inline;
+	font-size: 13px;
+	margin-left: -16px;
+}
+body.menu section#menuCont div.hk_1 dl dd ul li p {
+	display: inline;
+	font-size: 12px;
+	text-align: left;
+	color: #cc6666;
+}
+body.menu section#menuCont div.hk_1.mec {
+	background: #fff9d9;
+	padding: 24px 0;
+	margin: 0 auto 60px;
+}
+body.menu section#menuCont div.hk_1.mec dl {
+	max-width: 866px;
+	font-size: 0;
+	margin: 0 auto;
+}
+body.menu section#menuCont div.hk_1.mec dl dt {
+	width: 25%;
+	vertical-align: middle;
+}
+body.menu section#menuCont div.hk_1.mec > dl > dd {
+	width: 69%;
+	vertical-align: middle;
+	margin: 0 0 0 6%;
+	padding: 0;
+}
+body.menu section#menuCont div.hk_1.mec dl dd dl {
+	margin: 0 auto;
+	width: 100%;
+}
+body.menu section#menuCont div.hk_1.mec dl dd dl dt {
+	display: inline-block;
+	vertical-align: middle;
+	width: 80%;
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	padding: 0 48px 0 0;
+}
+body.menu section#menuCont div.hk_1.mec dl dd dl dt h1 {
+	font-size: 27px;
+	font-family: 'Playfair Display', serif;
+	color: #a88656;
+	text-align: left;
+	margin: 0 0 16px;
+}
+body.menu section#menuCont div.hk_1.mec dl dd dl dt h1 small {
+	font-size: 16px;
+	font-weight: 500;
+}
+body.menu section#menuCont div.hk_1.mec dl dd dl dd {
+	display: inline-block;
+	vertical-align: middle;
+	width: 20%;
+	padding: 0 0 0 0;
+}
+body.menu section#menuCont div.hk_1.mec dl dd dl dd img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.hk_2 {
+	font-size: 0;
+	max-width: none;
+	margin: 0 auto 60px;
+}
+body.menu section#menuCont ul.hk_2 li {
+	width: 20%;
+	margin: 0;
+	padding: 0;
+}
+body.menu section#menuCont ul.hk_2 li img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.hk_3 {
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 60px;
+}
+body.menu section#menuCont div.hk_3 dl dd ul {
+	margin: 12px auto;
+}
+body.menu section#menuCont div.hk_3 dl dd ul li {
+}
+body.menu section#menuCont div.hk_3 dl dd ul li p {
+	color: #cc6666;
+}
+body.menu section#menuCont div.hk_3 dl {
+	font-size: 0;
+	position: relative;
+	overflow: visible;
+}
+body.menu section#menuCont div.hk_3 dl dt {
+	display: inline-block;
+	vertical-align: top;
+	width: 50%;
+	padding: 0 48px 0 0;
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+}
+body.menu section#menuCont div.hk_3 dl dt img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.hk_3 dl dd h2 {
+	margin: 0 0 16px 0;
+}
+body.menu section#menuCont div.hk_3 dl dd h2 p {
+	color: #a88656;
+	font-size: 20px;
+	text-align: left;
+	line-height: 1.5;
+}
+body.menu section#menuCont div.hk_3 dl dd {
+	display: inline-block;
+	vertical-align: top;
+	width: 50%;
+}
+body.menu section#menuCont div.hk_3 dl dd p {
+	text-align: left;
+}
+body.menu section#menuCont div.ems_1 {
+	margin: 0 auto 60px;
+}
+body.menu section#menuCont div.ems_1 > h2 {
+	margin: 0 auto 12px;
+	background: #dd6666;
+	max-width: 866px;
+	border-radius: 8px 8px 0 0;
+}
+body.menu section#menuCont div.ems_1 > h2 p {
+	color: #fff;
+	font-size: 21px;
+	font-family: 'Playfair Display', serif;
+	font-weight: normal;
+}
+body.menu section#menuCont div.ems_1 dl {
+	font-size: 0;
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 12px;
+	background: #efefef;
+}
+body.menu section#menuCont div.ems_1 dl dt {
+	display: inline-block;
+	vertical-align: top;
+	width: calc(100% - 312px);
+	background: #efefef;
+	box-sizing: border-box;
+	padding: 24px 24px 0 24px;
+	text-align: left;
+}
+body.menu section#menuCont div.ems_1 dl dt h1 {
+	font-size: 21px;
+	font-family: 'Playfair Display', serif;
+	color: #a88656;
+	text-align: left;
+	margin: 0 0 8px 0;
+}
+body.menu section#menuCont div.ems_1 dl dt p {
+	text-align: left;
+}
+body.menu section#menuCont div.ems_1 dl dd {
+	display: inline-block;
+	vertical-align: top;
+	width: 300px;
+	padding: 0 0 0 12px;
+	background: #fff;
+}
+body.menu section#menuCont div.ems_1 dl dd img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.ems_1 dl dt dl {
+	display: inline-block;
+	margin: 12px 0 0 0;
+}
+body.menu section#menuCont div.ems_1 dl dt dl dt {
+	display: inline-block;
+	vertical-align: top;
+	color: #fff;
+	background: #dd6666;
+	padding: 8px;
+	line-height: 1;
+	border-radius: 4px 0 0 4px;
+	font-size: 12px;
+	width: auto;
+}
+body.menu section#menuCont div.ems_1 dl dt dl dd {
+	display: inline-block;
+	vertical-align: top;
+	color: #cc6666;
+	border: 1px solid #dd6666;
+	padding: 7px 8px;
+	line-height: 1;
+	border-radius: 0 4px 4px 0;
+	font-size: 12px;
+	width: auto;
+}
+body.menu section#menuCont div.radon_1 {
+	margin: 0 auto 60px;
+}
+body.menu section#menuCont div.radon_1 dl {
+	font-size: 0;
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 36px;
+}
+body.menu section#menuCont div.radon_1 dl dt {
+}
+body.menu section#menuCont div.radon_1 dl dt h1 {
+	font-size: 21px;
+	font-family: 'Playfair Display', serif;
+	color: #a88656;
+	text-align: left;
+	margin: 0 0 16px;
+}
+body.menu section#menuCont div.radon_1 dl dd p {
+	text-align: left;
+}
+body.menu section#menuCont div.radon_1 i {
+	display: block;
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 36px;
+}
+body.menu section#menuCont div.radon_1 i img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.radon_2 dl {
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 60px;
+	font-size: 0;
+}
+body.menu section#menuCont div.radon_2 dl dt {
+	display: inline-block;
+	vertical-align: top;
+	width: 30%;
+}
+body.menu section#menuCont div.radon_2 dl dt img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.radon_2 dl dd {
+	display: inline-block;
+	vertical-align: top;
+	width: 70%;
+	padding: 0 0 0 48px;
+	box-sizing: border-box;
+}
+body.menu section#menuCont div.radon_2 dl dd p {
+	text-align: left;
+}
+body.menu section#menuCont div.scarp_1 dl {
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 60px;
+	font-size: 0;
+}
+body.menu section#menuCont div.scarp_1 dl dt {
+	display: inline-block;
+	vertical-align: top;
+	width: 30%;
+}
+body.menu section#menuCont div.scarp_1 dl dt img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.scarp_1 dl dd {
+	display: inline-block;
+	vertical-align: top;
+	width: 70%;
+	padding: 0 0 0 48px;
+	box-sizing: border-box;
+}
+body.menu section#menuCont div.scarp_1 dl dd p {
+	text-align: left;
+}
+body.menu section#menuCont div.scarp_1 dl dd dl {
+	font-size: 0;
+	margin: 0;
+	display: block;
+	text-align: left;
+	width: auto;
+	max-width: none;
+}
+body.menu section#menuCont div.scarp_1 dl dd dl dt {
+	display: inline-block;
+	vertical-align: top;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	width: 100px;
+}
+body.menu section#menuCont div.scarp_1 dl dd dl dd {
+	display: inline-block;
+	vertical-align: top;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	width: calc(100% - 100px);
+	max-width: none;
+}
+body.menu section#menuCont div.scarp_2 {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 60px;
+	font-size: 0;
+	padding: 24px;
+	border: 2px solid #ccc;
+	border-radius: 4px;
+	text-align: center;
+}
+body.menu section#menuCont div.scarp_2 h2 {
+	margin: 0 0 12px 0;
+}
+body.menu section#menuCont div.scarp_2 h2 p {
+	color: #a88656;
+	font-size: 24px;
+}
+body.menu section#menuCont div.scarp_2 dl {
+	display: inline-block;
+	vertical-align: top;
+	width: 15%;
+	margin: 0 3%;
+}
+body.menu section#menuCont div.scarp_2 dl:nth-of-type(1) {
+	margin: 0 3% 0 0;
+}
+body.menu section#menuCont div.scarp_2 dl:nth-of-type(5) {
+	margin: 0 0 0 3%;
+}
+body.menu section#menuCont div.scarp_2 dt {
+}
+body.menu section#menuCont div.scarp_2 dt img {
+	display: block;
+	width: 100%;
+	border-radius: 4px;
+}
+body.menu section#menuCont div.scarp_2 dd {
+	margin: 12px 0 0;
+}
+body.menu section#menuCont div.scarp_2 dd p {
+	font-size: 12px;
+	text-align: left;
+}
+body.menu section#menuCont div.scarp_2 dd p strong {
+	display: block;
+}
+body.menu section#menuCont div.scarp_3 {
+	font-size: 0;
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 60px;
+}
+body.menu section#menuCont div.scarp_3 > dl {
+	width: 45%;
+	margin: 0 5% 0 0;
+	display: inline-block;
+	vertical-align: top;
+}
+body.menu section#menuCont div.scarp_3 > dl:nth-child(2n) {
+	margin: 0 0 0 5%;
+}
+body.menu section#menuCont div.scarp_3 dl dt img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.scarp_3 dl > dd {
+}
+body.menu section#menuCont div.scarp_3 > dl > dd > h1 {
+	font-size: 21px;
+    font-family: 'Playfair Display', serif;
+    color: #a88656;
+    text-align: left;
+    margin: 24px 0 0 0;
+}
+body.menu section#menuCont div.scarp_3 > dl > dd > p {
+	margin: 16px 0 0 0;
+	text-align: left;
+}
+body.menu section#menuCont div.scarp_3 dl dd dl {
+	margin: 12px auto 0;
+	text-align: left;
+}
+body.menu section#menuCont div.scarp_3 dl dd dl dt {
+	display: inline-block;
+	vertical-align: top;
+	width: 60px;
+}
+body.menu section#menuCont div.scarp_3 dl dd dl dd {
+	display: inline-block;
+	vertical-align: top;
+	margin: 0;
+	width: calc(100% - 60px);
+}
+body.menu section#menuCont div.scarp_3 dl dd dl:nth-of-type(1) p {
+	color: #ff4444;
+	font-size: 13px;
+	line-height: 1.5;
+}
+body.menu section#menuCont div.scarp_3 dl dd dl:nth-of-type(2) p {
+	color: #6666ff;
+	font-size: 13px;
+	line-height: 1.5;
+}
+body.menu section#menuCont div.scarp_3 dl dd dl:nth-of-type(3) p {
+	color: #ff6666;
+	font-size: 13px;
+	line-height: 1.5;
+}
+body.menu section#menuCont div.scarp_4 dl {
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 60px;
+	font-size: 0;
+	position: relative;
+	overflow: visible;
+}
+body.menu section#menuCont div.scarp_4 dl dt {
+	display: inline-block;
+	vertical-align: top;
+	width: 70%;
+	padding: 0 48px 0 0;
+	box-sizing: border-box;
+}
+body.menu section#menuCont div.scarp_4 dl dt h2 {
+	margin: 0 0 16px 0;
+}
+body.menu section#menuCont div.scarp_4 dl dt h2 p {
+	color: #a88656;
+	font-size: 20px;
+	text-align: left;
+	line-height: 1.5;
+}
+body.menu section#menuCont div.scarp_4 dl dt p {
+	text-align: left;
+}
+body.menu section#menuCont div.scarp_4 dl dd {
+	display: inline-block;
+	vertical-align: top;
+	width: 30%;
+}
+body.menu section#menuCont div.scarp_4 dl dd img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.scarp_1 dl dd dl dt p, body.menu section#menuCont div.scarp_1 dl dd dl dd p {
+	font-size: 12px;
+}
+body.menu section#menuCont div.white_3 {
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 60px;
+}
+body.menu section#menuCont div.white_3 ul {
+	font-size: 0;
+	margin: 36px auto 0;
+}
+body.menu section#menuCont div.white_3 ul li {
+	display: inline-block;
+	vertical-align: top;
+	width: 23%;
+	margin: 0 2.66% 0 0;
+}
+body.menu section#menuCont div.white_3 ul li h3 {
+	background: #a88656;
+	color: #fff;
+	font-size: 14px;
+	border-radius: 4px 4px 0 0;
+	line-height: 1;
+	padding: 8px 0;
+}
+body.menu section#menuCont div.white_3 ul li p {
+	font-size: 13px;
+	text-align: left;
+	padding: 10px;
+	border: 2px solid #a88656;
+	border-top: none;
+	border-radius: 0 0 4px 4px;
+	color: #a88656;
+}
+body.menu section#menuCont div.white_3 ul li:last-child {
+	margin: 0 0 0 0;
+}
+body.menu section#menuCont div.white_3 dl {
+	font-size: 0;
+	position: relative;
+	overflow: visible;
+}
+body.menu section#menuCont div.white_3 dl dt {
+	display: inline-block;
+	vertical-align: top;
+	width: 30%;
+}
+body.menu section#menuCont div.white_3 dl dt img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.white_3 dl dd h2 {
+	margin: 0 0 16px 0;
+}
+body.menu section#menuCont div.white_3 dl dd h2 p {
+	color: #a88656;
+	font-size: 20px;
+	text-align: left;
+	line-height: 1.5;
+}
+body.menu section#menuCont div.white_3 dl dd {
+	display: inline-block;
+	vertical-align: top;
+	width: 70%;
+	padding: 0 0 0 48px;
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+}
+body.menu section#menuCont div.white_3 dl dd p {
+	text-align: left;
+}
+body.menu section#menuCont div.white_3 dl dd:last-child {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	font-size: 14px;
+	text-align: center;
+	width: 90px;
+	height: 90px;
+	border-radius: 45px;
+	position: absolute;
+	top: -30px;
+	left: -30px;
+	color: #fff;
+	background: #dd6666;
+	z-index: 100;
+	margin: 0;
+	padding: 20px 10px;
+	display: inline-table;
+}
+body.menu section#menuCont div.white_3 dl dd:last-child:after {
+	content: '';
+	font-size: 10px;
+	display: block;
+	width: 20px;
+	height: 20px;
+	-moz-transform: rotate(-90deg);
+	-webkit-transform: rotate(-90deg);
+	-o-transform: rotate(-90deg);
+	-ms-transform: rotate(-90deg);
+	transform: rotate(-90deg);
+	background: #dd6666;
+	position: absolute;
+	bottom: 6px;
+	right: 6px;
+}
+body.menu section#menuCont div.white_4 {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 60px;
+	font-size: 0;
+	padding: 24px;
+	border: 2px solid #ccc;
+	border-radius: 4px;
+}
+body.menu section#menuCont div.white_4 h2 {
+	margin: 0 0 12px 0;
+}
+body.menu section#menuCont div.white_4 h2 p {
+	color: #a88656;
+	font-size: 24px;
+}
+body.menu section#menuCont div.white_4 > p {
+	font-size: 13px;
+	margin: 0 0 32px 0;
+}
+body.menu section#menuCont div.white_4 dl {
+	display: inline-block;
+	vertical-align: top;
+	width: 25%;
+	margin: 0 4% 0;
+}
+body.menu section#menuCont div.white_4 dl dt {
+}
+body.menu section#menuCont div.white_4 dl dt img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.white_4 dl dd {
+}
+body.menu section#menuCont div.white_4 dl dd p {
+	font-size: 12px;
+	text-align: left;
+}
+body.menu section#menuCont div.white_list {
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 60px;
+}
+body.menu section#menuCont div.white_list h2 {
+	margin: 0 0 32px 0;
+}
+body.menu section#menuCont div.white_list h2 p {
+	color: #a88656;
+	font-size: 24px;
+	text-align: center;
+	line-height: 1.5;
+}
+body.menu section#menuCont div.white_list table {
+	border-top: 1px solid #ccc;
+	border-left: 1px solid #ccc;
+}
+body.menu section#menuCont div.white_list tr td {
+	border-right: 1px solid #ccc;
+	border-bottom: 1px solid #ccc;
+	padding: 8px;
+}
+body.menu section#menuCont div.white_list tr:nth-child(1) td:nth-child(1) {
+	background: #999;
+}
+body.menu section#menuCont div.white_list tr:nth-child(1) td:nth-child(1) p {
+	color: #fff;
+}
+body.menu section#menuCont div.white_list tr td:nth-child(1) {
+	background: #f6f6f6;
+}
+body.menu section#menuCont div.white_list tr td:nth-child(2) {
+	width: 128px;
+}
+body.menu section#menuCont div.white_list tr:nth-child(1) td:nth-child(3) {
+	background: #00b0f0;
+}
+body.menu section#menuCont div.white_list tr:nth-child(1) td:nth-child(3) p {
+	color: #fff;
+}
+body.menu section#menuCont div.white_list tr td:nth-child(3) {
+	background: #f6f6f6;
+}
+body.menu section#menuCont div.white_list tr td:nth-child(3) p {
+	color: #00b0f0;
+}
+body.menu section#menuCont div.white_list tr td p {
+	font-size: 13px;
+}
+body.menu section#menuCont div.howto {
+	font-size: 0;
+	width: 90%;
+	max-width: 866px;
+	margin: 60px auto;
+}
+body.menu section#menuCont div.howto dl {
+	display: inline-block;
+	vertical-align: top;
+	width: 47%;
+	margin: 0 3% 0 0;
+	font-size: 0;
+}
+body.menu section#menuCont div.howto dl:nth-of-type(2n) {
+	margin: 0 0 0 3%;
+}
+body.menu section#menuCont div.howto dl.manga dt {
+	width: 160px;
+	height: 160px;
+	border-radius: 80px;
+	background: #333;
+	display: inline-block;
+	vertical-align: middle;
+	overflow: hidden;
+}
+body.menu section#menuCont div.howto dl.manga dt img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.howto dl.manga dd {
+	display: inline-block;
+	vertical-align: middle;
+	padding: 0 0 0 36px;
+	width: calc(100% - 196px);
+	text-align: left;
+}
+body.menu section#menuCont div.howto dl.manga dd a {
+	line-height: 1;
+	font-size: 12px;
+	color: #fff;
+	background: #cc6666;
+	border-radius: 4px;
+	padding: 6px;
+	text-decoration: none;
+	display: inline-block;
+	margin: 12px 0 0 0;
+}
+body.menu section#menuCont div.howto dl.manga dd p {
+	text-align: left;
+	font-size: 13px;
+	line-height: 2;
+}
+body.menu section#menuCont div.howto dl.manga dd h2 {
+	margin: 0 0 16px 0;
+}
+body.menu section#menuCont div.howto dl.manga dd h2 p {
+	color: #a88656;
+	font-size: 18px;
+	text-align: left;
+	line-height: 1.5;
+}
+body.menu section#menuCont div.white_1 {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	font-size: 0;
+	width: 90%;
+	max-width: 866px;
+	margin: 36px auto;
+	padding: 24px;
+	border: 2px solid #ccc;
+	border-radius: 4px;
+}
+body.menu section#menuCont div.white_1 h2 {
+	margin: 0 auto 36px;
+}
+body.menu section#menuCont div.white_1 h2 p {
+	color: #a88656;
+	font-size: 24px;
+}
+body.menu section#menuCont div.white_1 dl {
+	width: 28%;
+	padding: 2.5%;
+	display: inline-block;
+	vertical-align: top;
+}
+body.menu section#menuCont div.white_1 > p {
+	background: #cc6666;
+	line-height: 1;
+	padding: 8px 0;
+	color: #fff;
+	margin: 0 0.5%;
+}
+body.menu section#menuCont div.white_1 dl.turn {
+	background: #ffe5ee;
+}
+body.menu section#menuCont div.white_1 dl dt {
+	margin: 0 0 8px;
+}
+body.menu section#menuCont div.white_1 dl dt img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont div.white_1 dd {
+	height: 100%;
+}
+body.menu section#menuCont div.white_1 dd p {
+	text-align: left;
+	font-size: 13px;
+}
+body.menu section#menuCont div.white_1 dd p strong {
+	text-align: left;
+	font-size: 13px;
+	display: block;
+	margin: 0 0 0px;
+}
+body.menu section#menuCont div.radon_1.white {
+	width: 90%;
+	max-width: 866px;
+	margin: 0 auto 48px;
+	font-size: 0;
+}
+body.menu section#menuCont div.radon_1.white dl {
+	width: 45%;
+	margin: 0 5% 5% 0;
+	display: inline-block;
+	vertical-align: top;
+}
+body.menu section#menuCont div.radon_1.white dl dt h1 small {
+	display: inline-block;
+	padding: 0 12px 0 0;
+	color: #cc6666;
+}
+body.menu section#menuCont div.radon_1.white dl:nth-of-type(2n) {
+	margin: 0 0 5% 5%;
+}
+body.menu section#menuCont dl.item {
+	width: 90%;
+	margin: 0 auto;
+	max-width: 866px;
+}
+body.menu section#menuCont dl.item dd {
+	text-align: left;
+	position: relative;
+}
+body.menu section#menuCont dl.item dd iframe {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+}
+body.menu section#menuCont dl.item dd h2 {
+	margin: 0 auto 16px;
+}
+body.menu section#menuCont dl.item dd h2 p {
+	font-size: 16px;
+	font-weight: bold;
+}
+body.menu section#menuCont dl.item dd p {
+	text-align: left;
+}
+body.menu section#menuCont dl.item dd dl {
+	display: inline-block;
+	vertical-align: top;
+	margin: 12px 24px 0 0;
+	max-width: 300px;
+	min-height: 128px;
+}
+body.face section#menuCont dl.item dd dl {
+ max-width: none;
+}
+body.menu section#menuCont dl.item dd dl dt {
+	display: inline-block;
+	vertical-align: top;
+	margin-right: 8px;
+	border-bottom: 1px dotted #ccc;
+}
+body.menu section#menuCont dl.item dd dl dt p {
+	font-weight: bold;
+	font-size: 13px;
+}
+body.menu section#menuCont dl.item dd dl dd {
+	display: inline-block;
+	vertical-align: top;
+	border-bottom: 1px solid #ccc;
+}
+body.menu section#menuCont dl.item dd dl dd p {
+	font-size: 13px;
+}
+body.menu.scarp section#menuCont > dl.item{
+	width: 90%;
+	margin: 0 auto;
+	max-width: 866px;
+	font-size:0;
+}
+body.menu.face section#menuCont > dl.item{
+	width: 90%;
+	margin: 0 auto 36px;
+	max-width: 866px;
+	font-size:0;
+}
+body.menu.scarp section#menuCont > dl.item > dt,
+body.menu.face section#menuCont > dl.item > dt{
+	display:inline-block;
+	vertical-align:top;
+	width:25%;
+}
+body.menu.scarp section#menuCont > dl.item > dt img,
+body.menu.face section#menuCont > dl.item > dt img{
+	display:block;
+	width:100%;
+}
+
+body.menu.scarp section#menuCont > dl.item > dd,
+body.menu.face section#menuCont > dl.item > dd{
+	display:inline-block;
+	vertical-align:top;
+	width:70%;
+	margin:0 0 0 5%;
+}
+body.menu.scarp section#menuCont > dl.item > dd > dl,
+body.menu.face section#menuCont > dl.item > dd > dl{
+	min-height:auto;
+}
+
+
+body.menu section#menuCont dl.item.dummy dt > span {
+	position: relative;
+	display:block;
+	border:1px solid #ccc;
+	border-radius:4px;
+	display:none;
+}
+body.menu section#menuCont dl.item.dummy dt > span >img{
+	width:100%;
+	display:block;
+}
+body.menu section#menuCont dl.item.dummy dt > span:before {
+	content: '';
+	width: 142%;
+	height: 1px;
+	background: #ccc;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	-moz-transform: translate(-50%, -50%) rotate(-45deg);
+	-webkit-transform: translate(-50%, -50%) rotate(-45deg);
+	-o-transform: translate(-50%, -50%) rotate(-45deg);
+	-ms-transform: translate(-50%, -50%) rotate(-45deg);
+	transform: translate(-50%, -50%) rotate(-45deg);
+}
+body.menu section#menuCont dl.item.dummy dt > span:after {
+	content: '';
+	width: 142%;
+	height: 1px;
+	background: #ccc;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	-moz-transform: translate(-50%, -50%) rotate(45deg);
+	-webkit-transform: translate(-50%, -50%) rotate(45deg);
+	-o-transform: translate(-50%, -50%) rotate(45deg);
+	-ms-transform: translate(-50%, -50%) rotate(45deg);
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+
+
+body.menu section#menuCont dl.tera {
+	width: 35%;
+	margin: 0 5% 0 0;
+	display: inline-block;
+	vertical-align: top;
+	text-align: left;
+}
+body.menu section#menuCont dl.tera dt {
+	margin: 0 0 12px;
+}
+body.menu section#menuCont dl.tera dt p {
+	font-size: 16px;
+	font-weight: bold;
+}
+body.menu section#menuCont dl.tera dd p {
+	margin: 0 0 12px;
+}
+body.menu section#menuCont dl.teq {
+	width: 35%;
+	margin: 0 0 0 5%;
+	display: inline-block;
+	vertical-align: top;
+	text-align: left;
+}
+body.menu section#menuCont dl.teq dt {
+	margin: 0 0 12px;
+}
+body.menu section#menuCont dl.teq dt p {
+	font-size: 16px;
+	font-weight: bold;
+}
+body.menu section#menuCont dl.teq dd p {
+	font-size: 12px;
+}
+body.menu section#menuCont dl.teq dd b {
+	font-size: 12px;
+	display: inline-block;
+}
+body.menu section#menuCont dl.teq dd b:after {
+	content: '：'
+}
+body.menu section#menuCont div.voiceUnit {
+	background: #bf9b69;
+	margin: 12px auto 0;
+	padding: 36px 36px 24px;
+}
+body.menu section#menuCont dl.voice {
+	max-width: 720px;
+	margin: 0 auto;
+	position: relative;
+}
+body.menu section#menuCont dl.voice dt {
+	display: inline-block;
+	vertical-align: top;
+	text-align: left;
+	width: 60px;
+}
+body.menu section#menuCont dl.voice dt p {
+	line-height: 1.2;
+	font-size: 12px;
+	color: #755229;
+}
+body.menu section#menuCont dl.voice dt p img {
+	margin: 0 auto 12px;
+	display: block;
+}
+body.menu section#menuCont dl.voice dd {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	display: inline-block;
+	vertical-align: top;
+	text-align: left;
+	margin: 0 0 0 24px;
+	width: calc(100% - 84px);
+	border-radius: 4px;
+	/*border:1px solid #307167;*/
+	padding: 16px;
+	background: #fff;
+}
+body.menu section#menuCont dl.voice dd:after {
+	content: '';
+	font-size: 10px;
+	display: block;
+	width: 10px;
+	height: 10px;
+	/*
+border-top:1px solid #307167;
+border-left:1px solid #307167;
+*/
+	-moz-transform: rotate(-45deg);
+	-webkit-transform: rotate(-45deg);
+	-o-transform: rotate(-45deg);
+	-ms-transform: rotate(-45deg);
+	transform: rotate(-45deg);
+	background: #fff;
+	position: absolute;
+	top: 24px;
+	left: 79px;
+}
+body.menu section#menuCont dl.voice dd p {
+	font-size: 12px;
+	color: #755229;
+}
+body.menu section#menuCont p a {
+	font-size: 12px;
+	color: #fff;
+	border-bottom: 1px dotted #fff;
+	text-decoration: none;
+	display: inline-block;
+	margin: 24px auto 0;
+	line-height: 1;
+}
+/*bone*/
+
+body.menu section#menuCont dl.sample {
+	max-width: 80%;
+	margin: 0 auto 48px;
+	border-top: 1px dotted #ccc;
+	padding: 48px 0 0 0;
+}
+body.menu section#menuCont dl.sample > dt p {
+	display: inline-block;
+	margin: 0 auto;
+	border-radius: 36px;
+	background: #755229;
+	color: #fff;
+	line-height: 1;
+	padding: 6px 24px;
+}
+body.menu section#menuCont dl.sample > dd:after {
+	content: "";
+	display: block;
+	clear: both;
+}
+body.menu section#menuCont dl.sample > dd p {
+	margin: 12px auto 24px;
+}
+body.menu section#menuCont dl.sample dd dl {
+	/*	display: inline-block;
+	vertical-align:top;
+*/
+	float: left;
+	width: 40%;
+	position: relative;
+	margin: 0 5% 2%;
+}
+body.menu section#menuCont dl.sample dd ul {
+	float: left;
+	width: 40%;
+	position: relative;
+	margin: 0 5% 2%;
+}
+body.menu section#menuCont dl.sample dd ul:before {
+	content: '→';
+	display: block;
+	vertical-align: middle;
+	width: 12px;
+	font-size: 12px;
+	position: absolute;
+	top: 50%;
+	left: -13%;
+	-webkit-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+}
+body.menu section#menuCont dl.sample dd > span {
+	float: left;
+	width: 40%;
+	position: relative;
+	margin: 0 5% 2%;
+}
+body.menu section#menuCont dl.sample dd > span p{
+	text-align:left;
+}
+body.menu section#menuCont dl.sample dd div {
+	/*	display: inline-block;
+	vertical-align:top;
+*/
+	float: right;
+	width: 32%;
+	position: relative;
+	margin: 0 9% 2%;
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	border-radius: 4px;
+	border-top: 1px solid #ddd;
+	border-right: 1px solid #ddd;
+	border-left: 1px solid #ddd;
+	font-size: 0;
+}
+body.menu section#menuCont dl.sample dd > div > p {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	display: inline-block;
+	width: 50%;
+	background: #ddd;
+	border-radius: 0 0 0 4px;
+}
+body.menu section#menuCont dl.sample dd > div > p:nth-of-type(2){
+	background: #a88656;
+	border-radius: 0 0 4px 0;
+	color:#fff;
+}
+body.menu section#menuCont dl.sample dd div div{
+	position:absolute;
+	top:-36px;
+	right:-36px;
+	width:180px;
+	height:180px;
+	border-radius:90px;
+	background:#dd6666;
+	border:none;
+	margin:0;
+}
+body.menu section#menuCont dl.sample dd div div p{
+	color:#fff;
+	line-height:1.5;
+	padding:24px 12px 0;
+}
+body.menu section#menuCont dl.sample dd div div p small{
+font-size:16px;
+font-weight:bold;
+display:block;
+margin:0 auto 6px;
+}
+body.menu section#menuCont dl.sample dd dl img {
+}
+body.menu section#menuCont dl.sample dd dl dt {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	display: inline-block;
+	vertical-align: middle;
+	width: 40%;
+	margin: 0 10% 0 0;
+	border-radius: 4px;
+	border-top: 1px solid #ddd;
+	border-right: 1px solid #ddd;
+	border-left: 1px solid #ddd;
+}
+body.menu section#menuCont dl.sample dd dl dt:after {
+	content: '→';
+	display: block;
+	vertical-align: middle;
+	width: 12px;
+	font-size: 12px;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	-webkit-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+}
+body.menu section#menuCont dl.sample dd dl dd {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	display: inline-block;
+	vertical-align: middle;
+	width: 40%;
+	margin: 0 0 0 10%;
+	border-radius: 4px;
+	border-top: 1px solid #a88656;
+	border-right: 1px solid #a88656;
+	border-left: 1px solid #a88656;
+}
+body.menu section#menuCont dl.sample dd dl dt img, body.menu section#menuCont dl.sample dd dl dd img, body.menu section#menuCont dl.sample dd div img {
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont dl.sample dd dl dt p, body.menu section#menuCont dl.sample dd dl dd p, body.menu section#menuCont dl.sample dd > div > p {
+	line-height: 1;
+	padding: 6px;
+	background: #ddd;
+	margin: 0;
+	font-size: 12px;
+	border-radius: 0 0 2px 2px;
+}
+body.menu section#menuCont dl.sample dd dl dd p {
+	line-height: 1;
+	padding: 6px;
+	background: #a88656;
+	margin: 0;
+	color: #fff;
+	font-size: 12px;
+	border-radius: 0 0 2px 2px;
+}
+
+body.menu section#menuCont dl.sample dd ul li:first-child {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	display: inline-block;
+	vertical-align: middle;
+	width: 40%;
+	margin: 0 10% 0 0;
+	border-radius: 4px;
+	border-top: 1px solid #ddd;
+	border-right: 1px solid #ddd;
+	border-left: 1px solid #ddd;
+}
+body.menu section#menuCont dl.sample dd ul li:last-child {
+	-webkit-box-sizing: border-box;
+	-ms-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-o-box-sizing: border-box;
+	box-sizing: border-box;
+	display: inline-block;
+	vertical-align: middle;
+	width: 40%;
+	margin: 0 0 0 10%;
+	border-radius: 4px;
+	border-top: 1px solid #a88656;
+	border-right: 1px solid #a88656;
+	border-left: 1px solid #a88656;
+}
+body.menu section#menuCont dl.sample dd ul li img{
+	display: block;
+	width: 100%;
+}
+body.menu section#menuCont dl.sample dd ul li p {
+	line-height: 1;
+	padding: 6px;
+	background: #a88656;
+	margin: 0;
+	color: #fff;
+	font-size: 12px;
+	border-radius: 0 0 2px 2px;
+}
+
+
+
+
+
+
+
+
+
+body.menu.scarp section#menuCont dl.sample{
+	width:90%;
+	max-width:866px;
+	padding-bottom:24px;
+	border-bottom:1px dotted #ccc;
+}
+body.menu.scarp section#menuCont > dl.sample > dt{
+	display:inline-block;
+	vertical-align:top;
+	width:35%;
+}
+body.menu.scarp section#menuCont > dl.sample > dt img{
+	display:block;
+	width:100%;
+	margin:0 auto 16px;
+}
+body.menu.scarp section#menuCont > dl.sample > dt h2 {
+	margin: 0 0 32px 0;
+}
+body.menu.scarp section#menuCont > dl.sample > dt h2 p {
+	color: #a88656;
+	font-size: 24px;
+	text-align: center;
+	line-height: 1.5;
+	padding:0;
+}
+
+body.menu.scarp section#menuCont > dl.sample > dt p{
+	display:block;
+	color:#555;
+	background:none;
+	border-radius:0;
+	text-align:left;
+	padding:0;
+	line-height:2.4;
+}
+body.menu.scarp section#menuCont > dl.sample > dd{
+	display:inline-block;
+	vertical-align:top;
+	width:55%;
+	padding:0 0 0 10%;
+}
+body.menu.scarp section#menuCont dl.sample > dd > dl{
+	display:block;
+	width:auto;
+	margin:0 0 24px;
+}
+body.menu.scarp section#menuCont dl.sample > dd > dl dt{
+	width:45%;
+	margin:0 5% 0 0;
+}
+body.menu.scarp section#menuCont dl.sample > dd > dl dd{
+	width:45%;
+	margin:0 0 0 5%;
+}
+
+body.menu section#menuCont ul.other {
+	border-top: 1px dotted #ddd;
+	padding: 12px 0 0 0;
+	max-width: none;
+	margin: 60px 0 0 0;
+}
+body.menu section#menuCont ul.other li {
+	display: inline-block;
+	margin: 0 12px;
+	width: auto;
+}
+body.menu section#menuCont ul.other li:after {
+	content: '|';
+	margin-left: 12px;
+	display: inline-block;
+	color: #ccc;
+}
+body.menu section#menuCont ul.other li:last-child:after {
+	content: none;
+	margin-right: 0;
+}
+body.menu section#menuCont ul.other li p, body.menu section#menuCont ul.other li p a {
+	display: inline-block;
+	line-height: 1;
+	margin: 0;
+	font-size: 13px;
+}
+body.menu section#menuCont ul.other li p {
+	color: #222;
+}
+body.menu section#menuCont ul.other li p a {
+	color: #755229;
+}
+
+@media all and (max-width: 640px) {
+video{
+width:90% !important;
+}
+
+body.menu section#menuCont div.hk_1.mec{
+margin:0 auto 24px;
+}
+body.menu section#menuCont div.hk_1.mec dl dt {
+	width: 40%;
+	display:block;
+	margin:0 auto 12px;
+}
+body.menu section#menuCont div.hk_1.mec > dl > dd {
+	width:auto;
+	display:block;
+	margin:0;
+	padding:0;
+}
+body.menu section#menuCont div.hk_1.mec dl dd dl {
+	margin: 0 auto;
+	width: auto;
+}
+body.menu section#menuCont div.hk_1.mec dl dd dl dt {
+	display:block;
+	width:auto;
+	margin:0;
+	padding:0;
+}
+body.menu section#menuCont div.hk_1.mec dl dd dl dt h1{
+font-size:21px;
+}
+body.menu section#menuCont div.hk_1.mec dl dd dl dd {
+	display:none;
+}
+
+body.menu section#menuCont div.hk_2{
+display:none;
+}
+body.menu section#menuCont div.hk_3{
+margin:0 auto 24px;
+padding:0 0 24px;
+border-bottom:1px dotted #ccc;
+}
+body.menu section#menuCont div.hk_3 dl dt{
+display:block;
+width:auto;
+margin:0 auto 24px;
+padding:0;
+}
+body.menu section#menuCont div.hk_3 dl dd{
+display:block;
+width:auto;
+margin:0 auto;
+padding:0;
+}
+body.menu section#menuCont div.hk_3 dl dd ul li{
+margin:0;
+}
+body.menu section#menuCont div.radon_1 {
+}
+body.menu section#menuCont div.radon_1 dl{
+margin:0 auto 24px;
+}
+body.menu section#menuCont div.radon_1 dl dt h1{
+font-size:18px;
+}
+body.menu section#menuCont div.radon_1.white{
+margin:0 auto 24px;
+padding:0 0 24px;
+border-bottom:1px dotted #ccc;
+}
+
+body.menu section#menuCont div.radon_1.white dl,
+body.menu section#menuCont div.radon_1.white dl:nth-of-type(2n){
+width:auto;
+margin:0 auto 12px;
+}
+
+body.menu section#menuCont div.ems_1 dl dt{
+display:block;
+width:auto;
+margin:0 auto 24px;
+}
+body.menu section#menuCont div.ems_1 dl dt h1{
+font-size:18px;
+}
+body.menu section#menuCont div.ems_1 dl dd{
+display:block;
+width:auto;
+margin:0 auto;
+padding:0;
+}
+body.menu section#menuCont div.scarp_2{
+padding-bottom:0;
+margin:0 auto 24px;
+}
+body.menu section#menuCont div.scarp_2 dl,
+body.menu section#menuCont div.scarp_2 dl:nth-of-type(1),
+body.menu section#menuCont div.scarp_2 dl:nth-of-type(5){
+width:auto;
+margin:0 auto 24px;
+padding:0;
+}
+body.menu section#menuCont div.scarp_2 h2 p{
+font-size:18px;
+line-height:1.5;
+}
+body.menu section#menuCont div.scarp_3{
+width:90%;
+margin:0 auto 24px;
+padding:0 0 24px;
+border-bottom:1px dotted #ccc;
+}
+
+body.menu section#menuCont div.scarp_3 dl{
+width:auto;
+margin:0 auto 24px;
+padding:0;
+}
+body.menu section#menuCont div.scarp_3 > dl:nth-child(2n){
+width:auto;
+margin:0 auto 24px;
+padding:0;
+}
+body.menu section#menuCont div.scarp_4{
+width:90%;
+margin:0 auto 24px;
+padding:0 0 24px;
+border-bottom:1px dotted #ccc;
+}
+body.menu section#menuCont div.scarp_4 dl{
+width:auto;
+margin:0 auto;
+}
+body.menu section#menuCont div.scarp_4 dl dt{
+display:block;
+width:auto;
+margin:0 auto 24px;
+padding:0;
+}
+body.menu section#menuCont div.scarp_4 dl dd{
+display:block;
+width:auto;
+margin:0 auto;
+padding:0;
+}
+body.menu section#menuCont div.white_1{
+	padding:24px 0 0 0;
+}
+body.menu section#menuCont div.white_1 dl{
+	width:40%;
+	padding:2.5% 5%;
+}
+body.menu section#menuCont div.white_1 h2 {
+	margin: 0 24px 12px 24px;
+}
+body.menu section#menuCont div.white_1 h2 p {
+	color: #a88656;
+	font-size: 18px;
+	line-height:1.5;
+}
+body.menu section#menuCont div.white_1 dd p{
+font-size:11px;
+height:128px;
+}
+body.menu section#menuCont div.white_1 dd p strong{
+font-size:11px;
+line-height:1.5;
+}
+body.menu section#menuCont div.white_1 > p  {
+text-align:center;
+	font-size:12px;
+	margin:0;
+}
+
+
+body.menu section#menuCont div.white_3{
+margin:0 auto 24px;
+padding:0 0 24px;
+border-bottom:1px dotted #ccc;
+}
+body.menu section#menuCont div.white_3 dl dt {
+display:block;
+width:auto;
+margin:0 auto 24px;
+}
+body.menu section#menuCont div.white_3 dl dd {
+display:block;
+width:auto;
+margin:0 auto;
+padding:0;
+}
+body.menu section#menuCont div.white_3 dl dd h2 p{
+font-size:18px;
+}
+body.menu section#menuCont div.white_3 dl dd:last-child {
+width:auto;
+height:auto;
+top:0;
+left:0;
+right:auto;
+bottom:auto;
+display:block;
+border-radius:0;
+padding:6px 8px;
+}
+body.menu section#menuCont div.white_3 dl dd:last-child:after{ 
+content:none;
+}
+body.menu section#menuCont div.white_3 ul{}
+body.menu section#menuCont div.white_3 ul li{
+width:auto;
+display:block;
+margin:0 auto 12px;
+}
+
+body.menu section#menuCont div.white_4{
+	padding-bottom:0;
+	margin:0 auto 24px;
+}
+body.menu section#menuCont div.white_4 h2 {
+	margin: 0 0 12px 0;
+}
+body.menu section#menuCont div.white_4 h2 p {
+	color: #a88656;
+	font-size: 18px;
+	line-height:1.5;
+}
+body.menu section#menuCont div.white_4 > p {
+	font-size: 13px;
+	margin: 0 0 18px 0;
+}
+body.menu section#menuCont div.white_4 dl {
+	display:block;
+	width: auto;
+	margin:0 auto 16px;
+	font-size:0;
+}
+body.menu section#menuCont div.white_4 dl dt{
+	display:inline-block;
+	vertical-align:top;
+	width:35%;
+	margin:0 5% 0 0;
+}
+body.menu section#menuCont div.white_4 dl dd{
+	display:inline-block;
+	vertical-align:top;
+	width:60%;
+}
+
+body.menu section#menuCont div.white_list {
+	margin:0 auto 24px;
+	padding:0 0 24px;
+	border-bottom:1px dotted #ccc;
+}
+body.menu section#menuCont div.white_list h2 {
+	margin: 0 0 24px 0;
+}
+body.menu section#menuCont div.white_list h2 p {
+	color: #a88656;
+	font-size: 18px;
+	text-align: center;
+	line-height: 1.5;
+}
+body.menu section#menuCont div.white_list tr td:nth-child(2) {
+	width: auto;
+}
+body.menu section#menuCont dl.item dt img{
+display:block;
+width:100%;
+}
+
+body.menu section#menuCont dl.item dd iframe{
+position:static;
+width:100%;
+height:200px;
+}
+body.menu section#menuCont dl.item dd dl{
+min-height:auto;
+margin:24px auto ;
+}
+body.menu section#menuCont div.howto{
+	margin:0 auto 24px;
+	padding:0 0 24px;
+	border-bottom:1px dotted #ccc;
+}
+body.menu section#menuCont div.howto dl{
+width:40%;
+margin:0 5% 0 5%;
+}
+body.menu section#menuCont div.howto dl:nth-of-type(2n){
+width:40%;
+margin:0 5% 0 5%;
+}
+body.menu section#menuCont div.howto dl.manga dt{
+display:block;
+width:auto;height:auto;
+}
+body.menu section#menuCont div.howto dl.manga dd{
+display:block;
+width:auto;
+margin:16px auto 0;
+padding:0;
+}
+body.menu section#menuCont div.howto dl.manga dd h2 p{
+font-size:14px;
+}
+
+
+
+body.menu section#menuCont div.menuUnit {
+	width: 90%;
+	margin: 0 auto 24px;
+}
+body.menu section#menuCont div.menuUnit h2 {
+	font-size: 18px;
+}
+body.menu section#menuCont div.menuUnit h3 p {
+	text-align: center;
+}
+body.menu section#menuCont div.menuUnit dl {
+	margin: 0;
+}
+body.menu section#menuCont div.menuUnit dl dt {
+	position: static;
+	width: auto;
+	height: auto;
+	border-radius: 0;
+	padding: 6px;
+	font-size: 12px;
+	margin: -1px 0 0 0;
+}
+body.menu section#menuCont div.menuUnit dl dt span {
+	display: inline-block;
+	padding: 0 6px 0 0;
+	font-size: 14px;
+}
+body.menu section#menuCont div.menuUnit dl dt span small {
+	font-size: 12px;
+}
+body.menu section#menuCont div.menuUnit dl dt br {
+	display: none;
+}
+body.menu section#menuCont div.menuUnit dl dd {
+	padding: 0;
+}
+body.menu section#menuCont div.menuUnit dl dd p {
+	padding: 16px;
+}
+body.menu.scarp section#menuCont > dl.sample{
+	padding-bottom:0;
+	margin-bottom:24px;
+}
+body.menu.scarp section#menuCont > dl.sample > dt{
+	display:block;
+	width:auto;
+	margin:0 0 24px;
+}
+body.menu.scarp section#menuCont > dl.sample > dt h2{
+	margin:0 0 24px;
+}
+body.menu.scarp section#menuCont > dl.sample > dt h2 p{
+	font-size:18px;
+}
+body.menu.scarp section#menuCont > dl.sample > dd{
+	display:block;
+	width:auto;
+	margin:0 0 24px;
+	padding:0;
+}
+body.menu section#menuCont div.ems_1 > h2{
+	width:90%;
+}
+body.menu section#menuCont div.ems_1 > h2 p{
+	font-size:16px;
+	padding:10px;
+	line-height:1.5;
+	text-align:center;
+}
+body.menu section#menuCont div.ems_1 dl dt dl{
+width:100%;
+}
+body.menu section#menuCont div.ems_1 dl dt dl dt{
+margin:0 auto;
+display:block;
+border-radius:4px 4px 0 0;
+}
+body.menu section#menuCont div.ems_1 dl dt dl dd{
+margin:0 auto;
+display:block;
+border-radius:0 0 4px 4px;
+}
+body.menu.scarp section#menuCont > dl.item > dt{
+display:block;
+width:60%;
+margin: 0 auto;
+}
+body.menu.scarp section#menuCont > dl.item > dd{
+display:block;
+width:100%;
+margin: 12px auto 0;
+padding:0;
+}
+body.menu section#menuCont dl.tera, body.menu section#menuCont dl.teq {
+	width: 90%;
+	margin: 0 auto;
+	display: block;
+}
+body.menu section#menuCont dl.tera {
+	margin: 0 auto 36px;
+}
+body.menu section#menuCont dl.tera dd ul.menuImage li {
+	width: 100%;
+}
+body.menu section#menuCont dl.sample {
+	margin: 0 auto;
+	padding:0;
+	width:90%;
+	max-width:none;
+	border:none;
+}
+body.menu section#menuCont dl.sample dd div{
+	margin: 0 auto 24px;
+	padding:0;
+	width:auto;
+	max-width:none;
+	border:none;
+	float:none;
+}
+body.menu section#menuCont dl.sample dd > span{
+	margin: 0 auto 24px;
+	padding:0;
+	width:auto;
+	max-width:none;
+	border:none;
+	float:none;
+	clear:both;
+}
+body.menu section#menuCont dl.sample dd div img{
+	border-radius:4px 4px 0 0;
+}
+body.menu section#menuCont dl.sample dd div div{
+	margin: 0 auto;
+	padding:4px 0;
+	max-width:none;
+	border:none;
+	top:0;
+	left:0;
+	right:auto;
+	bottom:auto;
+	width:100%;
+	height:auto;
+	border-radius:4px 4px 0 0;
+}
+
+body.menu section#menuCont dl.sample dd div div p{
+	text-align:center;
+	margin:0;
+	padding:0;
+}
+body.menu section#menuCont dl.sample dd div div p small{
+	margin:0;
+}
+body.menu section#menuCont dl.sample dd p br {
+	display: none;
+}
+body.menu section#menuCont dl.sample dd dl,
+body.menu section#menuCont dl.sample dd ul {
+	display: block;
+	width: auto;
+	margin:0 auto 12px;
+}
+body.menu section#menuCont dl.sample dd dl dt,
+body.menu section#menuCont dl.sample dd ul li:first-child {
+	width: 45%;
+    margin: 0 5% 0 0;
+}
+body.menu section#menuCont dl.sample dd dl dt:after {
+
+}
+body.menu section#menuCont dl.sample dd dl dd,
+body.menu section#menuCont dl.sample dd ul li:last-child {
+	width: 45%;
+    margin: 0 0 0 5%;
+}
+body.menu section#menuCont ul.other {
+	margin: 36px auto 4px;
+	font-size: 0;
+}
+body.menu section#menuCont ul.other li {
+	font-size: 0;
+	margin-bottom: 8px;
+}
+body.menu section#menuCont ul.other li:after {
+	font-size: 12px;
+}
+body.menu section#menuCont ul.other li:nth-child(3):after {
+	content: none;
+}
+body.menu section#menuCont div.voiceUnit {
+	margin: 0;
+	padding: 36px 16px 24px;
+}
+body.menu section#menuCont div.voiceUnit dl dt {
+	width: 32px;
+}
+body.menu section#menuCont div.voiceUnit dl dd {
+	width: calc(100% - 64px);
+}
+body.menu section#menuCont dl.voice dd:after {
+	top: 16px;
+	left: 55px;
+}
+body.menu section#menuCont div.voiceUnit p br {
+	display: none;
+}
+body.menu section#menuCont div.voiceUnit p a {
+	text-align: center;
+	line-height: 1.8;
+	width: 66%;
+	margin: 24px auto 0;
+	display: block;
+}
+
+body.menu section#menuCont div.white_list tr:nth-child(1) td:nth-child(1) {
+	background: #999;
+}
+body.menu section#menuCont div.white_list tr:nth-child(1) td:nth-child(1) p {
+	color: #fff;
+}
+body.menu section#menuCont div.white_list tr td:nth-child(1) {
+	background: #fff;
+}
+body.menu section#menuCont div.white_list tr:nth-child(1) td:nth-child(2) {
+	background: #00b0f0;
+}
+body.menu section#menuCont div.white_list tr:nth-child(1) td:nth-child(2) p {
+	color: #fff;
+}
+body.menu section#menuCont div.white_list tr td:nth-child(2) {
+	background: #fff;
+	width:auto;
+}
+body.menu section#menuCont div.white_list tr td:nth-child(2) p {
+	color: #00b0f0;
+}
+body.menu section#menuCont div.white_list tr:nth-child(even) td {
+	background:#f6f6f6;
+}
+body.menu section#menuCont div.white_list tr:nth-child(even) td p{
+text-align:center;
+}
+
+}
+
+
+
+#bfr #menu {
+	background-image: url('../images/bfr/bg.jpg');
+	background-repeat: no-repeat;
+	background-position: top center;
+	background-size: cover;
+}
+
+#bfr #detail {
+	padding-bottom: 0;
+}
+#bfr #detail .detail-box {
+	padding-bottom: 20px;
+}
+#bfr #detail .detail-effect-box {
+	background: #fff;
+	padding:  30px 54px;
+    margin-bottom: 30px;
+}
+#bfr #detail .detail-effect-box .detail-h3-center {
+	font-size: 22px;
+}
+#bfr #detail .detail-effect ul {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+#bfr #detail .detail-effect ul li {
+    margin: 0 5px 5px;
+	position: relative;
+}
+
+#bfr #detail .detail-effect ul li div {
+    height: 100px;
+    width: 100px;
+    -webkit-border-radius: 50%;
+    border-radius: 50%;
+    border: 1px solid #d66;
+    background: #fff;
+    display: table-cell;
+    vertical-align: middle;
+    color: #d66;
+    font-size: 1.2rem;
+    letter-spacing: -1px;
+    line-height: 1.3;
+    text-align: center;
+}
+#bfr #detail .detail-effect ul li:last-child::after {
+	content: "etc...";
+	position: absolute;
+	left: 100px;
+	bottom: 0;
+    color: #d66;
+}
+#bfr .detail-bfr-img-box .detail-bfr-img-list {
+	display: flex;
+	flex-wrap: nowrap;
+	justify-content: space-between;
+	margin-bottom: 30px;
+}
+#bfr .detail-bfr-img-box .detail-bfr-img-list li {
+	width: auto;
+}
+#bfr .detail-bfr-img-box .detail-bfr-img-list:first-child li:nth-child(2) {
+	margin: 0 30px;
+}
+#bfr .detail-bfr-img-box .detail-bfr-img-list:last-child li:nth-child(1) {
+	margin-right: 30px;
+}
+@media screen and (max-width: 970px) {
+	#bfr #menu {
+		background: #f4f4f4;
+		padding-bottom: 50px;
+	}
+	#bfr #detail {
+		padding-top: 0;
+	}
+	#bfr #menu .menu-h2 {
+		margin-bottom: -50px;
+	}
+	#bfr .container .container__inner {
+		margin: 0 -10px;
+		padding: 0 10px 30px;
+		background-image: url('../images/bfr/bg-sp.jpg');
+		background-size: cover;
+	}
+	#bfr #detail .detail-effect-box {
+		padding: 30px 10px;
+	}
+
+	#bfr #detail .detail-effect ul {
+		/* justify-content: space-around; */
+	}
+	#bfr .detail-bfr-img-box .detail-bfr-img-list {
+		margin-bottom: 20px;
+	}
+	#bfr .detail-bfr-img-box .detail-bfr-img-list:first-child li:nth-child(2) {
+		margin: 0 20px;
+	}
+	#bfr .detail-bfr-img-box .detail-bfr-img-list:last-child li:nth-child(1) {
+		margin-right: 20px;
+	}
+}
+

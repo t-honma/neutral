@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="index,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>NEUTRAL</title>
+<meta name="keywords" content="エステサロン,リラクゼーション,オーダーメイド,揉みほぐし,痩身,小顔矯正,骨盤矯正,ハイパーナイフ,NEUTRAL,ニュートラル" />
+<meta name="description" content="オーダーメイド式サロンNEUTRALのオフィシャルホームページです。" />
+
+<!-- OGP -->
+<meta property="og:title" content="NEUTRAL">
+<meta property="og:type" content="website">
+<meta property="og:description" content="オーダーメイド式サロンNEUTRALのオフィシャルホームページです。">
+<meta property="og:url" content="http://salon-neutral.com/shibuya/">
+<meta property="og:image" content="http://salon-neutral.com/assets/images/common/og.png">
+<meta property="og:site_name" content="NEUTRAL">
+
+<!-- css -->
+<link rel="stylesheet" type="text/css" href="assets/css/reset.css">
+<link rel="stylesheet" type="text/css" href="assets/css/common.css">
+<link rel="stylesheet" type="text/css" href="assets/css/neutral_sp.css" media="screen and (max-width:767px)">
+<link rel="stylesheet" type="text/css" href="assets/css/neutral_pc.css" media="screen and (min-width:768px)">
+<link rel="stylesheet" type="text/css" href="assets/css/slick-theme.css">
+
+<!-- js -->
+<script src="//maps.googleapis.com/maps/api/js?v=3.exp&amp;key=AIzaSyCIXVDihlW-iy4YY2reOjmcLcXZ8q0LMVo"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js"></script>
+<script src="assets/js/slick.min.js"></script>
+<script src="assets/js/jquery.matchHeight.js"></script>
+<script src="assets/js/neutral_shibya.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="assets/js/instafeed.min.js"></script>
+
+<script>
+$(function(){
+	$.ajax({
+		type: 'GET',
+		url: 'https://graph.facebook.com/v3.0/17841400489930195?fields=name%2Cmedia.limit(5)%7Bcaption%2Clike_count%2Cmedia_url%2Cpermalink%2Ctimestamp%2Cusername%7D&access_token=EAANskKxtLwIBAMVb9ya7fVvTvW0QbtEzZBtkXXjsM3FujZCiRGfCZA0QrCuP67bN3bxQgqy8pc5ZBAZCf6lJHHo076hUHTGyF9bW9pZCiZBA8JYSz7uOxCpIucU0scCB43FN1JkBdfLdgyFEmgqRYZCMZCvEGQ3cNj3tabfD9mDSArQZDZD',
+		dataType: 'json',
+		success: function(json) {
+		    	
+		    var html = '';
+		    var insta = json.media.data;
+		    for (var i = 0; i < insta.length; i++) {
+		    	html += '<li class="gallery-item"><a href="' + insta[i].permalink + '" target="_blank"><img src="' + insta[i].media_url + '"></a></li>'
+		    }
+		      $("#gallery").append(html);
+		},
+		error: function() {
+ 
+		//エラー時の処理
+		}
+	});
+});	
+</script>
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-48531089-1', 'auto');
+  ga('send', 'pageview');
+</script>
+</head>
+<body>
+
+	<!-- SP gnavi -->
+	<ul class="gnavi disp_sp">
+	    <li>
+	        <a class="toggle sp_menu"></a>
+	        <ul class="inner child">
+	        	<li><img src="assets/images/common/sp_gnavi_logo.png" width="135" height="31" alt="NEUTRAL"></li>
+	        	<li><a href="index.html">ホーム</a></li>
+	        	<li><a href="./menu/">メニュー</a></li>
+	        	<li><a href="./voice/">お客様の声</a></li>
+	        	<li><a href="./staff/">スタッフ紹介</a></li>
+	        	<li><a href="./gallery/">ギャラリー</a></li>
+	        	<li><a href="./access/">アクセス</a></li>
+	        </ul>
+	    </li>
+	</ul>
+
+<div id="container">
+	<div id="top">
+
+		<!-- main visual -->
+		<div class="mainvisual">
+			<div class="inner">
+				<h1 class="logo">
+					<img src="assets/images/top/top_header_logo.png" alt="NEUTRAL">
+				</h1>
+				<p class="catch">
+					<img src="assets/images/top/main_catch.png" alt="Make your body あなたのカラダの悩み、すべて解決します。">
+				</p>
+
+				<ul class="pc_gnavi disp_pc">
+					<li>
+						<a href="index.html">ホーム</a>
+					</li>
+					<li>
+						<a href="./menu/">メニュー</a>
+					</li>
+					<li>
+						<a href="./voice/">お客様の声</a>
+					</li>
+					<li>
+						<a href="./staff/">スタッフ紹介</a>
+					</li>
+					<li>
+						<a href="./gallery/">ギャラリー</a>
+					</li>
+					<li>
+						<a href="./access/">アクセス</a>
+					</li>
+					<li>
+						<a href="https://en-gage.net/salon-neutral_saiyo/" target="_blank">採用情報</a>
+					</li>
+				</ul>
+
+				<div class="contact_box disp_pc">
+					<a href="https://www.secure-cloud.jp/sf/1500490126egmTqlRX" target="_blank" class="mail"><img src="assets/images/top/pc_btn_mail.png" width="194" height="38" alt="メール予約"></a>
+					<p><img src="assets/images/top/pc_tel.png" width="192" height="136" alt="予約・お問い合わせ：電話070-5459-4669 営業時間13：00〜24：00（※最終受付23：00）完全予約制・不定休"></p>
+				</div>
+
+				<ul class="sns">
+					<li><a href="https://www.facebook.com/salon.neutral.official" target="_blank"><img src="assets/images/top/icon_fb.png" width="40" height="42" alt="facebook"></a></li>
+					<li><a href="https://www.instagram.com/p/BvnrlJUlqLN/" target="_blank"><img src="assets/images/top/icon_instagram.png" width="40" height="42" alt="instagram"></a></li>
+				</ul>
+			</div>
+			<div class="contact_box disp_sp">
+				<a href="https://www.secure-cloud.jp/sf/1500490126egmTqlRX" target="_blank" class="btn mb15"><img src="assets/images/top/sp_main_btn_mail.png" width="109" height="28"></a>
+				<a href="tel:+81-70-5459-4669" class="btn mb10"><img src="assets/images/top/sp_main_btn_contact.png" width="170" height="28"></a>
+				<p>営業時間13：00〜24：00（※最終受付23：00）<br>完全予約制・不定休</p>
+			</div>
+		</div>
+		<!-- /main visual -->
+
+		<!-- news -->
+		<div class="news">
+			<div class="news_bg">
+			</div>
+			<div class="news_inner">
+				<h2><img src="assets/images/top/news_ttl.png" alt="BLOG&NEWS"></h2>
+				<div id="feed"></div>
+			</div>
+		</div>
+		<!-- /news -->
+
+		<div class="contents_wrap">
+			<!-- intro -->
+			<section class="intro">
+				<div class="inner">
+					<div class="title">
+						<img src="assets/images/top/tag_001.png" class="tag" alt="WHAT’S NEUTRAL">
+						<h2><span>カラダの悩み、<br>すべて解決できる<br>環境作り</span><br>を信念にNEUTRALは存在します。</h2>
+					</div>
+
+					<div class="text_wrap block_01">
+						<p>身体に関する悩みや要望は、<br>その個人個人によって全く異なると思います。</p>
+						<p>例えば、<br>
+							<span class="green large">・疲労回復もしたいし、小顔にもなりたい</span><br>
+							<span class="green large">・１回目から施術の効果を感じたい</span><br>
+							<span class="green large">・体も顔も矯正したいけど、痛いのは嫌！</span><br>
+							<span class="green large">・自分にだけに合った手技を提供してほしい</span><br>
+							<span class="green large">・私生活のアドバイスもほしい</span><br>
+							といったように、要望は実際のところ多く存在しています。
+						</p>
+					</div>
+
+					<div class="text_wrap">
+						<p>
+							全ての要望を１つの空間で実現できるような環境があればいいなという想いでNEUTRALを立ち上げました。<br>
+							&nbsp;<br>
+							解剖の知識をケア・骨格調整・トレーニングの全ての要素に対して最大限落とし込むことで、実現できる内容となっております。<br>
+							&nbsp;<br>
+							一般的な矯正サロンやリラクゼーションサロンに通っても、満足を得ることが出来ないのは、【ケア・調整・強化】のバランスが計算されていないか、マニュアル化された手技により、お客様のお身体の状態に合わせた内容を提供されてない、ということが考えられます。<br>
+							&nbsp;<br>
+							NEUTRALは、<span class="mark">本当のオーダーメイドサロンであり続けるということを大事にしており、お身体の悩みの原因と向き合うことで、完全にお客様に合った施術内容を作ることができるということが、最大の強みです。</span><br>
+							&nbsp;<br>
+							是非、あなたのお悩みを一度お聞かせください。少しでも良い状態を持続できるように、ご提案いたします。
+						</p>
+					</div>
+
+					<img src="assets/images/top/sp_intro_image.png" width="338" height="280" class="image_001 disp_sp" alt="イメージ">
+				</div>
+			</section>
+			<!-- /intro -->
+
+			<!-- menu -->
+			<section class="menu">
+				<div class="inner">
+					<div class="title">
+						<img src="assets/images/top/tag_002.png" class="tag" alt="MENU">
+						<h2><span>メニュー</span></h2>
+					</div>
+					<p>
+						全てのメニュー、NEUTRALが自信をもってご提供させていただいております。<br>
+						&nbsp;<br>
+						各メニュー、組み合わせで受けられるお客様が多いですが、１つのメニューでも、それぞれのカテゴリーで、十分ご満足頂ける内容になっておりますので、ご興味のあるメニューをお問い合わせください。
+					</p>
+
+					<ul class="menu_list">
+						<li>
+							<img src="assets/images/top/menu_001.png" width="480" height="490" alt="小顔矯正" class="photo">
+							<p class="matchHeight">痛みが少なく、効果が圧倒的に強いのが当院の強みです。</p>
+							<div class="btn_wrap clearfix">
+								<a href="./menu/face.html" class="btn green">詳しくはこちら</a>
+								<a href="./voice/index.html#face" class="btn green right">お客様の声</a>
+							</div>
+						</li>
+						<li>
+							<img src="assets/images/top/menu_002.png" width="480" height="490" alt="骨盤矯正" class="photo">
+							<p class="matchHeight">ストレッチをベースに行い、安全性・効果が高く、美容や健康に重要です。</p>
+							<div class="btn_wrap clearfix">
+								<a href="./menu/bone.html" class="btn green">詳しくはこちら</a>
+								<a href="./voice/index.html#bone" class="btn green right">お客様の声</a>
+							</div>
+						</li>
+						<li>
+							<img src="assets/images/top/menu_003.png" width="480" height="490" alt="ボディケア" class="photo">
+							<p class="matchHeight">症状に合わせて、様々なジャンルの手技を組み合わせて施術します。</p>
+							<div class="btn_wrap clearfix">
+								<a href="./menu/body.html" class="btn green">詳しくはこちら</a>
+								<a href="./voice/index.html#body" class="btn green right">お客様の声</a>
+							</div>
+						</li>
+						<li>
+							<img src="assets/images/top/menu_004.png" width="480" height="490" alt="解剖学トレーニング" class="photo">
+							<p class="matchHeight">パーソナルトレーナー資格取得のスタッフが、ライフスタイルにあった無理のないエクササイズ指導を施術に取り入れるプランもご好評をいただいております。</p>
+							<div class="btn_wrap clearfix">
+								<a href="./menu/anatomy.html" class="btn green">詳しくはこちら</a>
+								<a href="./voice/index.html#anatomy" class="btn green right">お客様の声</a>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</section>
+			<!-- /menu -->
+
+			<!-- point -->
+			<section class="point">
+				<div class="inner">
+					<div class="title">
+						<img src="assets/images/top/tag_003.png" class="tag" alt="MAKE YOUR BODY">
+						<h2><span>Neutralが<br class="disp_sp">選ばれる理由が<br class="disp_sp">ここにある</span></h2>
+						<img src="assets/images/top/pc_point_serif.png" width="632" height="79" alt="94.6％という圧倒的なリピート数を維持しております！" class="serif disp_pc">
+						<img src="assets/images/top/sp_point_serif.png" width="153" height="89" alt="94.6％という圧倒的なリピート数を維持しております！" class="serif disp_sp">
+					</div>
+
+					<ul class="point_list">
+						<li>
+							<img src="assets/images/top/tag_point1.png" width="350" height="70" alt="POINT1" class="tag">
+							<h3>全く痛みを感じない<br>矯正技術</h3>
+							<img src="assets/images/top/point_photo_001.jpg" class="photo">
+							<p>痛いと感じあきらめてしまう人が多い骨盤矯正と小顔矯正の施術。当院では、全く痛みの感じない（個人差あり）施術を独自で開発し、日本全国さらに海外からもお客様が多数来店しております。</p>
+						</li>
+						<li>
+							<img src="assets/images/top/tag_point2.png" alt="POINT2" class="tag">
+							<h3>トップアスリートや芸能界からも<br>高い指示で予約殺到</h3>
+							<img src="assets/images/top/point_photo_002.jpg" class="photo">
+							<p>数多くのクリニックや施設が多くある中、芸能界やアスリートからも圧倒的な支持を頂いております。</p>
+						</li>
+						<li>
+							<img src="assets/images/top/tag_point3.png" width="350" height="70" alt="POINT3" class="tag">
+							<h3>豊富な知識と経験で<br>的確アドバイス</h3>
+							<img src="assets/images/top/point_photo_003.jpg" class="photo">
+							<p>豊富な知識と経験から生まれたオリジナルの手技により、お体の不具合の改善いたします。</p>
+						</li>
+						<li>
+							<img src="assets/images/top/tag_point4.png" width="350" height="70" alt="POINT4" class="tag">
+							<h3>身体すべての悩みをすべて解決！<br>あなたに合ったプランを作成します。</h3>
+							<img src="assets/images/top/point_photo_004.jpg" class="photo">
+							<p>矯正、パーソナルトレーニング、リラクゼーションとボディケアに関する全ての項目を１つの空間で全て解決できる唯一のサロンです。あなたの身体に関するすべての相談してみてください。</p>
+						</li>
+						<li>
+							<img src="assets/images/top/tag_point5.png" width="350" height="70" alt="POINT5" class="tag">
+							<h3>完全個室のプライベート<br>リラクゼーション</h3>
+							<img src="assets/images/top/point_photo_005.jpg" class="photo">
+							<p>部屋でリラックスしてるような気分になれるような、空間。</p>
+						</li>
+						<li>
+							<img src="assets/images/top/tag_point6.png" width="350" height="70" alt="POINT6" class="tag">
+							<h3>それなのに<br>リーズナブルな価格</h3>
+							<img src="assets/images/top/point_photo_006.jpg" class="photo">
+							<p>より多くの方に来て頂きたいという思いから、価格を可能な限り下げて唯一無二の技術をご提供。</p>
+						</li>
+					</ul>
+				</div>
+			</section>
+			<!-- /point -->
+
+			<!-- Before & After -->
+			<section class="beforafter">
+				<div class="inner">
+					<div class="title">
+						<img src="assets/images/top/tag_004.png" class="tag" alt="Before & After">
+						<h2><span>施術ビフォー・アフター</span></h2>
+						<p class="lead">一例を掲載しています。他にも各コースのページに掲載しています。</p>
+					</div>
+
+					<ul class="difference_list">
+						<li>
+							<h3>小顔矯正①</h3>
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_001_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_001_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li>
+							<h3>小顔矯正②</h3>
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_002_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_002_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li>
+							<h3>小顔矯正③</h3>
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_003_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_003_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li>
+							<h3>骨盤矯正</h3>
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_004_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_004_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						
+						<!-- spに表示 -->
+						<li class="disp_sp">
+							<h3>骨盤矯正＋パーソナルトレーニング①</h3>
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_005_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_005_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li class="disp_sp">
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_007_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_007_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li class="disp_sp">
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_009_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_008_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li class="disp_sp">
+							<h3>骨盤矯正＋パーソナルトレーニング②</h3>
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_006_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_006_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li class="disp_sp">
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_008_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_009_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li class="disp_sp">
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_010_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_010_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<!-- //spに表示 -->
+						
+						<!-- PCに表示 -->
+						<li class="disp_pc">
+							<h3>骨盤矯正＋パーソナルトレーニング①</h3>
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_005_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_005_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li class="disp_pc">
+							<h3>骨盤矯正＋パーソナルトレーニング②</h3>
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_006_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_006_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li class="disp_pc">
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_007_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_007_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li class="disp_pc">
+							<div class="photo_wrap clearfix">
+								<p class="before" alt="Before">
+									<img src="assets/images/top/ba_photo_008_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_009_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li class="disp_pc">
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_009_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_008_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<li class="disp_pc">
+							<div class="photo_wrap clearfix">
+								<p class="before">
+									<img src="assets/images/top/ba_photo_010_before.jpg" width="282" height="446" class="photo" alt="Before">
+								</p>
+								<p class="after">
+									<img src="assets/images/top/ba_photo_010_after.jpg" width="282" height="446" class="photo" alt="After">
+								</p>
+							</div>
+						</li>
+						<!-- //PCに表示 -->
+					</ul>
+				</div>
+			</section>
+			<!-- /Before & After -->
+
+			<!-- voice -->
+			<section class="voice">
+				<div class="inner">
+					<div class="title">
+						<img src="assets/images/top/tag_005.png" class="tag" alt="VOICE">
+						<h2><span>お客様の声</span></h2>
+						<p class="lead">お客様から感想をいただいております。</p>
+					</div>
+
+					<div class="voices_wrap clearfix">
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">10代 女性</p>
+							<p>
+								たくさん、女優さんやモデルの子が通っていると噂を聞いて、初めて小顔矯正を体験しにいきました。テレビなどでやっているように、すごい痛いイメージでしたが、寺田さんが細かく強さ加減を聞きながら、施術してくれるので、安心して受ける事が出来ました。左右の目の高さや鼻の向きが曲... 
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">10代 女性</p>
+							<p>
+								初めて小顔矯正を体験しました。マンションの一室でやってるので、最初不安でしたけど、矯正してくれる先生が、見た感じの印象と違って、すごい緩い感じでしかも関西弁全開で安心しました。やってもらったらフェイスラインがすごいすっきりして、手をほっぺたに当てた瞬間小さくなって...
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">10代 女性</p>
+							<p>
+								知人に紹介されて、訪問してみました。小顔にしたかったというより、長年偏頭痛で悩んでおり、週の半分は薬を飲まないと、まともに仕事が手に付かない状態で、ひどいときは嘔吐することもありました。 知人も偏頭痛を持っており、こちらで施術してもらってから、全然頭痛が出なくなったと聞いたので...
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">30代 女性</p>
+							<p>
+								骨盤矯正と全身マッサージの手技を受けました。産後緩んだ骨盤、数回でしっかり正していただけましたし仕事で凝り固まった脚や首のコリもしっかりポイントを押さえて奥までほぐしていただけてかなり大満足。週1で行きたい位です。各国でマッサージしますが寺田さんは間違いないです。
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">50代 女性</p>
+							<p>
+								O脚がどんどんヒドクなり とても気になっていたときにNEUTRALのO脚改善を知りました。痛みはなく、たった40分程度なのに、終わると足が楽に付くような感じがしたので、鏡を見てみました。足の隙間が狭くなっていて とっても嬉しかったです。歩きもスムーズになり、骨盤が定位置に戻った感覚...
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">20代 女性</p>
+							<p>
+								足が浮腫みやすいということと、ダイエット目的でお邪魔させて頂きました。ウエストが１回目の施術で細くなったのには驚きました。寺田さんには、骨盤の傾きを整える事で、内臓の位置が正しくなったからと教えて頂き、ただ施術するだけでなく、お話してくれる内容や説明も分かりやすくて、...
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">40代 男性</p>
+							<p>
+								腰と首が悪く、定期的にカイロプラクティックに通っていましたが、悪化はしないものの、現状維持のままの状態が続き、違うアプローチを探していたときにたどり着いたのが「salon NEUTRAL」のサイトでした。3つの視点からの提案に興味を持ち、早速予約をし、初回の施術を迎えました。...
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">30代 女性</p>
+							<p>
+								股関節の違和感と身体がボロボロたった時に友達から紹介していただき、伺いました。仕事で運動をしているので、疲労がたまり、かなり最悪な状態でしたが、90分コースでお願いしました。 様子をみながら丁寧に治療していただき、次の日は身体が軽くなりました。続けて治療すればきっと...
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">20代 女性</p>
+							<p>
+								元々、肩周りが凝り易くまた仕事上不規則な勤務形態の上立ち時間が長いことから常に身体の疲労が抜けてませんでした。色々な整体に行っては、一時的に改善を求めましたが持続する効果は無く悩んでました。 ここのマッサージは60分受けただけで一気に肩周りから足の浮腫みまですっきり...
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">30代 女性</p>
+							<p>
+								トレーニングメニュー毎に、一つずつ丁寧に意識するポイントを教えてもらえるので、全身の筋力アップだけではなく、普段の姿勢が整ったり、呼吸が深くなったと感じています。以前より疲れることも減ったので、体が軽く感じて楽しいです。
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">30代 女性</p>
+							<p>
+								バスケのパフォーマンス向上のために通い始めました。身体の使い方についてきっちり教えてもらってます。切り返し、プレーが力強くなってきた。もっとブレない身体をつくる！！
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">20代 女性</p>
+							<p>
+								日常動作と筋肉の連動性を考慮したトレーニングで、説明もわかりやすく、心身共にとても良い刺激になりました！
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">30代 女性</p>
+							<p>
+								2年ほど他所で加圧トレーニングを受けましたが、ほぼ毎回同じ内容で飽きてしまいました。寺田さんには痩身に効くメニューを何種類も教わり、キツイけど（笑）楽しいです♪加圧も始められるとの事で、そちらも楽しみにしています！
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">30代 女性</p>
+							<p>
+								細かく根拠に基づいて丁寧に教えてくださるので楽しくトレーニングする事ができます！！ハイパーナイフと組み合わせることで、効果もしっかりと実感できるので、どんどんリピートしたくなる素敵なお店です★
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">20代 女性</p>
+							<p>
+								トレーニングの際、教えていただいた各パーツへの意識命令が日常生活や一人のトレーニングでも効果が出てきました。
+							</p>
+						</div>
+						<div class="voice_box">
+							<img src="assets/images/top/voice_bg.png" width="380" height="200" class="disp_pc">
+							<p class="user">30代 女性</p>
+							<p>
+								今まで、カイロ、整体、針、リフレ系とか紹介で行ってきましたが、ここは久々に通いたいと思ったサロンです。痛き気持ちいい揉み解しと、そこそこ!というところに手が届いて本当に体が楽になります。 眼精疲労回復施術は終わった後の視界が広がりと頭のスッキリ感は素晴らしいです。オフ... 
+							</p>
+						</div>
+					</div>
+
+					<div class="link_box">
+						<a href="./voice/" class="disp_pc">&gt;&nbsp;その他にも多数のお客様から嬉しいお声をいただいております</a>
+						<a href="./voice/" class="btn green disp_sp">他のお客様の声はこちら</a>
+					</div>
+				</div>
+			</section>
+			<!-- /voice -->
+
+			<!-- はじめての方へ -->
+			<section class="firsttime">
+				<div class="inner clearfix">
+					<img src="assets/images/top/firsttime_photo_001.png" class="photo">
+					<div class="title">
+						<img src="assets/images/top/tag_006.png" class="tag" alt="For the first time">
+						<h2><span>初めての方へ</span></h2>
+					</div>
+					<div class="text_wrap">
+						<p class="lead">当サロンは予約専門サロンとなっております。</p>
+						<p>
+							当店は完全予約制を取らせて頂いているため、当日キャンセルは１コース分のご料金が発生してしまいます。<br>
+							ご理解、ご協力宜しくお願い致します。ご変更・キャンセルなどございましたら、前日までにご連絡をお願い致します。
+						</p>
+					</div>
+				</div>
+			</section>
+			<!-- /はじめての方へ -->
+
+			<section class="others">
+				<div class="book">
+					<img src="assets/images/top/bookimg.png" class="photo" alt="著書「稼げる男は皆やっている エグゼクティブな身体のつくり方」">
+					<div class="text_wrap">
+						<h2>著書「稼げる男は皆やっている エグゼクティブな身体のつくり方」好評発売中！</h2>
+						<p>
+							代表を務める寺田の著書「稼げる男は皆やっている エグゼクティブな身体のつくり方」好評発売中です。30代以降の男性が陥りがちな、中年体型になりかけのカラダをつくり変える方法をお教えします。
+						</p>
+					</div>
+				</div>
+
+				<div class="recruit">
+					<h2>スタッフ募集中です！</h2>
+					<a href="https://en-gage.net/salon-neutral_saiyo/" target="_blank">
+						<img src="assets/images/top/pc_bnr_recruit.png" width="728" height="90" class="disp_pc" alt="採用情報はこちら　今すぐチェック！">
+						<img src="assets/images/top/sp_bnr_recruit.png" width="150" height="125" class="disp_sp" alt="採用情報はこちら　今すぐチェック！">
+					</a>
+					<p>NEUTRALでは、一緒に働いていただける方を募集中です。<br class="disp_sp">詳細は上記バナーを押してください。</p>
+				</div>
+				
+			</section>
+
+			<section class="sns clearfix">
+				<div id="insta">
+					<img src="assets/images/top/tag_007.png" class="tag" alt="＠neutral_official">
+					<p class="title"><img src="assets/images/top/ttl_instagram.png" alt="Instagram"></p>
+					<p class="lead">新宿店のインスタグラムです。</p>
+					<ul id="gallery" class="insta_gallery"></ul>
+				</div>
+				<div id="fb" class="disp_sp">
+					<p class="title"><img src="assets/images/top/ttl_facebook.png" alt="facebook"></p>
+
+					<iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fsalon.neutral.official%2F&tabs=timeline&width=320&height=400&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="320" height="400" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media"></iframe>
+
+				</div>
+
+				<div id="fb" class="disp_pc">
+					<p class="title"><img src="assets/images/top/ttl_facebook.png" alt="facebook"></p>
+
+					<iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fsalon.neutral.official%2F&tabs=timeline&width=498&height=498&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="498" height="498" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media"></iframe>
+				</div>
+			</section>
+
+		</div>
+	</div>
+
+	<div class="gmap">
+		<p class="title"><img src="assets/images/common/foot_map_ttl.png" width="194" height="34" alt="ACCESS"></p>
+		<section class="maps content-inner" id="maps">
+			<div class="maps__content map-embed">
+				<div id="map_canvas"></div>
+			</div>
+		</section>
+		<p class="address">〒150-0043 <br class="disp_sp">東京都渋谷区道玄坂2-15-1 ノア道玄坂1216号室</p>
+	</div>
+
+	<?php require_once(dirname(__FILE__)."/inc/footer.html");  ?>
+
+</div>
+
+<p class="copy">Copyright &copy; Salon Neutral All Rights Reserved.</p>
+
+<script>
+
+	// amebloのフィードを取得して、お知らせに表示
+     ;(function($){
+      $(function(){
+        $.get('./feed.php',function(data){
+          $('#feed').html(data);
+        })
+      })
+    })(jQuery);
+
+	//matchHeight
+	$(function() {
+	    $('.matchHeight').matchHeight();
+	});
+
+	//slick
+	$('.voices_wrap').slick({
+		infinite: true,
+		slidesToShow: 4,
+		slidesToScroll: 1,
+		autoplay: false,
+		autoplaySpeed: 5000,
+		variableWidth: true,
+		responsive: [
+		    {
+		      breakpoint: 768,
+		      settings: "unslick",
+		    },
+		 ]
+	});
+
+	/* 1.GoogleMaps */
+	var gmap = (function (google) {
+	  var map,
+	      gLatLng = new google.maps.LatLng(35.6581913,139.6962029),
+	      TYPE_ID = 'neutral-1496522406539';
+
+	  function init() {
+	    var map = new google.maps.Map(
+	      document.getElementById("map_canvas"),
+	      {
+	        zoom: 17,
+	        center: gLatLng,
+	        scaleControl: true,
+	        scrollwheel: false,
+	        mapTypeId: google.maps.MapTypeId.ROADMAP
+	      }
+	    ),
+	    icon  = {
+	      url : '/assets/images/shibuya/common/icon_map.png',
+	      scaledSize : new google.maps.Size(48, 58)
+	    }
+	    marker = new google.maps.Marker({
+	      position: gLatLng,
+	      map: map,
+	      title: "NEUTRAL 渋谷本店",
+	      icon: icon
+	    }),
+
+	    style = new google.maps.StyledMapType(
+	      [
+	        {
+	          featureType: "all",
+	          elementType: "all",
+	          stylers: [
+	            { saturation: -75 }
+	          ]
+	        }
+	      ]
+	    );
+
+	    map.mapTypes.set(
+	      TYPE_ID,
+	      style
+	    );
+	    map.setMapTypeId(TYPE_ID);
+
+	    google.maps.event.addListener(map, 'maptypeid_changed', $.proxy(function() {
+	      if(map.mapTypeId !== 'roadmap'){ return; }
+	      map.mapTypes.set('style', style);
+	      map.setMapTypeId('style');
+	    }, this));
+	  }
+
+	  google.maps.event.addDomListener( window , "load", init );
+
+	}(window.google));
+</script>
+</body>
+</html>
