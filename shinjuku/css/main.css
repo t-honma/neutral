@@ -1147,7 +1147,7 @@ input::-moz-focus-inner {
 @media (min-width:971px) {
     #hero .nav-main {
         position: relative;
-        z-index: 3
+        z-index: 10
     }
 }
 @media (min-width:971px) {
@@ -2154,7 +2154,8 @@ h1 span {
 @media (min-width:971px) {
     #hero {
         padding: 0 40px;
-        top: 50px
+        top: 50px;
+        overflow:hidden;
     }
 }
 #hero .nav-main .hero-list {
@@ -2264,7 +2265,7 @@ h1 span {
     top: -moz-calc(50% - 100px);
     top: calc(50% - 100px);
     left: 140px;
-    z-index: 100
+    z-index: 5;
 }
 @media (min-width:1800px) {
     #content-hero h2 {

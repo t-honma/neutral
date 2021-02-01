@@ -81,6 +81,9 @@ body header .mail {
   right: 0;
   top: 25px;
 }
+body #sp_movie {
+  display: none;
+}
 body #container {
   background-color: #fff;
   margin: 30px auto 0 auto;
@@ -94,16 +97,21 @@ body #container {
 body #container #top .mainvisual {
   background-image: url(../images/top/mainvisual_001.jpg);
   background-size: cover;
+  overflow: hidden;
   position: relative;
   width: 100%;
 }
 body #container #top .mainvisual .inner {
   height: 720px;
+  position: relative;
+  z-index: 5;
+  margin: 0 auto;
 }
 body #container #top .mainvisual .inner .logo {
   position: absolute;
   top: 75px;
-  left: -45px;
+  left: 50px;
+  z-index: 5;
 }
 body #container #top .mainvisual .inner .logo img {
   width: 202px;
@@ -122,6 +130,8 @@ body #container #top .mainvisual .inner .catch {
 body #container #top .mainvisual .inner ul.pc_gnavi {
   position: absolute;
   top: 140px;
+  left: 95px;
+  z-index: 5;
 }
 body #container #top .mainvisual .inner ul.pc_gnavi li {
   font-size: 1.6rem;
@@ -133,7 +143,8 @@ body #container #top .mainvisual .inner ul.pc_gnavi li a {
 body #container #top .mainvisual .inner ul.sns {
   position: absolute;
   top: 80px;
-  right: -33px;
+  right: 62px;
+  z-index: 5;
 }
 body #container #top .mainvisual .inner ul.sns li {
   display: inline-block;
@@ -143,10 +154,36 @@ body #container #top .mainvisual .inner .contact_box {
   position: absolute;
   top: auto;
   bottom: 30px;
+  left: 95px;
+  z-index: 5;
 }
 body #container #top .mainvisual .inner .contact_box .mail {
   display: block;
   margin-bottom: 20px;
+}
+body #container #top .mainvisual .pc_top_moviewrap {
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  z-index: 3;
+}
+body #container #top .mainvisual .pc_top_moviewrap iframe {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+body #container #top .mainvisual .pc_top_moviewrap video {
+  width: 100% !important;
+  height: 100% !important;
+  transition: all 1s;
+  z-index: 1;
+  border-top-left-radius: 90px;
+  border-top-right-radius: 90px;
+  overflow: hidden;
 }
 body #container #top .news {
   background-color: #a0d278;
@@ -405,10 +442,6 @@ body #container #top .contents_wrap section.beforafter .inner .title .tag {
   margin-bottom: 15px;
 }
 body #container #top .contents_wrap section.beforafter .inner .title .lead {
-  position: absolute;
-  display: inline-block;
-  top: 80px;
-  right: -44px;
   font-size: 1.6rem;
   letter-spacing: 0;
 }
@@ -601,6 +634,61 @@ body #container #top .contents_wrap section.firsttime p.notice {
 }
 body #container #top .contents_wrap section.firsttime p.notice a {
   color: #000;
+}
+body #container #top .contents_wrap section.box_002 {
+  width: 950px;
+  margin: 0 auto;
+}
+body #container #top .contents_wrap section.box_002 .inner {
+  margin: 0;
+}
+body #container #top .contents_wrap section.box_002 .inner h2 {
+  background-color: #9EC977;
+  color: #fff;
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 20px;
+  padding: 10px 0;
+}
+body #container #top .contents_wrap section.box_002 .inner ul.media_list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-self: center;
+}
+body #container #top .contents_wrap section.box_002 .inner ul.media_list li {
+  margin: 0px 5px 15px 5px;
+  display: flex;
+  align-self: center;
+}
+body #container #top .contents_wrap section.box_002 .inner ul.media_list li img {
+  display: inline-block;
+}
+body #container #top .contents_wrap section.box_002 .inner ul.promo_list {
+  display: flex;
+  justify-content: space-between;
+}
+body #container #top .contents_wrap section.box_002 .inner ul.promo_list li {
+  width: 48%;
+}
+body #container #top .contents_wrap section.box_002 .inner ul.promo_list li .youtube_wrap {
+  width: 100%;
+  position: relative;
+  padding-top: 56.25%;
+}
+body #container #top .contents_wrap section.box_002 .inner ul.promo_list li .youtube_wrap iframe {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+body #container #top .contents_wrap section.box_002.media {
+  margin-bottom: 50px;
+}
+body #container #top .contents_wrap section.box_002.promo {
+  margin-bottom: 50px;
 }
 body #container #top .contents_wrap section.others {
   margin-bottom: 150px;
@@ -1812,4 +1900,9 @@ body #container.subpage #access .maincolumn .inner dl dd {
 }
 body #container.subpage #access .maincolumn .inner dl dd p {
   text-indent: -1.4em;
+}
+
+#insta-window {
+  border: none !important;
+  padding: 0 !important;
 }

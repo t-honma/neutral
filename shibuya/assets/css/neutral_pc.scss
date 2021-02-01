@@ -84,6 +84,10 @@ body{
 		}
 	}
 
+	#sp_movie{
+		display: none;
+	}
+
 	#container{
 		background-color: #fff;
 		margin:30px auto 0 auto;
@@ -98,14 +102,19 @@ body{
 				background-image: url(../images/top/mainvisual_001.jpg);
 				-webkit-background-size: cover;
 				background-size: cover;
+				overflow:hidden;
 				position: relative;
 				width: 100%;
 				.inner{
 					height: 720px;
+					position:relative;
+					z-index: 5;
+					margin: 0 auto;
 					.logo{
 						position: absolute;
 						top: 75px;
-						left: -45px;
+						left: 50px;
+						z-index: 5;
 						img{
 							width: 202px;
 							height: auto;
@@ -124,6 +133,8 @@ body{
 					ul.pc_gnavi{
 						position: absolute;
 						top: 140px;
+						left:95px;
+						z-index: 5;
 						li{
 							font-size:1.6rem;
 							margin-bottom: 28px;
@@ -135,7 +146,8 @@ body{
 					ul.sns{
 						position: absolute;
 						top: 80px;
-						right: -33px;
+						right: 62px;
+						z-index: 5;
 						li{
 							display: inline-block;
 							margin-left: 30px;
@@ -145,10 +157,42 @@ body{
 						position: absolute;
 						top:auto;
 						bottom:30px;
+						left:95px;
+						z-index: 5;
 						.mail{
 							display:block;
 							margin-bottom: 20px;
 						}
+					}
+				}
+				.pc_top_moviewrap{
+					pointer-events: none;
+					position: absolute;
+					width: 100%;
+					height:100%;
+					top:0;
+					// padding-top: 56.25%;
+					z-index: 3;
+					iframe{
+						position: absolute;
+						top: 0;
+						right: 0;
+						width: 100% !important;
+						height: 100% !important;
+					}
+
+					video{
+						width: 100% !important;
+						height: 100% !important;
+						-webkit-transition: all 1s;
+						-moz-transition: all 1s;
+						-ms-transition: all 1s;
+						-o-transition: all 1s;
+						transition: all 1s;
+						z-index: 1;
+						border-top-left-radius:90px;
+						border-top-right-radius:90px;
+						overflow:hidden;
 					}
 				}
 			}
@@ -432,10 +476,6 @@ body{
 									margin-bottom: 15px;
 								}
 								.lead{
-									position: absolute;
-									display: inline-block;
-									top: 80px;
-									right: -44px;
 									font-size: 1.6rem;
 									letter-spacing: 0;
 								}
@@ -638,6 +678,63 @@ body{
 							a{
 								color:#000;
 							}
+						}
+					}
+					&.box_002{
+						width: 950px;
+						margin:0 auto;
+						.inner{
+							margin:0;
+							h2{
+								background-color: #9EC977;
+								color:#fff;
+								font-size: 18px;
+								text-align: center;
+								margin-bottom: 20px;
+								padding:10px 0;
+							}
+							ul.media_list{
+								display: flex;
+								flex-direction: row;
+								flex-wrap: wrap;
+								justify-content: space-between;
+								align-self: center;
+								li{
+									margin: 0px 5px 15px 5px;
+									display: flex;
+									align-self: center;
+									img{
+										display: inline-block;
+									}
+
+								}
+							}
+							ul.promo_list{
+								display: flex;
+								justify-content: space-between;
+								li{
+									width: 48%;
+									.youtube_wrap{
+										width: 100%;
+										position: relative;
+										padding-top: 56.25%;
+										iframe {
+										  position: absolute;
+										  top: 0;
+										  right: 0;
+										  width: 100% !important;
+										  height: 100% !important;
+										}
+
+									}
+								}
+							}
+						}
+						&.media{
+							margin-bottom: 50px;
+						}
+						&.promo{
+							margin-bottom: 50px;
 						}
 					}
 					&.others{
@@ -2019,4 +2116,9 @@ body{
 			}
 		}
 	}
+}
+
+#insta-window{
+	border:none !important;
+	padding:0 !important;
 }

@@ -5,7 +5,7 @@
 <meta name="robots" content="index,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <title>NEUTRAL</title>
-<meta name="keywords" content="エステサロン,リラクゼーション,オーダーメイド,揉みほぐし,痩身,小顔矯正,骨盤矯正,ハイパーナイフ,NEUTRAL,ニュートラル" />
+<meta name="keywords" content="ニュートラル,NEUTRAL,渋谷,小顔,骨盤,整体,人気,芸能人,モデル,ナチュラル,伊藤沙莉,BiSH" />
 <meta name="description" content="オーダーメイド式サロンNEUTRALのオフィシャルホームページです。" />
 
 <!-- OGP -->
@@ -30,8 +30,11 @@
 <script src="assets/js/jquery.matchHeight.js"></script>
 <script src="assets/js/neutral_shibya.js"></script>
 
+
 <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
-<script src="assets/js/insta.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js"></script>
+<script src="assets/js/top.js"></script>
 
 <script>
   (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
@@ -42,8 +45,18 @@
   ga('create', 'UA-48531089-1', 'auto');
   ga('send', 'pageview');
 </script>
+
 </head>
 <body>
+
+	<div id="sp_movie">
+		<div class="wht_border">
+			<div class="youtube_wrap">
+				<iframe width="560" height="315" src="https://www.youtube.com/embed/a_Z86gungj8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+			</div>
+			<div class="spmovie_close"><img src="assets/images/top/spmovie_btn_close.png" width="30" height="30"></div>
+		</div>
+	</div>
 
 	<!-- SP gnavi -->
 	<ul class="gnavi disp_sp">
@@ -107,7 +120,40 @@
 					<li><a href="https://www.facebook.com/salon.neutral.official" target="_blank"><img src="assets/images/top/icon_fb.png" width="40" height="42" alt="facebook"></a></li>
 					<li><a href="https://www.instagram.com/p/BvnrlJUlqLN/" target="_blank"><img src="assets/images/top/icon_instagram.png" width="40" height="42" alt="instagram"></a></li>
 				</ul>
+
+				<div class="pc_top_moviewrap">
+					<div id="video"></div>
+
+					<!-- <script>
+						var target = document.getElementById("video");
+						var video = document.createElement("video");
+						video.src = "./assets/images/top/movie/shibuya_1080.mp4";
+						video.style.width = "100%";
+						video.style.opacity = "1";
+						video.autoplay = true;
+						video.muted = true;
+
+						var img = document.createElement("img");
+						img.src = "./assets/images/top/movie/alpha.png";
+						img.style.width = "100%";
+						img.style.opacity = "0";
+
+						video.addEventListener("ended", function() {
+						  video.style.opacity = "0";
+						  img.style.opacity = "0";
+						});
+
+						target.appendChild(video);
+						target.appendChild(img);
+					</script> -->
+				</div>
+
 			</div>
+
+
+
+			
+
 			<div class="contact_box disp_sp">
 				<a href="https://www.secure-cloud.jp/sf/1500490126egmTqlRX" target="_blank" class="btn mb15"><img src="assets/images/top/sp_main_btn_mail.png" width="109" height="28"></a>
 				<p>営業時間13：00〜24：00（※最終受付23：00）<br>完全予約制・不定休</p>
@@ -122,13 +168,6 @@
 			<div class="news_inner">
 				<h2><img src="assets/images/top/news_ttl.png" alt="BLOG&NEWS"></h2>
 				<div id="feed"></div>
-
-				<!-- <ul>
-					<li><a href=""><span>2017.10.10</span>雑誌FRauにてNEUTRALが特集されました</a></li>
-					<li><a href=""><span>2017.10.10</span>雑誌FRauにてNEUTRALが特集されました</a></li>
-					<li><a href=""><span>2017.10.10</span>雑誌FRauにてNEUTRALが特集されました</a></li>
-				</ul> -->
-				
 			</div>
 		</div>
 		<!-- /news -->
@@ -632,6 +671,58 @@
 			</section>
 			<!-- /はじめての方へ -->
 
+			<section class="box_002 media">
+				<div class="inner">
+					<h2>掲載メディア</h2>
+					<ul class="media_list">
+						<li><a href="https://www.excite.co.jp/" target="_blank"><img src="assets/images/top/media/exsite.png" alt=""></a></li>
+						<li><a href="https://ure.pia.co.jp/" target="_blank"><img src="assets/images/top/media/urepia.png" alt=""></a></li>
+						<li><a href="https://news.line.me/" target="_blank"><img src="assets/images/top/media/LINE_NEWS.png" alt=""></a></li>
+						<li><a href="https://president.jp/" target="_blank"><img src="assets/images/top/media/president.png" width="162" height="16" alt=""></a></li>
+						<li><a href="https://www.oricon.co.jp/" target="_blank"><img src="assets/images/top/media/oricon.png" width="136" height="24" alt=""></a></li>
+						<li><a href="https://news.nicovideo.jp/" target="_blank"><img src="assets/images/top/media/niconico.png" width="110" height="16" alt=""></a></li>
+						<li><a href="https://www.smartnews.com/" target="_blank"><img src="assets/images/top/media/smartnews.png" width="120" height="30" alt=""></a></li>
+						<li><img src="assets/images/top/media/infoseeklogo.png" width="54" height="30" alt=""></li>
+						<li><img src="assets/images/top/media/tklogo.png" width="92" height="30" alt=""></li>
+						<li><img src="assets/images/top/media/iza.png" width="102" height="30" alt=""></li>
+						<li><img src="assets/images/top/media/toremaga.png" width="66" height="36" alt=""></li>
+						<li><img src="assets/images/top/media/Mapion.png" width="102" height="34" alt=""></li>
+						<li><img src="assets/images/top/media/fresheye.png" width="88" height="34" alt=""></li>
+						<li><img src="assets/images/top/media/newscafe.png" width="80" height="32" alt=""></li>
+						<li><img src="assets/images/top/media/btob.png" width="64" height="34" alt=""></li>
+						<li><img src="assets/images/top/media/jijimedical.png" width="54" height="36" alt=""></li>
+						<li><img src="assets/images/top/media/jbpressz.png" width="86" height="34" alt=""></li>
+						<li><img src="assets/images/top/media/jorudan.png" width="78" height="14" alt=""></li>
+						<li><img src="assets/images/top/media/BIGLOBE.png" width="74" height="14" alt=""></li>
+						<li><img src="assets/images/top/media/gendaibiz.png" width="74" height="14" alt=""></li>
+						<li><img src="assets/images/top/media/fnn.png" width="132" height="14" alt=""></li>
+						<li><img src="assets/images/top/media/jijicom.png" width="90" height="20" alt=""></li>
+						<li><img src="assets/images/top/media/niftybiz.png" width="104" height="16" alt=""></li>
+						<li><img src="assets/images/top/media/besttimes.png" width="90" height="22" alt=""></li>
+						<li><img src="assets/images/top/media/dime.png" width="48" height="24" alt=""></li>
+						<li><img src="assets/images/top/media/zaikei.png" width="62" height="12" alt=""></li>
+					</ul>
+				</div>
+			</section>
+
+			<section class="box_002 promo">
+				<div class="inner">
+					<h2>NEUTRAL プロモーションビデオ</h2>
+					<ul class="promo_list">
+						<li>
+							<div class="youtube_wrap">
+								<iframe width="560" height="315" src="https://www.youtube.com/embed/a_Z86gungj8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+							</div>
+						</li>
+						<li>
+							<div class="youtube_wrap">
+								<iframe width="560" height="315" src="https://www.youtube.com/embed/07N0iCbLBbY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</section>
+
 			<section class="others">
 				<div class="book">
 					<img src="assets/images/top/bookimg.png" class="photo" alt="著書「稼げる男は皆やっている エグゼクティブな身体のつくり方」">
@@ -658,8 +749,11 @@
 				<div id="insta">
 					<img src="assets/images/top/tag_007.png" class="tag" alt="＠neutral_official">
 					<p class="title"><img src="assets/images/top/ttl_instagram.png" alt="Instagram"></p>
-					<p class="lead">新宿店のインスタグラムです。</p>
-					<ul id="gallery" class="insta_gallery"></ul>
+					<!-- SnapWidget -->
+					<script src="https://snapwidget.com/js/snapwidget.js"></script>
+					<iframe src="https://snapwidget.com/embed/908588" class="snapwidget-widget" allowtransparency="true" frameborder="0" scrolling="no" style="border:none; overflow:hidden;  width:100%; "></iframe>
+					
+					<!-- <ul id="gallery" class="insta_gallery"></ul> -->
 				</div>
 				<div id="fb" class="disp_sp">
 					<p class="title"><img src="assets/images/top/ttl_facebook.png" alt="facebook"></p>
@@ -672,7 +766,6 @@
 					<iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fsalon.neutral.official%2F&tabs=timeline&width=498&height=498&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="498" height="498" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media"></iframe>
 				</div>
 			</section>
-
 		</div>
 	</div>
 
