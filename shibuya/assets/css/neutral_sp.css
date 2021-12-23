@@ -1024,6 +1024,23 @@ body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl
   color: #00a85e;
   font-size: 1.8rem;
 }
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl dd p.price {
+  position: relative;
+  display: inline-block;
+}
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap dl dd p.price .discount {
+  background-color: #ff0000;
+  color: #fff;
+  display: inline-block;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  padding: 5px;
+  position: relative;
+  bottom: 3px;
+  right: 1px;
+  transform: rotate(-5deg);
+}
 body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap ul li {
   text-align: center;
   margin-bottom: 20px;
@@ -1041,10 +1058,16 @@ body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap ul
   font-size: 1.2rem;
   letter-spacing: 0em;
 }
+body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap ul li .menu span.supple_txt {
+  font-size: 1.2rem;
+  display: block;
+  line-height: 1;
+  margin-top: 3px;
+}
 body #container.subpage #menu .maincolumn .inner .price_list .price_list_wrap ul li .limited {
   background-color: #fff07e;
   font-size: 1.2rem;
-  line-height: 1.5eml;
+  line-height: 1.5;
   display: inline-block;
   padding: 10px;
   margin-bottom: 10px;
@@ -1560,6 +1583,22 @@ body #container.subpage #menu .maincolumn.bone .bg_001 {
 body #container.subpage #menu .maincolumn.eye .inner .intro ul.baloon li {
   box-sizing: border-box;
   width: auto;
+}
+body #container.subpage #menu .maincolumn.eye .inner .price_list_wrap .telbox {
+  border-bottom: 1px dashed #00a85e;
+  margin: 20px auto 30px auto;
+  padding-bottom: 15px;
+  width: auto;
+}
+body #container.subpage #menu .maincolumn.eye .inner .price_list_wrap .telbox p.tel {
+  text-align: center;
+}
+body #container.subpage #menu .maincolumn.eye .inner .price_list_wrap .telbox p.tel span {
+  font-size: 1.3rem;
+}
+body #container.subpage #menu .maincolumn.eye .inner .price_list_wrap .telbox p.tel a {
+  color: #00a85e;
+  font-size: 1.8rem;
 }
 body #container.subpage #menu .maincolumn.body .inner .price_list .price_list_wrap {
   position: relative;

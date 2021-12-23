@@ -2686,16 +2686,17 @@ footer section {
 }
 @media (min-width:971px) {
     footer section {
-        width: 36%
+        width: 30%;
+    }
+    footer section:nth-of-type(3) {
+        border: none;
     }
 }
 @media (max-width:970px) {
     footer section {
-        padding: 0 10px 40px
-    }
-    footer section:first-of-type {
+        margin-bottom: 40px;
+        padding: 0 10px 40px;
         border-bottom: 1px solid #d9d9d9;
-        margin-bottom: 40px
     }
 }
 footer section h1 {
@@ -2746,7 +2747,7 @@ footer dl a {
     display: inline-block;
     margin: 0 12px 0 0
 }
-footer section:nth-of-type(2) {
+footer section:nth-of-type(3) {
     border: none
 }
 footer small {

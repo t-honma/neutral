@@ -1099,6 +1099,23 @@ body{
 												color:#00a85e;
 												font-size:1.8rem;
 											}
+											&.price{
+												position: relative;
+												display:inline-block;
+												.discount{
+													background-color: #ff0000;
+													color:#fff;
+													display:inline-block;
+													font-size:1.0rem;
+													letter-spacing:0.04em;
+													line-height:1;
+													padding: 5px;
+													position: relative;
+													bottom: 3px;
+													right: 1px;
+													transform:rotate(-5deg);
+												}
+											}
 										}
 									}
 								}
@@ -1117,13 +1134,19 @@ body{
 											span{
 												font-size:1.2rem;
 												letter-spacing:0.0em;
+												&.supple_txt{
+													font-size:1.2rem;
+													display:block;
+													line-height:1;
+													margin-top: 3px;
+												}
 
 											}
 										}
 										.limited{
 											background-color: #fff07e;
 											font-size:1.2rem;
-											line-height:1.5eml;
+											line-height:1.5;
 											display:inline-block;
 											padding: 10px;
 											margin-bottom: 10px;
@@ -1707,6 +1730,24 @@ body{
 									li{
 										box-sizing: border-box;
 										width: auto;
+									}
+								}
+							}
+							.price_list_wrap{
+								.telbox{
+									border-bottom: 1px dashed #00a85e;
+									margin: 20px auto 30px auto;
+									padding-bottom: 15px;
+									width:auto;
+									p.tel{
+										text-align: center;
+										span{
+											font-size: 1.3rem;
+										}
+										a{
+											color: #00a85e;
+											font-size: 1.8rem;
+										}
 									}
 								}
 							}

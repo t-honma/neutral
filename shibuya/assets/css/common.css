@@ -8,12 +8,12 @@ footer section {
   display: inline-block;
   vertical-align: top;
   width: 30%;
-  padding: 0 48px;
+  padding: 0 15px;
   color: #fff;
   border-right: 1px solid #ddd;
   text-align: left;
 }
-footer section:nth-of-type(2) {
+footer section:nth-of-type(3) {
   border: none;
 }
 footer section h1 {
@@ -38,18 +38,19 @@ footer p {
 footer dl {
   text-align: left;
   display: inline-block;
+  margin-top: 0;
 }
 footer dl dt {
   font-size: 16px;
   display: inline-block;
-  margin: 0 0 16px 0;
+  margin: 0 0 0 0;
   width: 64px;
   font-family: "Playfair Display", serif;
 }
 footer dl dd {
   font-size: 12px;
   display: inline-block;
-  margin: 0 12px 16px 0;
+  margin: 0 12px 0 0;
 }
 footer dl a {
   color: #999;
@@ -132,7 +133,7 @@ p.copy {
   }
 
   footer {
-    padding: 24px 24px 72px 24px;
+    padding: 24px 24px 50px 24px;
   }
   footer section {
     width: auto;
@@ -141,6 +142,9 @@ p.copy {
     padding: 0 0 16px 0;
   }
   footer section:nth-of-type(2) {
+    margin: 24px auto 0;
+  }
+  footer section:nth-of-type(3) {
     margin: 24px auto 0;
   }
   footer section dl dt {

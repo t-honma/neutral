@@ -1,0 +1,709 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap");
+#ikebukuro.sp {
+  font-size: 1.875vw;
+  padding: 2.34375vw 1.875vw;
+  height: 33.125vw;
+  width: 22.65625vw;
+}
+#ikebukuro.sp img {
+  max-width: 100%;
+  height: auto;
+}
+#ikebukuro.sp.top .contents_wrap section {
+  box-sizing: border-box;
+  background-size: 100% auto;
+}
+#ikebukuro.sp.top .contents_wrap section.concept {
+  background-image: url(../images/sp/concept_bg_001.jpg);
+  height: 181.875vw;
+  padding-top: 14.0625vw;
+}
+#ikebukuro.sp.top .contents_wrap section.concept h2 {
+  color: #fff;
+  font-size: 4.375vw;
+  text-align: center;
+  line-height: 1;
+  margin-bottom: 8.59375vw;
+}
+#ikebukuro.sp.top .contents_wrap section.concept h2 small {
+  font-size: 3.4375vw;
+}
+#ikebukuro.sp.top .contents_wrap section.concept p {
+  color: #fff;
+  font-size: 2.8125vw;
+  line-height: 1.75;
+  text-align: center;
+}
+#ikebukuro.sp.top .contents_wrap section.concept p strong {
+  color: #ff0000;
+  font-size: 3.90625vw;
+  font-weight: bold;
+}
+#ikebukuro.sp.top .contents_wrap section.concept p.border {
+  border: 1px solid #fff;
+  width: auto;
+  margin: 2.34375vw 0;
+  padding: 2.34375vw 0;
+}
+#ikebukuro.sp.top .contents_wrap section.course {
+  background-image: url(../images/sp/course_bg_001.jpg);
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner {
+  width: auto;
+  height: 197.34375vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap {
+  position: absolute;
+  width: 100%;
+  left: 0;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap.text_wrap_001 {
+  top: 0;
+  margin-bottom: 30px;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap.text_wrap_002 {
+  top: 63.75vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap.text_wrap_003 {
+  top: 127.65625vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box {
+  box-sizing: border-box;
+  width: 42.1875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box h2 {
+  font-size: 3.90625vw;
+  line-height: 1;
+  margin-bottom: 3.90625vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box p {
+  font-size: 1.875vw;
+  line-height: 1.8;
+  margin-bottom: 3.125vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box a.btn_box {
+  border: 1px solid #000;
+  color: #000;
+  display: inline-block;
+  font-size: 2.5vw;
+  line-height: 1;
+  padding: 1.09375vw 0;
+  text-align: center;
+  width: 42.1875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box a.btn_box.white {
+  border: 1px solid #fff;
+  color: #fff;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box.left {
+  float: left;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box.right {
+  float: right;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box_001,
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box_004 {
+  color: #fff;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box_002,
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box_005 {
+  text-align: right;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box_002 p,
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box_005 p {
+  text-align: left;
+}
+#ikebukuro.sp.top .contents_wrap section.course .inner .text_wrap .text_box_003 {
+  text-align: center !important;
+  margin: 0 auto;
+}
+#ikebukuro.sp.top .contents_wrap section.campaign {
+  background-image: url(../images/sp/campaign_bg.jpg);
+}
+#ikebukuro.sp.top .contents_wrap section.campaign .inner {
+  color: #fff;
+  width: auto;
+  height: 80.15625vw;
+  text-align: center;
+}
+#ikebukuro.sp.top .contents_wrap section.campaign .inner h2 {
+  font-size: 4.375vw;
+  line-height: 1;
+  margin-bottom: 3.90625vw;
+}
+#ikebukuro.sp.top .contents_wrap section.campaign .inner p {
+  font-size: 2.65625vw;
+}
+#ikebukuro.sp.top .contents_wrap section.campaign .inner p.border {
+  border: 1px solid #fff;
+  box-sizing: border-box;
+  font-size: 2.03125vw;
+  width: auto;
+  margin: 4.6875vw auto;
+  padding: 3.125vw 0;
+}
+#ikebukuro.sp.top .contents_wrap section.campaign .inner p.small {
+  font-size: 2.1875vw;
+  margin-top: 4.6875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.price {
+  background-image: url(../images/sp/price_bg.jpg);
+  color: #fff;
+  text-align: center;
+}
+#ikebukuro.sp.top .contents_wrap section.price .inner {
+  width: auto;
+  height: 87.8125vw;
+}
+#ikebukuro.sp.top .contents_wrap section.price .inner p {
+  font-size: 2.5vw;
+  line-height: 2.15;
+}
+#ikebukuro.sp.top .contents_wrap section.price .inner p.last {
+  font-size: 2.1875vw;
+  text-align: left;
+}
+#ikebukuro.sp.top .contents_wrap section.price .inner h2 {
+  font-size: 3.4375vw;
+  line-height: 1;
+  margin-bottom: 5.46875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.price .inner .point_wrap {
+  position: relative;
+  width: auto;
+  margin: 0 auto;
+}
+#ikebukuro.sp.top .contents_wrap section.price .inner .point_wrap span {
+  position: absolute;
+  bottom: -15px;
+  right: 17.1875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.price .inner .example {
+  margin: 0 auto 5.46875vw auto;
+  position: relative;
+  width: auto;
+}
+#ikebukuro.sp.top .contents_wrap section.price .inner .example h3 {
+  background-color: #000;
+  display: inline-block;
+  font-size: 2.5vw;
+  font-weight: normal;
+  position: relative;
+  margin-top: 7.03125vw;
+  padding: 0 3.125vw;
+}
+#ikebukuro.sp.top .contents_wrap section.price .inner .example .example_box {
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+  margin-top: -1.5625vw;
+  padding: 4.6875vw 0;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail {
+  background-color: #fff;
+  background-image: url(../images/sp/course_detail_bg_bottom.png);
+  background-size: 100vw auto;
+  background-repeat: repeat-x;
+  background-position: center bottom;
+  padding-bottom: 15.625vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail.course_002 {
+  padding-bottom: 6.3vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail.course_005 {
+  padding-bottom: 0;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail h2 {
+  background-image: url(../images/sp/himg_bg_001);
+  background-size: 100vw auto;
+  box-sizing: border-box;
+  width: 100%;
+  height: 18.75vw;
+  text-align: center;
+  color: #fff;
+  font-size: 4.6875vw;
+  font-weight: 700;
+  margin-bottom: 6.25vw;
+  padding-top: 5.25vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap {
+  position: relative;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap.bg-gray {
+  background-color: #e5e5e5;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap.bg-gray.triangle-before:before {
+  content: "";
+  position: absolute;
+  top: 0vw;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 18.75vw 50vw 18.75vw 50vw;
+  border-color: #fff #e5e5e5 #e5e5e5 #fff;
+  z-index: 1;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap.bg-gray.triangle-after:after {
+  content: "";
+  position: absolute;
+  bottom: -20vw;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 18.75vw 50vw 18.75vw 50vw;
+  border-color: #e5e5e5 #e5e5e5 #fff #fff;
+  z-index: 1;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap.bg-gray.triangle-after-350:after {
+  bottom: -350px;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap.bg-gray.triangle-after-400:after {
+  bottom: -400px;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap.last {
+  padding-bottom: 70px;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner {
+  width: auto;
+  z-index: 5;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner p {
+  font-size: 2.1875vw;
+  line-height: 2;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner p.small {
+  font-size: 14px;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner p.large {
+  font-size: 2.8125vw;
+  line-height: 1.8;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner p.large strong {
+  font-size: 4.0625vw;
+  font-weight: 700;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner p.center {
+  text-align: center;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner h3 {
+  font-size: 4.0625vw;
+  text-align: center;
+  line-height: 1.5;
+  margin: 0 0 6.25vw 0;
+  padding-top: 15.625vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner h4 {
+  font-size: 3.125vw;
+  font-weight: normal;
+  text-align: center;
+  line-height: 1;
+  margin: 0 0 4.6875vw 0;
+  padding-top: 10.15625vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner h5 {
+  font-size: 16px;
+  font-weight: normal;
+  line-height: 1;
+  margin-bottom: 1em;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner ul.underline {
+  text-align: center;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner ul.underline li {
+  font-size: 2.8125vw;
+  line-height: 1.6;
+  text-decoration: underline;
+  margin-bottom: 3.125vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner ul.whitewrap li {
+  background-color: #fff;
+  display: block;
+  width: auto;
+  text-align: center;
+  font-size: 2.34375vw;
+  line-height: 1.5;
+  margin-bottom: 3.125vw;
+  padding: 2.34375vw 0;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_wrap_course_001 {
+  margin-top: 12.5vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_wrap_course_001 h5 {
+  font-size: 1.875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_wrap_course_001 p {
+  font-size: 1.875vw;
+  line-height: 1.57;
+  margin-bottom: 1.5em;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box {
+  background-color: #fff;
+  margin-bottom: 5.46875vw;
+  padding: 4.6875vw;
+  box-shadow: 0px 8px 16px -2px rgba(10, 10, 10, 0.1), 3px 5px 7px 0px rgba(0, 0, 0, 0.2);
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box h4 {
+  font-size: 2.8125vw;
+  font-weight: 500;
+  margin: 0 0 3.125vw 0;
+  padding: 0;
+  text-align: left;
+  position: relative;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box h4:before {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background-color: #cff0f0;
+  width: 12.5vw;
+  height: 12.5vw;
+  mix-blend-mode: multiply;
+  top: -7.8125vw;
+  left: -7.8125vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box .text img {
+  float: left;
+  width: 33.59375vw;
+  height: auto;
+  margin-right: 3.125vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box .text p {
+  font-size: 2.1875vw;
+  line-height: 1.5;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box_02 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 5.46875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner {
+  background-color: #fff;
+  width: 45vw;
+  margin-bottom: 5.46875vw;
+  padding: 2.34375vw 0 3.125vw 0;
+  box-shadow: 0px 8px 16px -2px rgba(10, 10, 10, 0.1), 3px 5px 7px 0px rgba(0, 0, 0, 0.2);
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner h4 {
+  font-size: 2.8125vw;
+  line-height: 1.5;
+  margin-bottom: 2.34375vw;
+  padding-top: 0;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner h4 span {
+  display: block;
+  font-size: 2.1875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner p {
+  font-size: 2.1875vw;
+  line-height: 1.6;
+  margin-top: 2.34375vw;
+  padding: 0 3.125vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box_05 {
+  display: flex;
+  justify-content: space-between;
+  margin: 3.125vw 0 7.8125vw 0;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box_05.center {
+  display: block;
+  text-align: center;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .course_box_05 img {
+  width: 45.3125vw;
+  height: auto !important;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_01 {
+  position: relative;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_01 h4 {
+  font-size: 2.8125vw;
+  font-weight: normal;
+  text-align: left;
+  margin-bottom: 4.6875vw;
+  padding-top: 0;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_01 p {
+  width: 46.875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_01 img {
+  position: absolute;
+  width: 43.75vw;
+  height: auto;
+  top: 8vw;
+  right: 0;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_02 {
+  position: relative;
+  margin-bottom: 7.8125vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_02 h4 {
+  font-size: 2.8125vw;
+  font-weight: normal;
+  text-align: left;
+  margin-bottom: 3.90625vw;
+  padding-top: 0;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_03 img {
+  float: left;
+  margin-right: 30px;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_04 {
+  position: relative;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_04 p {
+  font-size: 2.1875vw;
+  width: 40.625vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_04 img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 46.875vw;
+  height: auto;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_05 {
+  position: relative;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_05 h4 {
+  font-size: 2.8125vw;
+  font-weight: 700;
+  padding-top: 0;
+  text-align: left;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_05 h4.course_005 {
+  margin-bottom: 20px;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_05 p.w400 {
+  width: 62.5vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_05 p.w420 {
+  float: right;
+  width: 65.625vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .text_box_05 p.w420 strong {
+  display: block;
+  font-size: 2.8125vw;
+  font-weight: 700;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .image_009 {
+  position: relative;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .image_010 {
+  position: relative;
+  left: -3.125vw;
+  width: 100vw;
+  max-width: inherit;
+  margin-bottom: 9.375vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .image_013 {
+  position: absolute;
+  top: -3vw;
+  right: -10vw;
+  width: 38vw;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .image_014 {
+  width: 21.875vw;
+  height: auto;
+}
+#ikebukuro.sp.top .contents_wrap section.course_detail .course_detail_bg_wrap .inner .bg-human {
+  width: auto;
+  height: auto;
+  margin: auto;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 28vw;
+  z-index: -1;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap {
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  color: #fff;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap.stuff_01 {
+  background-image: url(../images/sp/stuff_photo_001.jpg);
+  background-color: #303030;
+  padding: 31.25vw 0 6.25vw 0;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap.stuff_01 .sfuff_text_box {
+  padding: 0 3.125vw;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap.stuff_01 .sfuff_text_box p {
+  font-size: 2.1875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap.stuff_02 {
+  background-image: url(../images/sp/stuff_photo_002.jpg);
+  background-color: #131313;
+  padding-top: 32.1875vw;
+  padding-bottom: 12.5vw;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap.stuff_02 .sfuff_text_box p {
+  font-size: 2.1875vw;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap h2 {
+  font-size: 3.125vw;
+  text-align: center;
+  margin-bottom: 9.375vw;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap .support {
+  font-size: 3.125vw;
+  text-align: center;
+  margin-bottom: 6.25vw;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap .sfuff_text_box {
+  width: auto;
+  margin: 0 auto;
+  padding: 0 3.125vw;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap .sfuff_text_box h3 {
+  font-size: 3.125vw;
+  margin-bottom: 6.25vw;
+}
+#ikebukuro.sp.top .contents_wrap section.stuff .stuff_wrap .sfuff_text_box h3.center {
+  text-align: center;
+}
+#ikebukuro.sp.top .contents_wrap section.faq {
+  background-color: #fff;
+  padding: 10.9375vw 0 5.46875vw 0;
+}
+#ikebukuro.sp.top .contents_wrap section.faq h2 {
+  font-size: 3.125vw;
+  margin-bottom: 5.625vw;
+  text-align: center;
+}
+#ikebukuro.sp.top .contents_wrap section.faq .faq_table {
+  width: 100%;
+}
+#ikebukuro.sp.top .contents_wrap section.faq .faq_table p {
+  box-sizing: border-box;
+  position: relative;
+  margin: 0 auto;
+  width: auto;
+  z-index: 5;
+}
+#ikebukuro.sp.top .contents_wrap section.faq .faq_table dt {
+  background-color: #cdcdcd;
+  width: 100%;
+  height: auto;
+}
+#ikebukuro.sp.top .contents_wrap section.faq .faq_table dt p {
+  font-size: 2.8125vw;
+  padding: 4.6875vw 3.125vw 4.6875vw 12.5vw;
+}
+#ikebukuro.sp.top .contents_wrap section.faq .faq_table dt p:before {
+  content: "";
+  display: block;
+  width: 9.21875vw;
+  height: 8.90625vw;
+  background-image: url(../images/shared/faq_icon_q.png);
+  background-size: 9.21875vw 8.90625vw;
+  position: absolute;
+  top: 1.5625vw;
+  left: 1.09375vw;
+}
+#ikebukuro.sp.top .contents_wrap section.faq .faq_table dd p {
+  font-size: 2.1875vw;
+  line-height: 1.5;
+  padding: 4.6875vw 3.125vw 4.6875vw 12.5vw;
+}
+#ikebukuro.sp.top .contents_wrap section.faq .faq_table dd p:before {
+  content: "";
+  display: block;
+  width: 7.96875vw;
+  height: 9.0625vw;
+  background-image: url(../images/shared/faq_icon_a.png);
+  background-size: 7.96875vw 9.0625vw;
+  position: absolute;
+  top: 2.1875vw;
+  left: 6.25vw;
+}
+#ikebukuro.sp.top .contents_wrap section.sns {
+  background-color: #fff;
+  border-top: 6.25vw solid #000;
+  padding: 0 0 7.8125vw 0;
+}
+#ikebukuro.sp.top .contents_wrap section.sns .sns_wrap {
+  width: auto;
+  margin: 0 6.25vw;
+}
+#ikebukuro.sp.top .contents_wrap section.sns .sns_wrap #insta {
+  width: 100%;
+  position: relative;
+  margin: 0 30px 0 0;
+}
+#ikebukuro.sp.top .contents_wrap section.sns .sns_wrap #fb {
+  width: 100%;
+}
+#ikebukuro.sp.top .contents_wrap section.sns .sns_wrap #fb iframe {
+  width: 100%;
+}
+#ikebukuro.sp.top .contents_wrap section.sns .sns_wrap p.title {
+  font-family: Georgia, 游明朝, "Yu Mincho", YuMincho, "Hiragino Mincho ProN", HGS明朝E, メイリオ, Meiryo, serif;
+  font-size: 26px;
+  text-align: center;
+  margin: 50px auto 30px auto;
+}
+
+/* margin */
+.mb30 {
+  margin-bottom: 4.6875vw;
+}
+
+.mb40 {
+  margin-bottom: 6.25vw;
+}
+
+.mb50 {
+  margin-bottom: 7.8125vw;
+}
+
+.mb60 {
+  margin-bottom: 9.375vw;
+}
+
+.mb70 {
+  margin-bottom: 10.9375vw;
+}
+
+.mb80 {
+  margin-bottom: 12.5vw;
+}
+
+.mt100 {
+  margin-top: 15.625vw;
+}
+
+.mt-70 {
+  margin-top: -10.9375vw;
+}
+
+.pt0 {
+  padding-top: 0 !important;
+}
+
+.pt40 {
+  padding-top: 40px !important;
+}
+
+.pt50 {
+  padding-top: 7.8125vw !important;
+}
+
+.pt80 {
+  padding-top: 12.5vw !important;
+}
+
+.pb50 {
+  padding-bottom: 7.8125vw !important;
+}
+
+.pb80 {
+  padding-bottom: 12.5vw !important;
+}

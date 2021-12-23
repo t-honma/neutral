@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="index,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<title>ACCESS | NEUTRAL池袋店</title>
+<meta name="keywords" content="ニュートラル,NEUTRAL,池袋,小顔,骨盤,整体,人気,芸能人,モデル,ナチュラル,伊藤沙莉,BiSH" />
+<meta name="description" content="オーダーメイド式サロンNEUTRAL池袋店のオフィシャルホームページです。" />
+
+<!-- OGP -->
+<meta property="og:title" content="ACCESS | NEUTRAL池袋店">
+<meta property="og:type" content="website">
+<meta property="og:description" content="オーダーメイド式サロンNEUTRAL池袋店のオフィシャルホームページです。">
+<meta property="og:url" content="http://salon-neutral.com/ikebukuro/">
+<meta property="og:image" content="http://salon-neutral.com/assets/images/common/og.png">
+<meta property="og:site_name" content="NEUTRAL">
+
+<link rel="icon" href="/ikebukuro/assets/images/favicon.ico" />
+
+<!-- css -->
+<link rel="stylesheet" type="text/css" href="../assets/css/reset.css">
+<link rel="stylesheet" type="text/css" href="../assets/css/pc.css">
+<link rel="stylesheet" type="text/css" href="../assets/css/shared.css">
+
+<!-- js -->
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+<script src="//maps.googleapis.com/maps/api/js?v=3.exp&amp;key=AIzaSyCIXVDihlW-iy4YY2reOjmcLcXZ8q0LMVo"></script>
+
+</head>
+<body id="ikebukuro" class="access">
+<div class="container">
+
+	<div class="mainvisual">
+		<div class="inner">
+			<a href="/ikebukuro/" class="logo"><img src="../assets/images/pc/neutral_logo.png" width="240" height="56" alt="NEUTRAL"></a>
+			<a href="https://www.secure-cloud.jp/sf/1619101305msbdxMgA" class="contact" target="_blank">
+				<img src="../assets/images/sp/mv_contact.png" alt="ご予約・お問い合わせはこちら">
+			</a>
+			<a href="tel:070-3300-7092" class="tel disp_sp">TEL.070-3300-7092</a>
+			<p class="time">
+				営業時間 11：00〜19：30（最終受付）<br>
+				完全予約制・不定休
+			</p>
+			<p class="tel disp_pc">TEL.070-3300-7092</p>
+		</div>
+	</div>
+
+	<div class="contents_wrap">
+
+		<section class="access">
+			<h2>ACCESS</h2>
+			<div class="maps content-inner" id="maps">
+				<div class="maps__content map-embed">
+					<div id="map_canvas"></div>
+				</div>
+			</div>
+
+			<div class="inner">
+				<p>
+					■　住所：<br class="disp_sp">〒171-0022　東京都豊島区南池袋1-１４-２　リフュージュ・I・ノース　４０３号室<br>
+					■　最寄り駅：<br class="disp_sp">JR池袋駅　地上出口より徒歩５分
+				</p>
+			</div>
+		</section>
+
+		<section class="directions">
+			<ul>
+				<li>
+					<img src="../assets/images/shared/access_img_001.jpg" alt="">
+					<p>JR池袋駅　南改札を出て左へ</p>
+				</li>
+				<li>
+					<img src="../assets/images/shared/access_img_002.jpg" alt="">
+					<p>
+						駅通路から、明治通りを南に進むと
+						Rakutenさんが見えてきますので、
+						そのまま進みます。（無印良品さんがある方向です）
+					</p>
+				</li>
+				<li>
+					<img src="../assets/images/shared/access_img_003.jpg" alt="">
+					<p>こちらの複合ビルを超えて、さらに真っ直ぐ進みます。</p>
+				</li>
+				<li>
+					<img src="../assets/images/shared/access_img_004.jpg" alt="">
+					<p>Y字路が出てきましたら右に進みます。</p>
+				</li>
+				<li>
+					<img src="../assets/images/shared/access_img_005.jpg" alt="">
+					<p>突き当たりを右にまがりそのまま道なりに進みなすと、
+サロンに着くことができます。</p>
+				</li>
+				<li>
+					<img src="../assets/images/shared/access_img_006.jpg" alt="">
+					<p>このマンションの４０３号室です。</p>
+				</li>
+			</ul>
+
+			<a href="/ikebukuro/" class="btn_middle">TOPへ戻る</a>
+
+		</section>
+	</div>
+
+
+	<footer>
+		<p class="copyrights">copyright © NEUTRAL All Rights Reserved.</p>
+	</footer>
+
+
+</div>
+
+<script>
+	// ページ内リンク
+	$(function(){
+		$('a[href^=#]').click(function(){
+			var speed = 500;
+			var href= $(this).attr("href");
+			var target = $(href == "#" || href == "" ? 'html' : href);
+			var position = target.offset().top;
+			$("html, body").animate({scrollTop:position}, speed, "swing");
+			return false;
+		});
+	});
+
+	/* 1.GoogleMaps */
+	var gmap = (function (google) {
+	  var map,
+	      gLatLng = new google.maps.LatLng(35.725825778134045, 139.71015658477526),
+	      TYPE_ID = 'neutral-1496522406539';
+
+	  function init() {
+	    var map = new google.maps.Map(
+	      document.getElementById("map_canvas"),
+	      {
+	        zoom: 17,
+	        center: gLatLng,
+	        scaleControl: true,
+	        scrollwheel: false,
+	        mapTypeId: google.maps.MapTypeId.ROADMAP
+	      }
+	    ),
+	    icon  = {
+	      url : '/ikebukuro/assets/images/shared/icon_map.png',
+	      scaledSize : new google.maps.Size(48, 58)
+	    }
+	    marker = new google.maps.Marker({
+	      position: gLatLng,
+	      map: map,
+	      title: "NEUTRAL 渋谷本店",
+	      icon: icon
+	    }),
+
+	    style = new google.maps.StyledMapType(
+	      [
+	        {
+	          featureType: "all",
+	          elementType: "all",
+	          stylers: [
+	            { saturation: -75 }
+	          ]
+	        }
+	      ]
+	    );
+
+	    map.mapTypes.set(
+	      TYPE_ID,
+	      style
+	    );
+	    map.setMapTypeId(TYPE_ID);
+
+	    google.maps.event.addListener(map, 'maptypeid_changed', $.proxy(function() {
+	      if(map.mapTypeId !== 'roadmap'){ return; }
+	      map.mapTypes.set('style', style);
+	      map.setMapTypeId('style');
+	    }, this));
+	  }
+
+	  google.maps.event.addDomListener( window , "load", init );
+
+	}(window.google));
+</script>
+
+</body>
+</html>

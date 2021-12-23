@@ -1,0 +1,723 @@
+section#mainVisual {
+	position: relative;
+	height: calc(100vh - 78px);
+	overflow: hidden;
+}
+section#mainVisual p {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	-webkit-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+	font-family: 'Playfair Display', serif;
+	color: #fff;
+	width: 70%;
+	max-width: none;
+	padding: 0 24px;
+	text-align: center;
+}
+section#mainVisual p span {
+	display: inline-block;
+	vertical-align: top;
+	width: 100%;
+	position: relative;
+	font-size: 0;
+}
+section#mainVisual p span svg {
+	display: block;
+}
+section#mainVisual p span i {
+	display: inline-block;
+	vertical-align: top;
+	font-size: 15px;
+	font-weight: normal;
+	font-style: normal;
+	text-align: left;
+	line-height: 1;
+	position: absolute;
+	right: 0;
+	bottom: 0;
+}
+section#what {
+	display: block;
+	text-align: center;
+	padding: 48px 60px;
+}
+section#what h1 {
+	font-size: 48px;
+	font-family: 'Playfair Display', serif;
+	margin: 0 auto 36px;
+}
+section#what h1 small {
+	font-size: 16px;
+	display: block;
+	margin: 12px 0 0 0;
+}
+section#what > p {
+	max-width: 600px;
+	margin: 0 auto;
+	text-align:left;
+	display:table;
+}
+section#what ul {
+	margin: 36px auto;
+	font-size: 0;
+}
+section#what ul li {
+	width: 22%;
+	margin: 0 1.5%;
+	display: inline-block;
+	vertical-align: top;
+	font-size: 14px;
+	border-radius:4px;
+}
+section#what ul li a {
+	width: 100%;
+	display: block;
+	border-radius:4px;
+}
+section#what ul li p {
+	font-size: 13px;
+	text-align: left;
+}
+section#what ul li p b {
+	display: block;
+	margin: 0 auto 12px;
+	line-height: 1;
+	font-size: 15px;
+	text-align: center;
+}
+section#what ul li a img {
+	width: 100%;
+	display: block;
+	border-radius:4px;
+}
+section#what ul li p {
+	margin: 24px auto 0;
+}
+section#what dl.point {
+	margin: 60px auto 48px;
+	width:90%;
+	max-width:640px;
+	font-size:0;
+}
+section#what dl.point dt{
+width:160px;
+display:inline-block;
+vertical-align:middle;
+}
+section#what dl.point dt img{
+display:block;
+width:100%;
+}
+section#what dl.point dd{
+width:calc(100% - 196px);
+display:inline-block;
+vertical-align:middle;
+padding:0 0 0 36px;
+}
+section#what dl.point dd p{
+text-align:left;
+}
+
+@media all and (max-width: 640px) {
+section#mainVisual p {
+	width: 85%;
+}
+section#what ul li {
+	width: auto;
+	margin: 0 auto 24px;
+	display: block;
+	font-size: 14px;
+}
+section#what dl.point {
+	width: auto;
+	margin: 24px auto 0;
+}
+section#what dl.point dt{
+display:block;
+width:40%;
+margin:0 auto 24px;
+}
+section#what dl.point dd{
+display:block;
+width:100%;
+margin:0 auto;
+padding:0;
+}
+}
+section#concept {
+	display: block;
+	text-align: center;
+	padding: 48px 24px;
+	background: #eeffee;
+}
+section#concept h1 {
+	font-size: 48px;
+	font-family: 'Playfair Display', serif;
+	margin: 0 auto 36px;
+}
+section#concept h1 small {
+	font-size: 16px;
+	display: block;
+	margin: 12px 0 0 0;
+}
+section#concept p {
+	max-width: 600px;
+	margin: 0 auto;
+}
+section#concept dl {
+	padding: 36px;
+	border: 2px solid #00984b;
+	border-radius: 4px;
+	margin: 48px auto 0;
+	max-width: 600px;
+	background: #fff;
+}
+section#concept dl dt {
+	margin: 0 auto 24px;
+}
+section#concept dl dt p {
+	color: #00984b;
+	font-size: 21px;
+}
+section#concept dl dd {
+	font-size: 14px;
+	color: #555;
+	line-height: 1.8;
+	text-align: left;
+}
+section#concept dl dd p {
+}
+section#concept dl.melit {
+	width: 100%;
+	position: relative;
+	max-width: none;
+	padding: 0;
+	border: none;
+	font-size: 0;
+	vertical-align: top;
+	height: calc(100vh - 70px);
+	background: #fff;
+}
+section#concept dl.melit dt {
+	position: absolute;
+	width: 40%;
+	top: 0;
+	left: 0;
+	margin: 0;
+	height: calc(100vh - 70px);
+	background: url(../images/shibuya/top/concept.jpg) no-repeat top center;
+	background-size: cover;
+}
+section#concept dl.melit dd {
+	position: absolute;
+	top: 50%;
+	right: 0;
+	-webkit-transform: translate(0, -50%);
+	transform: translate(0, -50%);
+	width: 60%;
+	margin: 0;
+	height: 395px;
+	background: #fff;
+}
+section#concept dl.melit dd p {
+	display: block;
+	width: 225px;
+	height: 225px;
+	border: 1px solid #58bd91;
+	border-radius: 112.5px;
+	position: absolute;
+	left: 50%;
+	text-align: center;
+	color: #555;
+	line-height: 1.8;
+}
+section#concept dl.melit dd p b {
+	display: block;
+	font-size: 24px;
+	font-weight: 500;
+	margin: 56px auto 6px;
+	color:#58bd91;
+}
+section#concept dl.melit dd p.model b {
+	margin: 66px auto 6px;
+}
+section#concept dl.melit dd p.treaner b {
+	margin: 56px auto 6px;
+}
+section#concept dl.melit dd p.chiro {
+	top: 0;
+	-webkit-transform: translate(-50%, 0);
+	transform: translate(-50%, 0);
+}
+section#concept dl.melit dd p.treaner {
+	top: auto;
+	bottom: 0;
+	-webkit-transform: translate(-90%, 0);
+	transform: translate(-210px, 0);
+}
+section#concept dl.melit dd p.model {
+	top: auto;
+	bottom: 0;
+	-webkit-transform: translate(-10%, 0);
+	transform: translate(-15px, 0);
+}
+section#concept dl.hello {
+	width: 100%;
+	position: relative;
+	max-width: none;
+	margin-top: 0;
+	padding: 0;
+	border: none;
+	font-size: 0;
+	vertical-align: top;
+	height: calc(100vh - 70px);
+	background: #fff;
+}
+section#concept dl.hello dt {
+	position: absolute;
+	width: 40%;
+	top: 0;
+	right: 0;
+	margin: 0;
+	height: calc(100vh - 70px);
+	background: url(../images/shibuya/top/hands.jpg) no-repeat top center;
+	background-size: cover;
+}
+section#concept dl.hello dd {
+	position: absolute;
+	width: 60%;
+	height: calc(100vh - 70px);
+	top: 0;
+	left: 0;
+	margin: 0;
+	background: #fff;
+}
+section#concept dl.hello dd div {
+	position: absolute;
+	max-width: 400px;
+	top: 50%;
+	left: 50%;
+	-webkit-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+	margin: 0;
+}
+section#concept dl.hello dd div h2 {
+	font-size: 32px;
+	font-family: 'Playfair Display', serif;
+	position: relative;
+	padding: 0 0 50px 0;
+	line-height: 1;
+}
+section#concept dl.hello dd div h2:after {
+	content: '';
+	height: 2px;
+	width: 20px;
+	background: #555;
+	position: absolute;
+	left: 0;
+	bottom: 24px;
+}
+section#concept dl.hello dd div h3 {
+	display: inline-block;
+	font-size: 37px;
+	line-height:1.5;
+	margin: 0 0 12px;
+	color: #58bd91;
+}
+
+@media all and (max-width: 640px) {
+section#concept {
+	padding: 48px 12px;
+}
+section#concept dl.melit {
+	height: 86vw;
+	margin-bottom: 1px;
+}
+section#concept dl.hello {
+	height: auto;
+}
+section#concept dl.melit dd {
+	width: auto;
+	position: relative;
+	height: 86vw;
+	transform: none;
+	top: 0;
+	left: 0;
+}
+section#concept dl.melit dd p {
+	width: 42vw;
+	height: 42vw;
+	border-radius: 42vw;
+	font-size: 10px;
+}
+section#concept dl.melit dd p br {
+	display: block;
+}
+section#concept dl.melit dd p.chiro b {
+	font-size: 12px;
+	margin-top: 10vw;
+}
+section#concept dl.melit dd p.model b {
+	font-size: 12px;
+	margin-top: 13vw;
+}
+section#concept dl.melit dd p.treaner b {
+	font-size: 12px;
+	margin-top: 12vw;
+}
+section#concept dl.melit dd p.chiro {
+	top: 5vw;
+	-webkit-transform: translate(-50%, 0);
+	transform: translate(-50%, 0);
+}
+section#concept dl.melit dd p.treaner {
+	top: auto;
+	bottom: 5vw;
+	right: 5vw;
+	left: auto;
+	-webkit-transform: translate(0, 0);
+	transform: translate(0, 0);
+}
+section#concept dl.melit dd p.model {
+	top: auto;
+	left: 5vw;
+	bottom: 5vw;
+	-webkit-transform: translate(-10%, 0);
+	transform: translate(0, 0);
+}
+section#concept dl.melit dt, section#concept dl.hello dt {
+	display: none;
+}
+section#concept dl.hello dd {
+	width: auto;
+	position: static;
+	height: auto;
+	transform: none;
+	padding: 24px;
+}
+section#concept dl.hello dd div {
+	width: 100%;
+	position: static;
+	-webkit-transform: none;
+	transform: none;
+}
+section#concept dl.hello dd div h3 {
+	font-size: 27px;
+}
+}
+
+section#information {
+	text-align: center;
+	vertical-align: top;
+	padding: 48px 0;
+}
+section#information dl.info {
+	width: 100%;
+	max-width: 500px;
+	height: 400px;
+	box-sizing: border-box;
+	display: inline-block;
+	vertical-align: top;
+	margin: 0 48px 0 0;
+	padding: 0 24px 24px 24px;
+	background: #f6f6f6;
+	border-radius: 4px;
+}
+section#information dl.info dt {
+	font-family: 'Playfair Display', serif;
+	font-size: 16px;
+	color: #555;
+	text-align: left;
+	margin: 0 0 16px;
+	padding: 24px 0 6px;
+	border-top: 3px solid #555;
+}
+section#information dl.info dd {
+	text-align: left;
+}
+section#information dl.info dd dl {
+	display: table;
+	background: none;
+	width: auto;
+	height: auto;
+	margin: 0 0 16px 0;
+	padding: 0;
+	border-radius: 0;
+}
+section#information dl.info dd dl dt {
+	width: 85px;
+	display: table-cell;
+	vertical-align: top;
+	border: none;
+	margin: 0 12px 0 0;
+	padding: 0;
+	font-size: 18px;
+}
+section#information dl.info dd dl dt span {
+	border-bottom: 1px solid #666;
+}
+section#information dl.info dd dl dd {
+	display: table-cell;
+	vertical-align: top;
+	font-size: 14px;
+	color: #555;
+	padding-top: 5px;
+}
+section#information div#FBAPP {
+	width: 100%;
+	max-width: 500px;
+	height: 400px;
+	box-sizing: border-box;
+	display: inline-block;
+	overflow:hidden;
+	border-bottom:1px solid #efefef;
+}
+section#information dl.book {
+	display:inline-block;
+	width:calc(50% -24px);
+	font-size: 0;
+	line-height: 1;
+	margin: 48px 24px 0 0;
+	box-sizing: border-box;
+	padding: 16px;
+	border-radius: 4px;
+	border: 1px solid #efefef;
+	max-width: 500px;
+}
+section#information dl.book dt {
+	width: 128px;
+	margin-right: 24px;
+	display: inline-block;
+	vertical-align: top;
+}
+section#information dl.book dt a, section#information dl.book dt a img {
+	display: block;
+	width: 100%;
+}
+section#information dl.book dd {
+	max-width:calc(100% - 152px);
+	display: inline-block;
+	vertical-align: top;
+	text-align: left;
+}
+section#information dl.book dd p {
+	font-size:13px;
+}
+section#information dl.book dd p strong {
+	display: block;
+	font-size: 16px;
+	color: #917318 !important;
+}
+
+section#information dl.recruit {
+	display:inline-block;
+	width:calc(50% -24px);
+	font-size: 0;
+	line-height: 1;
+	margin: 48px 0 0 24px;
+	box-sizing: border-box;
+	padding: 16px;
+	border-radius: 4px;
+	border: 1px solid #efefef;
+	max-width: 500px;
+}
+section#information dl.recruit dt {
+	width: 128px;
+	margin-right: 24px;
+	display: inline-block;
+	vertical-align: top;
+}
+section#information dl.recruit dt a, section#information dl.recruit dt img {
+	display: block;
+	width: 100%;
+}
+section#information dl.recruit dd {
+/*	max-width:calc(100% - 152px);*/
+	display: inline-block;
+	vertical-align: top;
+	text-align: left;
+}
+section#information dl.recruit dd p {
+	font-size:13px;
+}
+section#information dl.recruit dd p strong {
+	display: block;
+	font-size: 16px;
+	color: #917318 !important;
+}
+
+@media all and (max-width: 640px) {
+section#information{
+padding:36px 0 24px;
+
+}
+section#information dl.info {
+	width: 90%;
+	height: auto;
+	margin: 0 auto 24px;
+}
+section#information dl.info dd dl {
+	display: block;
+}
+section#information dl.info dd dl dt {
+	width: 100%;
+	display: block;
+	margin-bottom: 5px;
+}
+section#information dl.info dd dl dd {
+	display: block;
+}
+
+section#information div#FBAPP {
+	width: 90%;
+	height: auto;
+	margin: 0 auto 24px;
+}
+section#information dl.book,
+section#information dl.recruit {
+	width: 90%;
+	height: auto;
+	margin: 0 auto;
+}
+section#information dl.recruit{
+margin:24px auto 0;
+}
+section#information dl.book dt {
+}
+section#information dl.book dd,
+section#information dl.recruit dd {
+	padding: 16px 8px 0;
+	width:100%;
+	max-width:none;
+}
+section#information dl.recruit dd{
+	padding:0 8px 0;
+}
+section#information dl.book p{
+font-size:12px;
+}
+}
+section#maps {
+	display: block;
+	text-align: center;
+	padding: 0 0 48px;
+}
+section#maps h1 {
+	font-size: 48px;
+	font-family: 'Playfair Display', serif;
+	margin: 0 auto 36px;
+}
+section#maps h1 small {
+	font-size: 16px;
+	display: block;
+	margin: 12px 0 0 0;
+}
+.maps__address {
+	text-align: left;
+}
+
+@media all and (min-width: 641px) {
+.maps__content #map_canvas {
+	width: 100% !important;
+	height: 520px !important;
+}
+}
+
+@media all and (max-width: 640px) {
+section#maps {
+	padding: 0 0 24px;
+}
+.maps__content #map_canvas {
+	width: 87.5% !important;
+	height: 21.2rem !important;
+	margin: auto !important;
+}
+}
+.maps__address {
+	width: 80%;
+	margin: 60px auto 0;
+	font-size:0;
+}
+
+.maps__address .data {
+	display: inline-block;
+	width: 40%;
+	vertical-align: top;
+	font-size: 12px;
+	margin:0 5%;
+}
+.maps__address .data dl{
+margin:0 auto 16px;
+font-size:0;
+line-height:1;
+}
+.maps__address .data dl dt{
+width:72px;
+margin-right:10px;
+font-weight:bold;
+}
+.maps__address .data dl dd{
+width:calc(100% - 83px);
+}
+.maps__address .data dl dt,
+.maps__address .data dl dd{
+display:inline-block;
+vertical-align:top;
+font-size:14px;
+line-height:1.8;
+}
+@media all and (max-width: 640px) {
+.maps__address {
+	width: 90%;
+	}
+.maps__address .data {
+	display:block;
+	width: auto;
+	margin:0 auto 16px;
+}
+.maps__address .data dl dt,
+.maps__address .data dl dd{
+display:block;
+width:auto;
+margin:0;
+}
+.maps__address .data dl dd br{
+display:none;
+}
+}
+
+@media all and (max-width: 640px) {
+section#what {
+	padding: 36px;
+	padding-left: 36px;
+	padding-right: 36px;
+}
+section#concept {
+	padding: 36px;
+	padding-left: 5vw;
+	padding-right: 5vw;
+}
+section#what h1, section#concept h1 {
+	font-size: 36px;
+}
+section#what p, section#concept p {
+	max-width: none;
+}
+section#concept > p {
+	padding: 0 5vw;
+}
+section#what p br, section#concept p br {
+	display: none;
+}
+section#information dl.book dd p strong{
+	font-size:15px;
+}
+}
+
+@media screen and (min-width: 0px) and (max-width: 336px) {
+section#information dl.book dd p strong{
+	font-size:13px;
+}
+}
