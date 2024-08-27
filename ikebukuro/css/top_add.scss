@@ -1,0 +1,447 @@
+@charset"UTF-8";
+
+@media screen and (min-width:971px) {
+    .menu-scroll {
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 1s, visibility 1s, transform 1s;
+    }
+    .menu-scroll.fixed{
+        opacity: 1;
+        visibility: visible;
+    }
+    #menu .menu-list{
+    	margin-bottom: 50px !important;
+    }
+}
+
+#sp_top_movie{
+	// display:none;
+	box-shadow: 0px 0px 16px -6px rgba(0,0,0,0.6);
+	position: fixed;
+	bottom: 15px;
+	right: 15px;
+	z-index: 50;
+	padding:5px;
+	background-color: #fff;
+	@media (min-width:971px) {
+		display: none;
+	}
+	.wht_border{
+		width: 220px;
+		height: 123px;
+		position:relative;
+		.youtube_wrap{
+			position: absolute;
+			width: 100%;
+			height:100%;
+			top:0;
+			padding-top: 56.25%;
+			iframe{
+				position: absolute;
+				top: 0;
+				right: 0;
+				width: 100% !important;
+				height: 100% !important;
+			}
+		}
+		.spmovie_close{
+			position:absolute;
+			top: -15px;
+			right: -15px;
+		}
+	}
+}
+
+#pc_top_movie{
+	display: none;
+	@media (min-width:971px) {
+		display: block;
+		pointer-events: none;
+		position: absolute;
+		width: 100%;
+		height:100%;
+		top:0;
+		// padding-top: 56.25%;
+		z-index:8;
+		// iframe{
+		// 	position: absolute;
+		// 	top: 0;
+		// 	right: 0;
+		// 	width: 100% !important;
+		// 	height: 100% !important;
+		// }
+		video{
+			width: 100% !important;
+			height: 100% !important;
+			-webkit-transition: all 1s;
+			-moz-transition: all 1s;
+			-ms-transition: all 1s;
+			-o-transition: all 1s;
+			transition: all 1s;
+		}
+	}
+}
+
+.add_box{
+	width: auto;
+	margin:0 20px;
+	@media (min-width:971px) {
+		width: 950px;
+		margin:0 auto;
+	}
+	.inner{
+		margin:0;
+		h2{
+			font-family: Crimson Text, ヒラギノ明朝 ProN, Yu Mincho Light, YuMincho, Yu Mincho, 游明朝体, Times New Roman, Didot, sans-serif;
+			text-align: center;
+			font-size: 1.5rem;
+			margin-bottom: 20px;
+			padding:10px 0;
+			@media (min-width:971px) {
+				font-size: 24px;
+			}
+		}
+		ul.media_list{
+			display: flex;
+			flex-direction: row;
+			flex-wrap: wrap;
+			justify-content: space-between;
+			align-self: center;
+			li{
+				margin: 0px 5px 15px 5px;
+				display: flex;
+				align-self: center;
+				width: 26.5%;
+				@media (min-width:971px) {
+					width: auto;
+				}
+				img{
+					display: inline-block;
+				}
+			}
+			&::after{
+			  content:"";
+			  display: block;
+			  width:30%;
+			  @media (min-width:971px) {
+			  	display:none;
+			  }
+			}
+		}
+		ul.promo_list{
+			@media (min-width:971px) {
+				display: flex;
+				justify-content: space-between;
+			}
+			li{
+				width: auto;
+				margin-bottom: 20px;
+				@media (min-width:971px) {
+					width: 48%;
+					margin:0;
+				}
+				.youtube_wrap{
+					width: 100%;
+					position: relative;
+					padding-top: 56.25%;
+					iframe {
+						position: absolute;
+						top: 0;
+						right: 0;
+						width: 100% !important;
+						height: 100% !important;
+					}
+
+				}
+			}
+		}
+	}
+	&.media{
+		margin-bottom: 50px;
+	}
+	&.promo{
+		margin-bottom: 50px;
+	}
+}
+
+#sns{
+	@media (max-width:970px) {
+		width: auto;
+		margin: 0 20px;
+		div{
+			p.title{
+				font-size: 24px;
+				margin-bottom: 20px;
+				text-align: center;
+			}
+		}
+		#insta{
+			width: auto;
+			position: relative;
+			margin-bottom: 30px;
+			a{
+				display:block;
+				width:100%;
+				iframe{
+					pointer-events: none;
+				}
+			}
+			.tag{
+				width: 116px;
+				height: auto;
+				position: absolute;
+				top: -25px;
+				left: -10px;
+			}
+			.title{
+				margin-bottom: 10px;
+				img{
+					width: 96px;
+					height: auto;
+				}
+			}
+			.lead{
+				display: none;
+			}
+			ul#gallery{
+				width:320px;
+				margin: 0 auto;
+				li{
+					display:inline-block;
+					width:75px;
+					height:75px;
+					overflow:hidden;
+					margin:0 5px 0 0;
+					&:nth-child(4){
+						margin:0;
+					}
+					&:nth-child(n+5){
+						display: none;
+					}
+					a{
+						display: block;
+						img{
+							width:100%;
+							height:auto;
+						}
+					}
+				}
+			}
+
+			iframe{
+				margin: 0 0 0 0;
+				width: 100%;
+				.fb-container {
+					width: 100%;
+				}
+			}
+
+		}
+		#fb{
+			display:none;
+		}
+	}
+	@media (min-width:971px) {
+		width: 1030px;
+		margin: 0 auto 60px auto;
+		div{
+			p.title{
+
+				font-size: 28px;
+				margin-bottom: 20px;
+				text-align: center;
+
+			}
+		}
+		#insta{
+			float: left;
+			width: 500px;
+			position: relative;
+			margin:0 30px 0 0;
+			a{
+				display:block;
+				width:100%;
+				iframe{
+					pointer-events: none;
+				}
+			}
+			ul#gallery{
+				width:500px;
+				li{
+					display: inline-block;
+					width:160px;
+					height:160px;
+					overflow:hidden;
+					margin:0 10px 10px 0;
+					&:nth-child(3n){
+						margin: 0 0 10px 0;
+					}
+					a{
+						display:block;
+						img{
+							width:100%;
+							height:auto;
+						}
+					}
+				}
+			}
+		}
+		#fb{
+			float: right;
+			width: 500px;
+			iframe{
+				&.disp_pc{
+					display:block;
+				}
+				&.disp_sp{
+					display:none;
+				}
+			}
+		}
+	}
+}
+
+#campaign{
+	.campaign-container{
+		.campaign-txt{
+			line-height:1.3;
+		}
+		.campaign-detail-text{
+			@media (max-width:970px) {
+				text-align: center;
+				margin: -10px auto 20px auto;
+			}
+			@media (min-width:971px) {
+				font-size: 18px;
+				text-align: center;
+				margin: -10px auto 20px auto;
+			}
+		}
+	}
+	.btn-default{
+		@media (max-width:970px) {
+			width: 90%;
+			margin-left: auto;
+			margin-right: auto;
+		}
+		@media (min-width:971px) {
+			width: 500px;
+			margin-left: auto;
+			margin-right: auto;
+		}
+	}
+}
+
+#voice{
+	@media (min-width:971px) {
+		.swiper-voice{
+			width:100%;
+			overflow-x: hidden;
+		}
+	}
+}
+
+#before-after{
+	.before-after-wrap{
+		position:relative;
+		@media (max-width:970px) {
+			margin-bottom: 30px;
+		}
+		@media (min-width:971px) {
+			width:800px;
+			margin:0 auto 50px auto;
+		}
+		h3{
+			font-family: a-otf-ryumin-pr6n, "Yu Mincho Light", YuMincho, "Yu Mincho", 游明朝体, "ヒラギノ明朝 ProN", "Hiragino Mincho ProN", serif;
+			@media (max-width:970px) {
+				font-size:1.8rem;
+				font-weight:bold;
+				margin-bottom: 0.5em;
+			}
+			@media (min-width:971px) {
+				font-size:28px;
+				text-align: left;
+			}
+		}
+		img{
+			@media (max-width:970px) {
+			}
+			@media (min-width:971px) {
+				width:350px;
+				position:absolute;
+				top:0;
+			}
+		}
+		&.before-after-wrap_04{
+			@media (max-width:970px) {
+			}
+			@media (min-width:971px) {
+				min-height: 330px;
+			}
+			h3{
+				@media (max-width:970px) {
+				}
+				@media (min-width:971px) {
+					width:390px;
+					padding-top: 100px;
+				}
+			}
+			img{
+				@media (max-width:970px) {
+				}
+				@media (min-width:971px) {
+					width:350px;
+					right:0;
+				}
+			}
+		}
+		&.before-after-wrap_05{
+			@media (max-width:970px) {
+			}
+			@media (min-width:971px) {
+				min-height: 350px;
+			}
+			h3{
+				@media (max-width:970px) {
+				}
+				@media (min-width:971px) {
+					width:390px;
+					margin-left: 400px;
+					padding-top: 122px;
+				}
+			}
+			img{
+				@media (max-width:970px) {
+				}
+				@media (min-width:971px) {
+					width:350px;
+					left:0;
+				}
+			}
+		}
+		&.before-after-wrap_06{
+			@media (max-width:970px) {
+			}
+			@media (min-width:971px) {
+				min-height: 250px;
+			}
+			h3{
+				@media (max-width:970px) {
+				}
+				@media (min-width:971px) {
+					width:390px;
+					padding-top: 80px;
+				}
+			}
+			img{
+				@media (max-width:970px) {
+				}
+				@media (min-width:971px) {
+					width:350px;
+					right:0;
+				}
+			}
+		}
+	}
+}

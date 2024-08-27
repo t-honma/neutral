@@ -1,0 +1,165 @@
+@charset "UTF-8";
+@media (max-width: 970px) {
+  .btn-default.voice {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media (min-width: 971px) {
+  .btn-default.voice {
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 971px) {
+  .plan-intro {
+    margin: 50px 0 100px 0;
+  }
+}
+.plan-intro p.lead {
+  font-family: a-otf-ryumin-pr6n, "Yu Mincho Light", YuMincho, "Yu Mincho", 游明朝体, "ヒラギノ明朝 ProN", "Hiragino Mincho ProN", serif;
+}
+@media (max-width: 970px) {
+  .plan-intro p.lead {
+    text-align: left;
+    margin: 2em 0;
+  }
+}
+@media (min-width: 971px) {
+  .plan-intro p.lead {
+    font-size: 24px;
+    line-height: 1.8;
+    text-align: center;
+  }
+}
+.plan-intro p.lead span.red {
+  color: #d66;
+}
+.plan-intro p.lead span.bold {
+  font-weight: bold;
+}
+@media (min-width: 971px) {
+  .plan-intro p.lead span {
+    font-size: 24px;
+  }
+}
+@media (min-width: 971px) {
+  .plan-intro ul {
+    width: 800px;
+    margin: 0 auto;
+  }
+}
+.plan-intro ul li {
+  background-color: rgba(150, 113, 159, 0.2);
+}
+@media (max-width: 970px) {
+  .plan-intro ul li {
+    text-align: left;
+    line-height: 1.6;
+    margin-bottom: 1em;
+    padding: 0.5em;
+  }
+}
+@media (min-width: 971px) {
+  .plan-intro ul li {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 20px 0;
+    padding: 15px 30px;
+    text-align: left;
+  }
+}
+.plan-intro ul li .large {
+  font-size: 120%;
+  font-weight: bold;
+}
+@media (max-width: 970px) {
+  .plan-intro p.supplement {
+    text-align: left;
+  }
+}
+
+@media (max-width: 970px) {
+  #before-after {
+    padding: 40px 10px 60px;
+    background: url(/ikebukuro/img/point-bg.jpg) no-repeat 0 100% #fcf9f2;
+    background-size: 100%;
+  }
+}
+@media (min-width: 971px) {
+  #before-after {
+    padding-bottom: 80px;
+    background: url(/ikebukuro/img/point-bg.jpg) no-repeat 0 100% #fcf9f2;
+    background-size: 100%;
+    text-align: center;
+  }
+}
+@media (max-width: 970px) {
+  #before-after h2 {
+    font-size: 2.6rem;
+    padding: 40px 0 20px 0;
+  }
+}
+@media (min-width: 971px) {
+  #before-after h2 {
+    padding: 100px 0 40px;
+  }
+}
+@media (max-width: 970px) {
+  #before-after .ba_wrap {
+    margin: 30px auto 0 auto;
+  }
+}
+@media (min-width: 971px) {
+  #before-after .ba_wrap {
+    width: 800px;
+    margin: 50px auto 0 auto;
+  }
+}
+@media (max-width: 970px) {
+  #before-after .ba_wrap h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1em;
+  }
+}
+@media (min-width: 971px) {
+  #before-after .ba_wrap h3 {
+    font-size: 24px;
+    margin-bottom: 1em;
+  }
+}
+@media (max-width: 970px) {
+  #before-after .ba_wrap .photo {
+    margin-bottom: 20px;
+  }
+}
+@media (min-width: 971px) {
+  #before-after .ba_wrap .photo {
+    margin-bottom: 50px;
+  }
+}
+
+#staff .staff-box .sample-box-inner {
+  position: relative;
+}
+@media (max-width: 970px) {
+  #staff .staff-box .sample-box-inner .photo {
+    width: 55vw;
+    height: auto;
+    margin-bottom: 5vw;
+  }
+}
+@media (min-width: 971px) {
+  #staff .staff-box .sample-box-inner .photo {
+    position: absolute;
+    right: 0;
+  }
+}
+@media (min-width: 971px) {
+  #staff .staff-box .sample-box-inner .staff-txt {
+    width: 580px;
+  }
+}

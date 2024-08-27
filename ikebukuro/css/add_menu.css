@@ -1,0 +1,692 @@
+@media (max-width: 768px) {
+  .disp_pc {
+    display: none;
+  }
+}
+@media (min-width: 769px) {
+  .disp_pc {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .disp_sp {
+    display: block;
+  }
+}
+@media (min-width: 769px) {
+  .disp_sp {
+    display: none;
+  }
+}
+
+body.add_menu section#menu {
+  background-image: none !important;
+}
+@media (max-width: 768px) {
+  body.add_menu section.course_detail {
+    background-color: #fff;
+    background-image: url(../images/sp/course_detail_bg_bottom.png);
+    background-size: 85.3333333333vw auto;
+    background-repeat: repeat-x;
+    background-position: center bottom;
+    padding-bottom: 13.3333333333vw;
+  }
+  body.add_menu section.course_detail.course_002 {
+    padding-bottom: 6.3vw;
+  }
+  body.add_menu section.course_detail.course_005 {
+    padding-bottom: 0;
+  }
+  body.add_menu section.course_detail h2 {
+    background-image: url(../images/sp/himg_bg_001);
+    background-size: 85.3333333333vw auto;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+    width: 100%;
+    height: 16vw;
+    text-align: center;
+    color: #000;
+    font-size: 4vw;
+    font-weight: 700;
+    margin-bottom: 5.3333333333vw;
+    padding-top: 5.25vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap {
+    position: relative;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap.bg-gray {
+    background-color: #e5e5e5;
+    padding-bottom: 10.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap.last {
+    padding-bottom: 70px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner {
+    width: auto;
+    z-index: 5;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p {
+    font-size: 1.4rem;
+    line-height: 2;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p.small {
+    font-size: 14px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p.large {
+    font-size: 1.8rem;
+    line-height: 1.8;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p.large strong {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p.center {
+    text-align: center;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner h3 {
+    font-size: 1.8rem;
+    text-align: center;
+    line-height: 1.5;
+    margin: 0 0 5.3333333333vw 0;
+    padding-top: 13.3333333333vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner h4 {
+    font-size: 5vw;
+    font-weight: normal;
+    text-align: center;
+    line-height: 1;
+    margin: 0 0 4vw 0;
+    padding-top: 8.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner h5 {
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1;
+    margin-bottom: 1em;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner ul.underline {
+    text-align: center;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner ul.underline li {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    text-decoration: underline;
+    margin-bottom: 2.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner ul.whitewrap li {
+    background-color: #fff;
+    display: block;
+    width: auto;
+    text-align: center;
+    font-size: 1.4rem;
+    line-height: 1.5;
+    margin-bottom: 2.6666666667vw;
+    padding: 2vw 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_wrap_course_001 {
+    margin-top: 10.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_wrap_course_001 h5 {
+    font-size: 1.6vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_wrap_course_001 p {
+    font-size: 1.6vw;
+    line-height: 1.57;
+    margin-bottom: 1.5em;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box {
+    background-color: #fff;
+    margin-bottom: 4.6666666667vw;
+    padding: 4vw;
+    -webkit-box-shadow: 0px 8px 16px -2px rgba(10, 10, 10, 0.1), 3px 5px 7px 0px rgba(0, 0, 0, 0.2);
+            box-shadow: 0px 8px 16px -2px rgba(10, 10, 10, 0.1), 3px 5px 7px 0px rgba(0, 0, 0, 0.2);
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box h4 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin: 0 0 4vw 0;
+    padding: 0;
+    text-align: left;
+    position: relative;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box h4:before {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background-color: rgb(207, 240, 240);
+    width: 10.6666666667vw;
+    height: 10.6666666667vw;
+    mix-blend-mode: multiply;
+    top: -6.6666666667vw;
+    left: -6.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box .text img {
+    float: left;
+    width: 28.6666666667vw;
+    height: auto;
+    margin-right: 2.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box .text p {
+    font-size: 1.4rem;
+    line-height: 1.5;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_02 {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    margin-bottom: 4.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner {
+    background-color: #fff;
+    width: 100%;
+    margin-bottom: 4.6666666667vw;
+    padding: 2vw 0 2.6666666667vw 0;
+    -webkit-box-shadow: 0px 8px 16px -2px rgba(10, 10, 10, 0.1), 3px 5px 7px 0px rgba(0, 0, 0, 0.2);
+            box-shadow: 0px 8px 16px -2px rgba(10, 10, 10, 0.1), 3px 5px 7px 0px rgba(0, 0, 0, 0.2);
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner h4 {
+    font-size: 5vw;
+    line-height: 1.5;
+    margin-bottom: 2vw;
+    padding-top: 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner h4 span {
+    display: block;
+    font-size: 3.2vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner p {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    margin-top: 2vw;
+    padding: 0 2.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_05 {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    margin: 2.6666666667vw 0 6.6666666667vw 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_05.center {
+    display: block;
+    text-align: center;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_05 img {
+    width: 38.6666666667vw;
+    height: auto !important;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_01 {
+    position: relative;
+    margin-bottom: 50px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_01 h4 {
+    font-size: 1.6rem;
+    font-weight: normal;
+    text-align: left;
+    margin-bottom: 4vw;
+    padding-top: 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_01 p {
+    width: auto;
+    text-align: left !important;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_01 img {
+    width: 100%;
+    height: auto;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_02 {
+    position: relative;
+    margin-bottom: 6.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_02 h4 {
+    font-size: 1.6rem;
+    font-weight: normal;
+    text-align: left;
+    margin-bottom: 3.3333333333vw;
+    padding-top: 0;
+    line-height: 1.5;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_03 img {
+    float: left;
+    margin-right: 30px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_04 {
+    position: relative;
+    margin-bottom: 10.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_04 p {
+    font-size: 1.4rem;
+    width: auto;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_04 img {
+    width: 100%;
+    height: auto;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 {
+    position: relative;
+    margin-bottom: 10.6666666667vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 h4 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    padding-top: 0;
+    text-align: left;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 h4.course_005 {
+    margin-bottom: 20px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 p.w400 {
+    width: 53.3333333333vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 p.w420 {
+    float: right;
+    width: 56vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 p.w420 strong {
+    display: block;
+    font-size: 2.4vw;
+    font-weight: 700;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .image_009 {
+    position: relative;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .image_010 {
+    position: relative;
+    left: 0;
+    width: 100%;
+    max-width: inherit;
+    margin-bottom: 8vw;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .image_013 {
+    width: 48vw;
+    margin: 0 auto;
+    display: block;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .image_014 {
+    width: 38vw;
+    height: auto;
+    margin: 0 auto 5vw auto;
+    display: block;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .bg-human {
+    width: auto;
+    height: auto;
+    margin: auto;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 28vw;
+    z-index: -1;
+  }
+}
+@media (min-width: 769px) {
+  body.add_menu section.course_detail {
+    background-color: #fff;
+    background-repeat: repeat-x;
+    background-position: center bottom;
+    padding-bottom: 200px;
+  }
+  body.add_menu section.course_detail.course_002 {
+    padding-bottom: 58px;
+  }
+  body.add_menu section.course_detail.course_005 {
+    padding-bottom: 0;
+  }
+  body.add_menu section.course_detail h2 {
+    margin-bottom: 100px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap {
+    position: relative;
+    padding-bottom: 80px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap.bg-gray {
+    background-color: #e5e5e5;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap.last {
+    padding-bottom: 70px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner {
+    position: relative;
+    width: 800px;
+    z-index: 5;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner.inner_860 {
+    width: 860px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p {
+    font-size: 18px;
+    line-height: 2;
+    text-align: left !important;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p.lead {
+    margin-bottom: 80px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p.small {
+    font-size: 14px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p.large {
+    font-size: 24px;
+    line-height: 40px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p.large strong {
+    font-size: 36px;
+    font-weight: 700;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner p.center {
+    text-align: center;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner h3 {
+    font-size: 36px;
+    text-align: center;
+    line-height: 1.5;
+    margin: 0 0 60px 0;
+    padding-top: 120px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner h4 {
+    font-size: 28px;
+    font-weight: normal;
+    text-align: center;
+    line-height: 1;
+    margin: 0 0 40px 0;
+    padding-top: 80px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner h5 {
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1;
+    margin-bottom: 1em;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner ul.underline {
+    text-align: center;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner ul.underline li {
+    font-size: 24px;
+    line-height: 1.6;
+    text-decoration: underline;
+    margin-bottom: 20px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner ul.whitewrap {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner ul.whitewrap li {
+    background-color: #fff;
+    display: block;
+    width: 380px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+    padding: 15px 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_wrap_course_001 {
+    margin-top: 100px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_wrap_course_001 p {
+    font-size: 14px;
+    line-height: 1.57;
+    margin-bottom: 1.5em;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box {
+    background-color: #fff;
+    margin-bottom: 50px;
+    padding: 30px 40px;
+    -webkit-box-shadow: 0px 8px 16px -2px rgba(10, 10, 10, 0.1), 3px 5px 7px 0px rgba(0, 0, 0, 0.2);
+            box-shadow: 0px 8px 16px -2px rgba(10, 10, 10, 0.1), 3px 5px 7px 0px rgba(0, 0, 0, 0.2);
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box h4 {
+    font-size: 24px;
+    font-weight: 500;
+    margin: 0 0 20px 0;
+    padding: 0;
+    text-align: left;
+    position: relative;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box h4:before {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background-color: rgb(207, 240, 240);
+    width: 110px;
+    height: 110px;
+    mix-blend-mode: multiply;
+    top: -70px;
+    left: -70px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box .text img {
+    float: left;
+    margin-right: 30px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box .text p {
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: left !important;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_02 {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    margin-bottom: -50px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner {
+    background-color: #fff;
+    width: 400px;
+    margin-bottom: 50px;
+    padding: 20px 0;
+    -webkit-box-shadow: 0px 8px 16px -2px rgba(10, 10, 10, 0.1), 3px 5px 7px 0px rgba(0, 0, 0, 0.2);
+            box-shadow: 0px 8px 16px -2px rgba(10, 10, 10, 0.1), 3px 5px 7px 0px rgba(0, 0, 0, 0.2);
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner h4 {
+    font-size: 24px;
+    line-height: 25px;
+    margin-bottom: 15px;
+    padding-top: 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner h4 span {
+    display: block;
+    font-size: 16px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_02 .course_box_02_inner p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 15px;
+    padding: 0 30px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_05 {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    margin: 20px 0 50px 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .course_box_05.center {
+    display: block;
+    text-align: center;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_01 {
+    position: relative;
+    margin-bottom: 60px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_01 h4 {
+    font-size: 24px;
+    font-weight: normal;
+    text-align: left;
+    margin-bottom: 40px;
+    padding-top: 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_01 p {
+    width: 400px !important;
+    margin-left: 0 !important;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_01 img {
+    position: absolute;
+    top: 70px;
+    right: 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_02 {
+    position: relative;
+    margin-bottom: 60px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_02 h4 {
+    font-size: 24px;
+    font-weight: normal;
+    text-align: left;
+    margin-bottom: 40px;
+    padding-top: 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_03 img {
+    float: left;
+    margin-right: 30px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_04 {
+    position: relative;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_04 p {
+    width: 365px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_04 img {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 {
+    position: relative;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 h4 {
+    font-size: 24px;
+    padding-top: 0;
+    text-align: left;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 h4.course_005 {
+    margin-bottom: 20px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 p.w530 {
+    width: 530px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 p.w560 {
+    float: right;
+    width: 560px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .text_box_05 p.w560 strong {
+    display: block;
+    font-size: 28px;
+    font-weight: normal;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .image_009 {
+    position: relative;
+    left: -15px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .image_010 {
+    position: relative;
+    left: -23px;
+    margin-bottom: 80px;
+    width: 1023px;
+    height: auto;
+    max-width: inherit;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .image_013 {
+    position: absolute;
+    top: 0;
+    right: -65px;
+  }
+  body.add_menu section.course_detail .course_detail_bg_wrap .inner .bg-human {
+    width: 764px;
+    height: 807px;
+    margin: auto;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 245px;
+    z-index: -1;
+  }
+}
+@media (max-width: 768px) {
+  body.add_menu {
+    /* margin */
+  }
+  body.add_menu .mb30 {
+    margin-bottom: 4vw;
+  }
+  body.add_menu .mb40 {
+    margin-bottom: 5.3333333333vw;
+  }
+  body.add_menu .mb50 {
+    margin-bottom: 6.6666666667vw;
+  }
+  body.add_menu .mb60 {
+    margin-bottom: 8vw;
+  }
+  body.add_menu .mb70 {
+    margin-bottom: 9.3333333333vw;
+  }
+  body.add_menu .mb80 {
+    margin-bottom: 10.6666666667vw;
+  }
+  body.add_menu .mt100 {
+    margin-top: 13.3333333333vw;
+  }
+  body.add_menu .mt-70 {
+    margin-top: -9.3333333333vw;
+  }
+  body.add_menu .pt0 {
+    padding-top: 0 !important;
+  }
+  body.add_menu .pt40 {
+    padding-top: 40px !important;
+  }
+  body.add_menu .pt50 {
+    padding-top: 6.6666666667vw !important;
+  }
+  body.add_menu .pt80 {
+    padding-top: 10.6666666667vw !important;
+  }
+  body.add_menu .pb50 {
+    padding-bottom: 6.6666666667vw !important;
+  }
+  body.add_menu .pb80 {
+    padding-bottom: 10.6666666667vw !important;
+  }
+}
+@media (min-width: 769px) {
+  body.add_menu .mb30 {
+    margin-bottom: 30px;
+  }
+  body.add_menu .mb40 {
+    margin-bottom: 40px;
+  }
+  body.add_menu .mb50 {
+    margin-bottom: 50px;
+  }
+  body.add_menu .mb60 {
+    margin-bottom: 60px;
+  }
+  body.add_menu .mb70 {
+    margin-bottom: 70px;
+  }
+  body.add_menu .mb80 {
+    margin-bottom: 80px;
+  }
+}
