@@ -18,7 +18,7 @@ var _html =
             '</div>' +
           '</div>' +
         '</div>' +
-        '<a href="https://www.secure-cloud.jp/sf/1619101305msbdxMgA" target="_blank" class="list-item_link btn btn-mail">メール予約</a>' +
+        '<a href="https://forms.gle/D9t8fwtCdPbJk4ju9" target="_blank" class="list-item_link btn btn-mail">メール予約</a>' +
     '</nav>' +
 '</header>' +
 '<header class="header menu-scroll pc-only">' +
@@ -28,7 +28,7 @@ var _html =
             '<li class="list-item list-item03"><span class="list-item_link">営業時間10:00〜23:00（最終受付22:00）  完全予約制・不定休  <span class="nowrap">予約・お問い合わせ 070-6485-4504</span></span></li>' +
             '<li class="list-item list-item04"></li>' +
         '</ul>' +
-        '<a href="https://www.secure-cloud.jp/sf/1619101305msbdxMgA" target="_blank" class="list-item_link btn btn-mail">メール予約</a>' +
+        '<a href="https://forms.gle/D9t8fwtCdPbJk4ju9" target="_blank" class="list-item_link btn btn-mail">メール予約</a>' +
     '</nav>' +
     '<nav class="nav-main header-menu_wrap">' +
         '<ul id="" class="hero-list header-nav header-list">' +
